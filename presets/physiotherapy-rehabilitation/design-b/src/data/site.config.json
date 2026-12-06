@@ -1,0 +1,132 @@
+{
+  "presetId": "042-b",
+  "presetName": "Physiotherapy and rehabilitation — Modern Studio",
+  "categoryId": "042",
+  "categoryName": "Physiotherapy and rehabilitation",
+  "categorySlug": "physiotherapy-rehabilitation",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#10B981",
+    "secondary": "#064E3B",
+    "accent": "#0EA5E9",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "RestoreMotion Clinic",
+  "tagline": "Modern Physiotherapy Built for Speed, Clarity & Trust",
+  "description": "RestoreMotion Clinic delivers trusted physiotherapy and rehabilitation backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "RestoreMotion Clinic",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@physiotherapy.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Spine & Posture Rehab",
+      "subtitle": "Manual mobilization, core stabilization & ergonomics",
+      "priceOrMeta": "45 Mins",
+      "category": "Orthopedic"
+    },
+    {
+      "title": "Sports Injury Recovery",
+      "subtitle": "ACL, rotator cuff & ankle return-to-sport protocols",
+      "priceOrMeta": "60 Mins",
+      "category": "Sports Physio"
+    },
+    {
+      "title": "Post-Surgical Rehabilitation",
+      "subtitle": "Joint replacement & fracture mobility recovery",
+      "priceOrMeta": "Clinic / Home",
+      "category": "Post-Op"
+    },
+    {
+      "title": "Neuro & Geriatric Mobility",
+      "subtitle": "Balance training, gait therapy & fall prevention",
+      "priceOrMeta": "Tailored Plan",
+      "category": "Neuro Rehab"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/physiotherapy-rehabilitation-her-b.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"100915-A-DE255\" by ResoluteSupportMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/physiotherapy-rehabilitation-abo-b.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Mobility training at Mitchell Park Domes\" by milwaukeeva is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/physiotherapy-rehabilitation-sho-b.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Mobility training at Mitchell Park Domes\" by milwaukeeva is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/physiotherapy-rehabilitation-ite-b.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mobility training at Mitchell Park Domes\" by milwaukeeva is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/physiotherapy-rehabilitation-ite-b.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mobility training at Mitchell Park Domes\" by milwaukeeva is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

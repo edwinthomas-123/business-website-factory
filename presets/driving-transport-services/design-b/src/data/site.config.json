@@ -1,0 +1,130 @@
+{
+  "presetId": "075-b",
+  "presetName": "Driving and transport services — Modern Studio",
+  "categoryId": "075",
+  "categoryName": "Driving and transport services",
+  "categorySlug": "driving-transport-services",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#EF4444",
+    "secondary": "#09090B",
+    "accent": "#3B82F6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FEF2F2",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "MetroLink Fleet Services",
+  "tagline": "Modern Driving Built for Speed, Clarity & Trust",
+  "description": "MetroLink Fleet Services delivers trusted driving and transport services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MetroLink Fleet Services",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@driving.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Corporate Employee Shuttle",
+      "subtitle": "GPS-tracked AC coaches with live parent/HR alerts",
+      "priceOrMeta": "Monthly Route",
+      "category": "Corporate"
+    },
+    {
+      "title": "24/7 Airport & Outstation",
+      "subtitle": "Verified uniformed chauffeurs & fixed transparent fares",
+      "priceOrMeta": "₹16 / km",
+      "category": "Outstation"
+    },
+    {
+      "title": "Event Guest Fleet",
+      "subtitle": "Dedicated sedans & vans for weddings & summits",
+      "priceOrMeta": "Per Day",
+      "category": "Events"
+    },
+    {
+      "title": "School & Campus Transport",
+      "subtitle": "CCTV-equipped buses with female attendants",
+      "priceOrMeta": "Term Contract",
+      "category": "Institutional"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/driving-transport-services-hero-b.webp",
+      "alt": "Driving and transport services - Driving and transport services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"RIL 1475 Leyland Tiger/ Plaxton Paramount, South West Coaches, 13/3/2013\" by charles cars is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-transport-services-about-b.webp",
+      "alt": "Driving and transport services - Driving and transport services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"PWS 492S Leyland Leopard/ rebodied Plaxton Paramount, Weymouth\" by charles cars is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-transport-services-showc-b.webp",
+      "alt": "Driving and transport services - Driving and transport services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Mooses\" by Unhindered by Talent is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-transport-services-item--b.webp",
+      "alt": "Driving and transport services - Driving and transport services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"BFX 666T Bristol VR Wilts & Dorset (Damory Coaches) 23/3/13\" by charles cars is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-transport-services-item--b.webp",
+      "alt": "Driving and transport services - Driving and transport services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ford Transit Connect\" by JLaw45 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

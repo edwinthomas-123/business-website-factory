@@ -1,0 +1,129 @@
+{
+  "presetId": "106-a",
+  "presetName": "Pest control services — Signature Editorial",
+  "categoryId": "106",
+  "categoryName": "Pest control services",
+  "categorySlug": "pest-control-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1D4ED8",
+    "secondary": "#1E3A8A",
+    "accent": "#0D9488",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "ShieldGuard Pest Solutions",
+  "tagline": "ShieldGuard Pest Solutions — Signature Pest control services & Curated Craft",
+  "description": "ShieldGuard Pest Solutions delivers trusted pest control services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ShieldGuard Pest Solutions",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pest.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Odorless Gel Cockroach & Ant",
+      "subtitle": "Child & pet-safe Bayer gel treatment (no emptying)",
+      "priceOrMeta": "₹999",
+      "category": "General Pest"
+    },
+    {
+      "title": "Pre/Post-Termite Drill-Fill",
+      "subtitle": "10-year structural barrier warranty against termites",
+      "priceOrMeta": "From ₹4,500",
+      "category": "Termite"
+    },
+    {
+      "title": "Mosquito & Fogging Shield",
+      "subtitle": "Botanical larvicide & outdoor perimeter misting",
+      "priceOrMeta": "Monthly",
+      "category": "Outdoor"
+    },
+    {
+      "title": "Commercial FSSAI Audit Care",
+      "subtitle": "HACCP-logged rodent & fly-catcher stations",
+      "priceOrMeta": "AMC Contract",
+      "category": "Commercial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pest-control-services-hero-a.webp",
+      "alt": "Pest control services - Pest control services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"20120801-APHIS-RAE-111\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pest-control-services-about-a.webp",
+      "alt": "Pest control services - Pest control services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20120801-APHIS-RAE-46\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pest-control-services-showcase-a.webp",
+      "alt": "Pest control services - Pest control services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20120801-APHIS-RAE-50\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pest-control-services-item-1-a.webp",
+      "alt": "Pest control services - Pest control services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20190405-OSEC-LSC-0322\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/pest-control-services-item-2-a.webp",
+      "alt": "Pest control services - Pest control services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20190405-OSEC-LSC-0332\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

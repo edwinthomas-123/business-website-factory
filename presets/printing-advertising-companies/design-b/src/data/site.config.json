@@ -1,0 +1,130 @@
+{
+  "presetId": "032-b",
+  "presetName": "Printing and advertising companies — Modern Studio",
+  "categoryId": "032",
+  "categoryName": "Printing and advertising companies",
+  "categorySlug": "printing-advertising-companies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0EA5E9",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "PrintHub Creative Media",
+  "tagline": "Modern Printing Built for Speed, Clarity & Trust",
+  "description": "PrintHub Creative Media delivers trusted printing and advertising companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PrintHub Creative Media",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@printing.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Offset Brochures & Catalogues",
+      "subtitle": "300gsm art paper, matte lamination, saddle-stitch",
+      "priceOrMeta": "From ₹4,200 / 500",
+      "category": "Offset"
+    },
+    {
+      "title": "UV Flatbed & Acrylic Signs",
+      "subtitle": "3D LED backlit shopfront boards & standees",
+      "priceOrMeta": "₹450 / sq.ft",
+      "category": "Signage"
+    },
+    {
+      "title": "Luxury Foil Business Cards",
+      "subtitle": "400gsm cotton stock with gold spot UV",
+      "priceOrMeta": "₹1,400 / 500",
+      "category": "Stationery"
+    },
+    {
+      "title": "Vehicle & Fleet Wraps",
+      "subtitle": "3M cast vinyl full branding installation",
+      "priceOrMeta": "Custom Quote",
+      "category": "Outdoor"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/printing-advertising-companies-h-b.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"My large format printer\" by brunoronner is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/printing-advertising-companies-a-b.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Figuring out the new large format printer with @douglastindall and getting ready for #sasedu Maker Days tomorrow.\" by ヘザー heza is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/printing-advertising-companies-s-b.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Illuminated Manuscript, Bible (part), God appears to Moses and a group of Israelites, Walters Manuscript W.805, fol. 78v\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/printing-advertising-companies-i-b.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"How To Make A Cyanotype Pt. 1 - 'THE STUFF'\" by _-0-_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/printing-advertising-companies-i-b.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Illuminated Manuscript, Bible (part), Moses before the burning bush, Walters Manuscript W.805, fol. 37v detail\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "presetId": "115-b",
+  "presetName": "Municipalities and local government organisations — Modern Studio",
+  "categoryId": "115",
+  "categoryName": "Municipalities and local government organisations",
+  "categorySlug": "municipalities-local-government",
+  "groupName": "Government & Public Services",
+  "industryFamily": "government",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0369A1",
+    "secondary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#334155",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "MetroWard Public Portal",
+  "tagline": "Modern Municipalities Built for Speed, Clarity & Trust",
+  "description": "MetroWard Public Portal delivers trusted municipalities and local government organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MetroWard Public Portal",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@municipalities.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Public Services",
+  "secondaryCtaLabel": "View Notices",
+  "features": [
+    "Department Directory",
+    "Public Notices & Bulletins",
+    "Service Information",
+    "Office Timings & Locations",
+    "Accessible Navigation",
+    "Official Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Departments",
+    "Public Notices",
+    "Locations",
+    "Contact"
+  ],
+  "complianceMode": "government",
+  "complianceDisclaimer": "Official public-service design template. Do not impersonate government agencies or collect sensitive citizen identity documents without authorized government infrastructure.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Ward Office Directory",
+      "subtitle": "Ward-wise office addresses, councillors & timings",
+      "priceOrMeta": "All Wards",
+      "category": "Wards"
+    },
+    {
+      "title": "Sanitation & Waste Schedules",
+      "subtitle": "Door-to-door collection routes & recycling centers",
+      "priceOrMeta": "Daily Schedule",
+      "category": "Sanitation"
+    },
+    {
+      "title": "Public Works & Advisories",
+      "subtitle": "Road maintenance notices & monsoon helplines",
+      "priceOrMeta": "Live Bulletins",
+      "category": "Advisories"
+    },
+    {
+      "title": "Community Hall & Parks",
+      "subtitle": "Public library timings & park rules directory",
+      "priceOrMeta": "Open Public",
+      "category": "Amenities"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/municipalities-local-government--b.webp",
+      "alt": "Municipalities and local government organisations - Municipalities and local government organisations (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Fatih Sultan Mehmet Bridge (Second Bosphorus Bridge) with the Rumelihisarı on the background\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/municipalities-local-government--b.webp",
+      "alt": "Municipalities and local government organisations - Municipalities and local government organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Civic Center Plaza, San Francisco\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/municipalities-local-government--b.webp",
+      "alt": "Municipalities and local government organisations - Municipalities and local government organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"My creation\" by RJ Bailey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/municipalities-local-government--b.webp",
+      "alt": "Municipalities and local government organisations - Municipalities and local government organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mint Plaza\" by Payton Chung is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/municipalities-local-government--b.webp",
+      "alt": "Municipalities and local government organisations - Municipalities and local government organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Insurgent Mexico\" by quinet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

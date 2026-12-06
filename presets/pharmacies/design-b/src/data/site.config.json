@@ -1,0 +1,132 @@
+{
+  "presetId": "040-b",
+  "presetName": "Pharmacies — Modern Studio",
+  "categoryId": "040",
+  "categoryName": "Pharmacies",
+  "categorySlug": "pharmacies",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#10B981",
+    "secondary": "#064E3B",
+    "accent": "#0EA5E9",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "CarePlus Apothecary",
+  "tagline": "Modern Pharmacies Built for Speed, Clarity & Trust",
+  "description": "CarePlus Apothecary delivers trusted pharmacies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CarePlus Apothecary",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pharmacies.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Licensed Prescription Dispensing",
+      "subtitle": "Verified genuine medicines with pharmacist counseling",
+      "priceOrMeta": "8am–11pm Daily",
+      "category": "Prescriptions"
+    },
+    {
+      "title": "Cold-Chain Biologics & Insulin",
+      "subtitle": "Temperature-monitored storage for specialty meds",
+      "priceOrMeta": "In Stock",
+      "category": "Specialty"
+    },
+    {
+      "title": "Home Healthcare Devices",
+      "subtitle": "BP monitors, glucometers, nebulizers & braces",
+      "priceOrMeta": "Warranty Backed",
+      "category": "Devices"
+    },
+    {
+      "title": "Chronic Refill Reminders",
+      "subtitle": "Monthly doorstep refill coordination",
+      "priceOrMeta": "Free Local Delivery",
+      "category": "Refills"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pharmacies-hero-b.webp",
+      "alt": "Pharmacies - Pharmacies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Kmart - Chantilly, VA\" by Robert Stinnett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pharmacies-about-b.webp",
+      "alt": "Pharmacies - Pharmacies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Kmart - Chantilly, VA\" by Robert Stinnett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pharmacies-showcase-b.webp",
+      "alt": "Pharmacies - Pharmacies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Kmart - Chantilly, VA\" by Robert Stinnett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pharmacies-item-1-b.webp",
+      "alt": "Pharmacies - Pharmacies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Kmart - Chantilly, VA\" by Robert Stinnett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pharmacies-item-2-b.webp",
+      "alt": "Pharmacies - Pharmacies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Kmart - Chantilly, VA\" by Robert Stinnett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

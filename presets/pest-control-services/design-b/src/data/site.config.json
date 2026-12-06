@@ -1,0 +1,130 @@
+{
+  "presetId": "106-b",
+  "presetName": "Pest control services — Modern Studio",
+  "categoryId": "106",
+  "categoryName": "Pest control services",
+  "categorySlug": "pest-control-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#6366F1",
+    "secondary": "#1E1B4B",
+    "accent": "#10B981",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "EcoSafe Pest Control",
+  "tagline": "Modern Pest control services Built for Speed, Clarity & Trust",
+  "description": "EcoSafe Pest Control delivers trusted pest control services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "EcoSafe Pest Control",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pest.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Odorless Gel Cockroach & Ant",
+      "subtitle": "Child & pet-safe Bayer gel treatment (no emptying)",
+      "priceOrMeta": "₹999",
+      "category": "General Pest"
+    },
+    {
+      "title": "Pre/Post-Termite Drill-Fill",
+      "subtitle": "10-year structural barrier warranty against termites",
+      "priceOrMeta": "From ₹4,500",
+      "category": "Termite"
+    },
+    {
+      "title": "Mosquito & Fogging Shield",
+      "subtitle": "Botanical larvicide & outdoor perimeter misting",
+      "priceOrMeta": "Monthly",
+      "category": "Outdoor"
+    },
+    {
+      "title": "Commercial FSSAI Audit Care",
+      "subtitle": "HACCP-logged rodent & fly-catcher stations",
+      "priceOrMeta": "AMC Contract",
+      "category": "Commercial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pest-control-services-hero-b.webp",
+      "alt": "Pest control services - Pest control services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"IMG_6346/Brazil/Mato Grosso Do Sul/Pantanal/Giant Antéater/Grand Fourmilier/Tamanoir\" by dany13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pest-control-services-about-b.webp",
+      "alt": "Pest control services - Pest control services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Dusky woodswallow feeding on termite alates\" by jeans_Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pest-control-services-showcase-b.webp",
+      "alt": "Pest control services - Pest control services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Termite soldiers - Nasute\" by jeans_Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pest-control-services-item-1-b.webp",
+      "alt": "Pest control services - Pest control services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Dusky woodswallow\" by jeans_Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pest-control-services-item-2-b.webp",
+      "alt": "Pest control services - Pest control services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Termites leaving the mounds\" by jeans_Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

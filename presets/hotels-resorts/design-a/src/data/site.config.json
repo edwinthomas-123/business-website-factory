@@ -1,0 +1,129 @@
+{
+  "presetId": "007-a",
+  "presetName": "Hotels and resorts — Signature Editorial",
+  "categoryId": "007",
+  "categoryName": "Hotels and resorts",
+  "categorySlug": "hotels-resorts",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "The Malabar Sanctuary",
+  "tagline": "The Malabar Sanctuary — Signature Hotels & Curated Craft",
+  "description": "The Malabar Sanctuary delivers trusted hotels and resorts backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "The Malabar Sanctuary",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@hotels.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Oceanfront Pool Villa",
+      "subtitle": "Private plunge pool, king bed, ocean deck (85 sqm)",
+      "priceOrMeta": "₹14,500 / night",
+      "category": "Villas"
+    },
+    {
+      "title": "Heritage Courtyard Suite",
+      "subtitle": "Teak furnishings, soaking tub, garden terrace",
+      "priceOrMeta": "₹9,200 / night",
+      "category": "Suites"
+    },
+    {
+      "title": "Ayurveda Wellness Retreat",
+      "subtitle": "3-night stay with spa therapies & dining",
+      "priceOrMeta": "₹28,000 / pkg",
+      "category": "Packages"
+    },
+    {
+      "title": "Horizon Club Room",
+      "subtitle": "Panoramic views with executive lounge access",
+      "priceOrMeta": "₹7,400 / night",
+      "category": "Rooms"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/hotels-resorts-hero-a.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Luxury resort pool, real estate\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/hotels-resorts-about-a.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Luxury resort pool, real estate\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/hotels-resorts-showcase-a.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Luxury resort pool, real estate\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/hotels-resorts-item-1-a.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Marin Civic Center (Explored)\" by Bob Dass is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hotels-resorts-item-2-a.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Zen SPA Japanese pool\" by Unique Hotels Group is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

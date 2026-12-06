@@ -1,0 +1,129 @@
+{
+  "presetId": "101-a",
+  "presetName": "Religious and community organisations — Signature Editorial",
+  "categoryId": "101",
+  "categoryName": "Religious and community organisations",
+  "categorySlug": "religious-community-organisations",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#166534",
+    "secondary": "#14532D",
+    "accent": "#D97706",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#14261C",
+    "inkMuted": "#4B5E53",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Harmony Cultural & Community Centre",
+  "tagline": "Harmony Cultural & Community Centre — Signature Religious & Curated Craft",
+  "description": "Harmony Cultural & Community Centre delivers trusted religious and community organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Harmony Cultural & Community Centre",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@religious.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Weekly Prayer & Gatherings",
+      "subtitle": "Open community timings, festivals & choir schedules",
+      "priceOrMeta": "Daily Timings",
+      "category": "Schedule"
+    },
+    {
+      "title": "Community Dining & Aid",
+      "subtitle": "Free weekly meals, clothing & elder outreach",
+      "priceOrMeta": "Every Sunday",
+      "category": "Outreach"
+    },
+    {
+      "title": "Youth & Cultural Classes",
+      "subtitle": "Music, heritage language & value workshops",
+      "priceOrMeta": "Saturdays",
+      "category": "Programs"
+    },
+    {
+      "title": "Hall & Ceremony Bookings",
+      "subtitle": "Transparent calendar for naming & marriage rites",
+      "priceOrMeta": "Enquire",
+      "category": "Facilities"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/religious-community-organisation-a.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Buddha Vairocana and The Hall of Ten Thousand Buddhas\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/religious-community-organisation-a.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Italy-2357 - Valley of the Temples\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/religious-community-organisation-a.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Selinunte#42\" by Chiara Marra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/religious-community-organisation-a.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Message to and from Obama\" by Brian Glanz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/religious-community-organisation-a.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Home is a place you grow up wanting to leave, and grow old wanting to get back to.\" by legends2k is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

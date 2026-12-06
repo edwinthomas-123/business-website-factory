@@ -1,0 +1,131 @@
+{
+  "presetId": "041-a",
+  "presetName": "Eye clinics and optical shops — Signature Editorial",
+  "categoryId": "041",
+  "categoryName": "Eye clinics and optical shops",
+  "categorySlug": "eye-clinics-optical-shops",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#134E4A",
+    "accent": "#0369A1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "ClearView Eye & Optical",
+  "tagline": "ClearView Eye & Optical — Signature Eye clinics & Curated Craft",
+  "description": "ClearView Eye & Optical delivers trusted eye clinics and optical shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ClearView Eye & Optical",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@eye.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Computerized Vision Exam",
+      "subtitle": "Autorefractor screening, retinal check & IOP test",
+      "priceOrMeta": "30 Mins",
+      "category": "Optometry"
+    },
+    {
+      "title": "Blue-Cut & Progressive Lenses",
+      "subtitle": "German anti-reflective & photochromic optics",
+      "priceOrMeta": "From ₹1,800",
+      "category": "Lenses"
+    },
+    {
+      "title": "Designer Titanium Frames",
+      "subtitle": "Featherlight hypoallergenic frames with 1-yr care",
+      "priceOrMeta": "From ₹2,900",
+      "category": "Eyewear"
+    },
+    {
+      "title": "Contact Lens Fitting",
+      "subtitle": "Daily, monthly & toric trial fitting sessions",
+      "priceOrMeta": "Consultation",
+      "category": "Contacts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/eye-clinics-optical-shops-hero-a.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Parked Glasses\" by srqpix is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/eye-clinics-optical-shops-about-a.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Poesy gets her first eye-exam 5, Toronto, Ontario, Canada\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/eye-clinics-optical-shops-showca-a.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Is it safe...?\" by Lomo-Cam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/eye-clinics-optical-shops-item-1-a.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"160526-M-BN829-141\" by U.S. Department of Defense Current Photos is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/eye-clinics-optical-shops-item-2-a.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Here's looking at you\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

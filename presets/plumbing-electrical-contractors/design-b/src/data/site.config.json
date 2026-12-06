@@ -1,0 +1,130 @@
+{
+  "presetId": "059-b",
+  "presetName": "Plumbing and electrical contractors — Modern Studio",
+  "categoryId": "059",
+  "categoryName": "Plumbing and electrical contractors",
+  "categorySlug": "plumbing-electrical-contractors",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Pipe & Wire Pros",
+  "tagline": "Modern Plumbing Built for Speed, Clarity & Trust",
+  "description": "Pipe & Wire Pros delivers trusted plumbing and electrical contractors backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Pipe & Wire Pros",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@plumbing.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Complete Home MEP Wiring",
+      "subtitle": "Finolex/Havells concealed wiring, MCB & earthing",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Electrical"
+    },
+    {
+      "title": "Concealed Plumbing & Pumps",
+      "subtitle": "CPVC/PPR pressure-tested lines & solar heaters",
+      "priceOrMeta": "Warranty Backed",
+      "category": "Plumbing"
+    },
+    {
+      "title": "3-Phase Commercial Panels",
+      "subtitle": "LT distribution boards, UPS & DG changeover",
+      "priceOrMeta": "Licensed Engineers",
+      "category": "Commercial"
+    },
+    {
+      "title": "24/7 Fault Diagnostics",
+      "subtitle": "Short-circuit tracing & emergency leak repair",
+      "priceOrMeta": "Same-Day Visit",
+      "category": "Emergency"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/plumbing-electrical-contractors--b.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"#industrial #electrical #panel #soboredrightnow\" by eryn.rickard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/plumbing-electrical-contractors--b.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Electrical closeup\" by scottbb is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/plumbing-electrical-contractors--b.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"solar panel\" by kalleboo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plumbing-electrical-contractors--b.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"solar install\" by bkusler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plumbing-electrical-contractors--b.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Solar Power\" by et_id_der_ikke_findes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

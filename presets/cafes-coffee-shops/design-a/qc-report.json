@@ -1,0 +1,26 @@
+{
+  "presetId": "002-a",
+  "repoName": "website-cafes-coffee-shops-design-a",
+  "buildPassed": true,
+  "testsPassed": false,
+  "statusLabel": "build-ok-qc-partial",
+  "checkedAt": "2026-12-06T13:12:22.423Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": true,
+    "mobileOverflowOk": true,
+    "imagesLoadedOk": false,
+    "seoMetadataOk": true,
+    "innerRoutesOk": true,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "screenshots": {
+    "desktopHome": "presets/cafes-coffee-shops/design-a/screenshots/desktop-home.png",
+    "mobileHome": "presets/cafes-coffee-shops/design-a/screenshots/mobile-home.png",
+    "innerPage": "presets/cafes-coffee-shops/design-a/screenshots/inner-page.png"
+  }
+}

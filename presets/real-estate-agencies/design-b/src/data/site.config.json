@@ -1,0 +1,130 @@
+{
+  "presetId": "053-b",
+  "presetName": "Real estate agencies — Modern Studio",
+  "categoryId": "053",
+  "categoryName": "Real estate agencies",
+  "categorySlug": "real-estate-agencies",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Keystone Urban Homes",
+  "tagline": "Modern Real estate agencies Built for Speed, Clarity & Trust",
+  "description": "Keystone Urban Homes delivers trusted real estate agencies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Keystone Urban Homes",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@real.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Skyline 3BHK Residences",
+      "subtitle": "1,850 sq.ft, clubhouse, river-facing balconies",
+      "priceOrMeta": "₹1.25 Cr",
+      "category": "Apartments"
+    },
+    {
+      "title": "Botanica Villa Plots",
+      "subtitle": "Gated 2,400 sq.ft DTCP/RERA approved plots",
+      "priceOrMeta": "₹68 Lakhs",
+      "category": "Plots"
+    },
+    {
+      "title": "Grade-A Commercial Floors",
+      "subtitle": "Main road frontage retail & IT office spaces",
+      "priceOrMeta": "₹110 / sq.ft",
+      "category": "Commercial"
+    },
+    {
+      "title": "Zero-Hassle Resale Desk",
+      "subtitle": "Verified legal title check & home loan assist",
+      "priceOrMeta": "1% Advisory",
+      "category": "Services"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/real-estate-agencies-hero-b.webp",
+      "alt": "Real estate agencies - Real estate agencies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern Vancouver House\" by pnwra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/real-estate-agencies-about-b.webp",
+      "alt": "Real estate agencies - Real estate agencies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"mogens lassen, systemhuset housing, ordrup 1937\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/real-estate-agencies-showcase-b.webp",
+      "alt": "Real estate agencies - Real estate agencies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Farnsworth House\" by tinyfroglet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/real-estate-agencies-item-1-b.webp",
+      "alt": "Real estate agencies - Real estate agencies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"office building\" by Daveybot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/real-estate-agencies-item-2-b.webp",
+      "alt": "Real estate agencies - Real estate agencies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"egon eiermann, hansaviertel housing, berlin 1954-1961\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

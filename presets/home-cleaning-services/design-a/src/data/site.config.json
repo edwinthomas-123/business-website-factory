@@ -1,0 +1,129 @@
+{
+  "presetId": "105-a",
+  "presetName": "Home cleaning services — Signature Editorial",
+  "categoryId": "105",
+  "categoryName": "Home cleaning services",
+  "categorySlug": "home-cleaning-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#166534",
+    "secondary": "#14532D",
+    "accent": "#D97706",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#14261C",
+    "inkMuted": "#4B5E53",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "PureSpace Deep Clean",
+  "tagline": "PureSpace Deep Clean — Signature Home cleaning services & Curated Craft",
+  "description": "PureSpace Deep Clean delivers trusted home cleaning services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PureSpace Deep Clean",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@home.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Home Deep Cleaning",
+      "subtitle": "Eco-safe descaling, scrubbing & HEPA vacuuming",
+      "priceOrMeta": "From ₹3,499",
+      "category": "Deep Clean"
+    },
+    {
+      "title": "Sofa & Mattress Steam",
+      "subtitle": "Anti-allergen hot-water extraction & stain guard",
+      "priceOrMeta": "₹1,299",
+      "category": "Upholstery"
+    },
+    {
+      "title": "Move-In / Post-Renovation",
+      "subtitle": "Paint-spot removal, glass & cabinet sanitization",
+      "priceOrMeta": "₹6 / sq.ft",
+      "category": "Move-In"
+    },
+    {
+      "title": "Kitchen & Chimney Degrease",
+      "subtitle": "Food-safe heavy grease removal for appliances",
+      "priceOrMeta": "₹1,499",
+      "category": "Kitchen"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/home-cleaning-services-hero-a.webp",
+      "alt": "Home cleaning services - Home cleaning services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"DTTAH: how-to\" by doegox is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/home-cleaning-services-about-a.webp",
+      "alt": "Home cleaning services - Home cleaning services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"bright interior design of modern living room\" by Foto Miki Digital is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/home-cleaning-services-showcase-a.webp",
+      "alt": "Home cleaning services - Home cleaning services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Jigsaw - Coming Soon, Coming Soon\" by Alan Stanton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/home-cleaning-services-item-1-a.webp",
+      "alt": "Home cleaning services - Home cleaning services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"modern dining room interior with sea / ocean view\" by Foto Miki Digital is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/home-cleaning-services-item-2-a.webp",
+      "alt": "Home cleaning services - Home cleaning services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Beautiful Home Interior Living Room\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

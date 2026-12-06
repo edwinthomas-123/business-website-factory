@@ -1,0 +1,132 @@
+{
+  "presetId": "039-b",
+  "presetName": "Medical laboratories and diagnostics — Modern Studio",
+  "categoryId": "039",
+  "categoryName": "Medical laboratories and diagnostics",
+  "categorySlug": "medical-laboratories-diagnostics",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#14B8A6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "BioTrack Clinical Labs",
+  "tagline": "Modern Medical laboratories Built for Speed, Clarity & Trust",
+  "description": "BioTrack Clinical Labs delivers trusted medical laboratories and diagnostics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BioTrack Clinical Labs",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@medical.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Body Wellness Panel",
+      "subtitle": "72 biomarkers including CBC, lipid, thyroid & HbA1c",
+      "priceOrMeta": "Same-Day Report",
+      "category": "Packages"
+    },
+    {
+      "title": "Home Sample Collection",
+      "subtitle": "Certified phlebotomist doorstep pickup (6am–11am)",
+      "priceOrMeta": "Zero Extra Fee",
+      "category": "Home Visit"
+    },
+    {
+      "title": "Digital Ultrasound & X-Ray",
+      "subtitle": "Low-dose high-resolution radiology imaging",
+      "priceOrMeta": "Walk-In / Slot",
+      "category": "Imaging"
+    },
+    {
+      "title": "PCR & Microbiology",
+      "subtitle": "Automated molecular & culture sensitivity assays",
+      "priceOrMeta": "24-Hour Turnaround",
+      "category": "Molecular"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/medical-laboratories-diagnostics-b.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "Goleisureintl (CC BY 4.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/medical-laboratories-diagnostics-b.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Philips Digital Diagnostic\" by Kitmondo.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/medical-laboratories-diagnostics-b.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Citylabs 2.0, #Manchester\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/medical-laboratories-diagnostics-b.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Nurse checks child's temperature with digital thermometer in a clinical setting\" by nenad53 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/medical-laboratories-diagnostics-b.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Monitoring health while using a laptop and taking temperature with a digital thermometer in a cozy workspace\" by nenad53 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

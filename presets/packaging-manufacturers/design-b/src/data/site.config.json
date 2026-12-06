@@ -1,0 +1,130 @@
+{
+  "presetId": "078-b",
+  "presetName": "Packaging manufacturers — Modern Studio",
+  "categoryId": "078",
+  "categoryName": "Packaging manufacturers",
+  "categorySlug": "packaging-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#09090B",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#09090B",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "EcoPack Solutions",
+  "tagline": "Modern Packaging manufacturers Built for Speed, Clarity & Trust",
+  "description": "EcoPack Solutions delivers trusted packaging manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "EcoPack Solutions",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@packaging.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "5-Ply Corrugated Master Cartons",
+      "subtitle": "High ECT burst strength with 4-color flexo print",
+      "priceOrMeta": "MOQ 500 Boxes",
+      "category": "Corrugated"
+    },
+    {
+      "title": "Stand-Up Barrier Pouches",
+      "subtitle": "Matte BOPP/foil zip-lock food-grade pouches",
+      "priceOrMeta": "MOQ 2,500 Pcs",
+      "category": "Flexible"
+    },
+    {
+      "title": "Luxury Rigid Magnetic Boxes",
+      "subtitle": "Custom EVA foam inserts for electronics & gifts",
+      "priceOrMeta": "MOQ 250 Pcs",
+      "category": "Rigid"
+    },
+    {
+      "title": "Compostable Mailers & Tape",
+      "subtitle": "FSC-certified kraft & plant-starch polybags",
+      "priceOrMeta": "Eco Line",
+      "category": "Sustainable"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/packaging-manufacturers-hero-b.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Luxury Gift Box with Gold Foil Stamping for Scarf side view three\" by CustomPackaging is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/packaging-manufacturers-about-b.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Luxury Gift Box with Gold Foil Stamping for Scarf side view one\" by CustomPackaging is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/packaging-manufacturers-showcase-b.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Luxury Gift Box with Gold Foil Stamping for Scarf side view four\" by CustomPackaging is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/packaging-manufacturers-item-1-b.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Luxury Gift Box with Gold Foil Stamping for Scarf side view two\" by CustomPackaging is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/packaging-manufacturers-item-2-b.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Luxury Scarf Cardboard Gift Box Sideview Three\" by CustomPackaging is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

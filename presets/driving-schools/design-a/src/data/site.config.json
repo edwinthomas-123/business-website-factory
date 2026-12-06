@@ -1,0 +1,129 @@
+{
+  "presetId": "051-a",
+  "presetName": "Driving schools — Signature Editorial",
+  "categoryId": "051",
+  "categoryName": "Driving schools",
+  "categorySlug": "driving-schools",
+  "groupName": "Education & Learning",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "SafeSteer Driving Academy",
+  "tagline": "SafeSteer Driving Academy — Signature Driving schools & Curated Craft",
+  "description": "SafeSteer Driving Academy delivers trusted driving schools backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SafeSteer Driving Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@driving.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "4-Wheeler Beginner Course",
+      "subtitle": "20 dual-control practical sessions + road signs",
+      "priceOrMeta": "₹5,500",
+      "category": "Car Training"
+    },
+    {
+      "title": "Automatic & EV Mastery",
+      "subtitle": "City traffic, hill hold & parallel parking drills",
+      "priceOrMeta": "₹4,200",
+      "category": "Automatic"
+    },
+    {
+      "title": "Two-Wheeler Balance & Gear",
+      "subtitle": "Closed-track confidence & road safety training",
+      "priceOrMeta": "₹2,200",
+      "category": "Two-Wheeler"
+    },
+    {
+      "title": "RTO Test & Licence Assist",
+      "subtitle": "Track practice & documentation scheduling",
+      "priceOrMeta": "Included",
+      "category": "Licensing"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/driving-schools-hero-a.webp",
+      "alt": "Driving schools - Driving schools (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Learning to Drive\" by Michel Curi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-schools-about-a.webp",
+      "alt": "Driving schools - Driving schools (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"learning\" by tz1_1zt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-schools-showcase-a.webp",
+      "alt": "Driving schools - Driving schools (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Samara Beach\" by Vamos Car Rental Costa Rica is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-schools-item-1-a.webp",
+      "alt": "Driving schools - Driving schools (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Disaster response study, Accra, Ghana, November 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-schools-item-2-a.webp",
+      "alt": "Driving schools - Driving schools (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Deda Dog Fang\" by John Rees is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

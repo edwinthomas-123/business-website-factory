@@ -1,0 +1,129 @@
+{
+  "presetId": "025-a",
+  "presetName": "IT companies and software development — Signature Editorial",
+  "categoryId": "025",
+  "categoryName": "IT companies and software development",
+  "categorySlug": "it-companies-software-development",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "StrataByte Engineering",
+  "tagline": "StrataByte Engineering — Signature IT companies & Curated Craft",
+  "description": "StrataByte Engineering delivers trusted it companies and software development backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "StrataByte Engineering",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@it.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Web & SaaS Platforms",
+      "subtitle": "Next.js, TypeScript & PostgreSQL scalable builds",
+      "priceOrMeta": "4–10 Weeks",
+      "category": "Engineering"
+    },
+    {
+      "title": "iOS & Android Mobile Apps",
+      "subtitle": "Cross-platform Flutter/React Native with CI/CD",
+      "priceOrMeta": "6–12 Weeks",
+      "category": "Mobile"
+    },
+    {
+      "title": "Cloud & DevOps Modernization",
+      "subtitle": "Kubernetes, AWS/GCP Terraform & zero-downtime",
+      "priceOrMeta": "Retainer / Project",
+      "category": "Cloud"
+    },
+    {
+      "title": "AI Workflow Automation",
+      "subtitle": "Custom LLM RAG pipelines & ERP integrations",
+      "priceOrMeta": "Custom Scope",
+      "category": "AI Systems"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/it-companies-software-developmen-a.webp",
+      "alt": "IT companies and software development - IT companies and software development (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Women In Tech - 82\" by wocintechchat.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/it-companies-software-developmen-a.webp",
+      "alt": "IT companies and software development - IT companies and software development (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Women In Tech - 94\" by wocintechchat.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/it-companies-software-developmen-a.webp",
+      "alt": "IT companies and software development - IT companies and software development (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Women In Tech - 66\" by wocintechchat.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/it-companies-software-developmen-a.webp",
+      "alt": "IT companies and software development - IT companies and software development (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Women In Tech - 91 copy\" by wocintechchat.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/it-companies-software-developmen-a.webp",
+      "alt": "IT companies and software development - IT companies and software development (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Women In Tech - 84\" by wocintechchat.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

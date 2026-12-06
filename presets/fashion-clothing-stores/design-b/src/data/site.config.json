@@ -1,0 +1,130 @@
+{
+  "presetId": "013-b",
+  "presetName": "Fashion and clothing stores — Modern Studio",
+  "categoryId": "013",
+  "categoryName": "Fashion and clothing stores",
+  "categorySlug": "fashion-clothing-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Kinetix Street Apparel",
+  "tagline": "Modern Fashion Built for Speed, Clarity & Trust",
+  "description": "Kinetix Street Apparel delivers trusted fashion and clothing stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kinetix Street Apparel",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@fashion.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Handloom Linen Blazer",
+      "subtitle": "Breathable European flax tailored unstructured cut",
+      "priceOrMeta": "₹4,890",
+      "category": "Outerwear"
+    },
+    {
+      "title": "Organic Cotton Kurta Set",
+      "subtitle": "Natural indigo dyed two-piece festive ensemble",
+      "priceOrMeta": "₹3,250",
+      "category": "Ethnic"
+    },
+    {
+      "title": "Selvedge Raw Denim",
+      "subtitle": "13oz Japanese twill straight-fit jeans",
+      "priceOrMeta": "₹3,600",
+      "category": "Denim"
+    },
+    {
+      "title": "Silk Crepe Midi Dress",
+      "subtitle": "Fluid drape evening silhouette in emerald",
+      "priceOrMeta": "₹5,400",
+      "category": "Dresses"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/fashion-clothing-stores-hero-b.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"FISIK retail shop under construction\" by jheffryswid™ d e s i g n is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fashion-clothing-stores-about-b.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Retail shop window display\" by renaissancechambara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fashion-clothing-stores-showcase-b.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A retail shop owner at Sirpur, Chattisgarh, India.\" by M Prem Kumar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/fashion-clothing-stores-item-1-b.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Retail shop window display\" by renaissancechambara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/fashion-clothing-stores-item-2-b.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Transylvanian Retail Shop\" by Leon Hart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

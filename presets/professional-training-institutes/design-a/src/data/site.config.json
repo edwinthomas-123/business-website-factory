@@ -1,0 +1,129 @@
+{
+  "presetId": "047-a",
+  "presetName": "Professional training institutes — Signature Editorial",
+  "categoryId": "047",
+  "categoryName": "Professional training institutes",
+  "categorySlug": "professional-training-institutes",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "SkillForge Pro Institute",
+  "tagline": "SkillForge Pro Institute — Signature Professional training institutes & Curated Craft",
+  "description": "SkillForge Pro Institute delivers trusted professional training institutes backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SkillForge Pro Institute",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@professional.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full-Stack Engineering",
+      "subtitle": "React, Node.js, SQL & live capstone deployment",
+      "priceOrMeta": "16 Weeks",
+      "category": "Software"
+    },
+    {
+      "title": "Applied Data Analytics",
+      "subtitle": "Python, Power BI, SQL & business storytelling",
+      "priceOrMeta": "12 Weeks",
+      "category": "Data"
+    },
+    {
+      "title": "Digital Marketing Mastery",
+      "subtitle": "Performance ads, SEO & portfolio projects",
+      "priceOrMeta": "10 Weeks",
+      "category": "Marketing"
+    },
+    {
+      "title": "Placement & Mock Interviews",
+      "subtitle": "Resume reviews & hiring partner drives",
+      "priceOrMeta": "Included",
+      "category": "Career Support"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/professional-training-institutes-a.webp",
+      "alt": "Professional training institutes - Professional training institutes (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Army scientists bring math into focus for teachers\" by U.S. Army Combat Capabilities Development Command is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/professional-training-institutes-a.webp",
+      "alt": "Professional training institutes - Professional training institutes (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tropical Medicine Course 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/professional-training-institutes-a.webp",
+      "alt": "Professional training institutes - Professional training institutes (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tropical Medicine Course 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/professional-training-institutes-a.webp",
+      "alt": "Professional training institutes - Professional training institutes (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Tropical Medicine Course 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/professional-training-institutes-a.webp",
+      "alt": "Professional training institutes - Professional training institutes (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Tropical Medicine Course 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

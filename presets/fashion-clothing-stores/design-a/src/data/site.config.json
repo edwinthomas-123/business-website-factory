@@ -1,0 +1,129 @@
+{
+  "presetId": "013-a",
+  "presetName": "Fashion and clothing stores — Signature Editorial",
+  "categoryId": "013",
+  "categoryName": "Fashion and clothing stores",
+  "categorySlug": "fashion-clothing-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Atelier Loom & Silk",
+  "tagline": "Atelier Loom & Silk — Signature Fashion & Curated Craft",
+  "description": "Atelier Loom & Silk delivers trusted fashion and clothing stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Atelier Loom & Silk",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@fashion.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Handloom Linen Blazer",
+      "subtitle": "Breathable European flax tailored unstructured cut",
+      "priceOrMeta": "₹4,890",
+      "category": "Outerwear"
+    },
+    {
+      "title": "Organic Cotton Kurta Set",
+      "subtitle": "Natural indigo dyed two-piece festive ensemble",
+      "priceOrMeta": "₹3,250",
+      "category": "Ethnic"
+    },
+    {
+      "title": "Selvedge Raw Denim",
+      "subtitle": "13oz Japanese twill straight-fit jeans",
+      "priceOrMeta": "₹3,600",
+      "category": "Denim"
+    },
+    {
+      "title": "Silk Crepe Midi Dress",
+      "subtitle": "Fluid drape evening silhouette in emerald",
+      "priceOrMeta": "₹5,400",
+      "category": "Dresses"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/fashion-clothing-stores-hero-a.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Solitude\" by Mortimer62 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/fashion-clothing-stores-about-a.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"purple satin dress\" by striatic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fashion-clothing-stores-showcase-a.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Melanie Parsa\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fashion-clothing-stores-item-1-a.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Sandra Sully\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fashion-clothing-stores-item-2-a.webp",
+      "alt": "Fashion and clothing stores - Fashion and clothing stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Melanie Parsa\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

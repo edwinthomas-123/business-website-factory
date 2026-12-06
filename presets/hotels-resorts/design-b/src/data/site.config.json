@@ -1,0 +1,130 @@
+{
+  "presetId": "007-b",
+  "presetName": "Hotels and resorts — Modern Studio",
+  "categoryId": "007",
+  "categoryName": "Hotels and resorts",
+  "categorySlug": "hotels-resorts",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Solstice Coastal Resort",
+  "tagline": "Modern Hotels Built for Speed, Clarity & Trust",
+  "description": "Solstice Coastal Resort delivers trusted hotels and resorts backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Solstice Coastal Resort",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@hotels.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Oceanfront Pool Villa",
+      "subtitle": "Private plunge pool, king bed, ocean deck (85 sqm)",
+      "priceOrMeta": "₹14,500 / night",
+      "category": "Villas"
+    },
+    {
+      "title": "Heritage Courtyard Suite",
+      "subtitle": "Teak furnishings, soaking tub, garden terrace",
+      "priceOrMeta": "₹9,200 / night",
+      "category": "Suites"
+    },
+    {
+      "title": "Ayurveda Wellness Retreat",
+      "subtitle": "3-night stay with spa therapies & dining",
+      "priceOrMeta": "₹28,000 / pkg",
+      "category": "Packages"
+    },
+    {
+      "title": "Horizon Club Room",
+      "subtitle": "Panoramic views with executive lounge access",
+      "priceOrMeta": "₹7,400 / night",
+      "category": "Rooms"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/hotels-resorts-hero-b.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The Standard Hotel - Boutique Hotel Lobby | 110924-2219-jikatu\" by jikatu is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/hotels-resorts-about-b.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Presidential suite vestibule, recently B Smith's restaurant and future boutique hotel lobby. Love the curved doors\" by Payton Chung is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hotels-resorts-showcase-b.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Greenhost Boutique Hotel Lobby - green hotel Yogyakarta Travel Guide\" by CharlieOnTravel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hotels-resorts-item-1-b.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"161029 2058 MX Tlaquepaque - Quinta Don Jose Boutique Hotel, lobby, the skeleton figures are called Catrinas, originally meant to mock the ruling aristocracy\" by cultivar413 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hotels-resorts-item-2-b.webp",
+      "alt": "Hotels and resorts - Hotels and resorts (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"161029 2055 MX Tlaquepaque - Quinta Don Jose Boutique Hotel, lobby, the skeleton figures are called Catrinas, originally meant to mock the ruling aristocracy\" by cultivar413 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

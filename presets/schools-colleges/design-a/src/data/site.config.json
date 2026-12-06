@@ -1,0 +1,129 @@
+{
+  "presetId": "045-a",
+  "presetName": "Schools and colleges — Signature Editorial",
+  "categoryId": "045",
+  "categoryName": "Schools and colleges",
+  "categorySlug": "schools-colleges",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Oakridge International Academy",
+  "tagline": "Oakridge International Academy — Signature Schools & Curated Craft",
+  "description": "Oakridge International Academy delivers trusted schools and colleges backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Oakridge International Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@schools.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "K-12 CBSE & IB Curriculum",
+      "subtitle": "Inquiry-led STEM, humanities & robotics labs",
+      "priceOrMeta": "Grades 1–12",
+      "category": "Schooling"
+    },
+    {
+      "title": "Undergraduate Honours",
+      "subtitle": "B.Sc, BBA & B.Com with industry internships",
+      "priceOrMeta": "3–4 Years",
+      "category": "College"
+    },
+    {
+      "title": "Athletics & Arts Campus",
+      "subtitle": "Olympic track, swimming pool & MakerSpace",
+      "priceOrMeta": "Co-Curricular",
+      "category": "Campus Life"
+    },
+    {
+      "title": "Merit Scholarship Program",
+      "subtitle": "Need & merit-based annual tuition grants",
+      "priceOrMeta": "Applications Open",
+      "category": "Admissions"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/schools-colleges-hero-a.webp",
+      "alt": "Schools and colleges - Schools and colleges (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Suzzallo Library, University of Washington, circa 1985\" by Seattle Municipal Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/schools-colleges-about-a.webp",
+      "alt": "Schools and colleges - Schools and colleges (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Night View of The Geisel Library, University of California San Diego\" by o palsson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/schools-colleges-showcase-a.webp",
+      "alt": "Schools and colleges - Schools and colleges (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"University of Michigan Library Card Catalog\" by dfulmer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/schools-colleges-item-1-a.webp",
+      "alt": "Schools and colleges - Schools and colleges (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Yale University's Beinecke Rare Book and Manuscript Library\" by Lauren Manning is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/schools-colleges-item-2-a.webp",
+      "alt": "Schools and colleges - Schools and colleges (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Harvard Business School - Baker Library\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

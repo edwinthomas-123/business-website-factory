@@ -1,0 +1,129 @@
+{
+  "presetId": "031-a",
+  "presetName": "Recruitment and HR agencies — Signature Editorial",
+  "categoryId": "031",
+  "categoryName": "Recruitment and HR agencies",
+  "categorySlug": "recruitment-hr-agencies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "TalentBridge Executive Search",
+  "tagline": "TalentBridge Executive Search — Signature Recruitment & Curated Craft",
+  "description": "TalentBridge Executive Search delivers trusted recruitment and hr agencies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TalentBridge Executive Search",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@recruitment.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Executive & Tech Hiring",
+      "subtitle": "Vetted engineering, product & leadership shortlists",
+      "priceOrMeta": "Success Fee",
+      "category": "Hiring"
+    },
+    {
+      "title": "HR Compliance & Payroll",
+      "subtitle": "Offer letters, onboarding, PF/ESI & attendance SOPs",
+      "priceOrMeta": "Per Seat / Mo",
+      "category": "HR Ops"
+    },
+    {
+      "title": "Campus & Bulk Drives",
+      "subtitle": "Structured assessment centers for high-growth teams",
+      "priceOrMeta": "Project Basis",
+      "category": "Volume"
+    },
+    {
+      "title": "Culture & Appraisal Design",
+      "subtitle": "OKR frameworks & compensation benchmarking",
+      "priceOrMeta": "Advisory",
+      "category": "People Strategy"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/recruitment-hr-agencies-hero-a.webp",
+      "alt": "Recruitment and HR agencies - Recruitment and HR agencies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Oregon DMV\" by OregonDOT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/recruitment-hr-agencies-about-a.webp",
+      "alt": "Recruitment and HR agencies - Recruitment and HR agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Interview\" by Alan Cleaver is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/recruitment-hr-agencies-showcase-a.webp",
+      "alt": "Recruitment and HR agencies - Recruitment and HR agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Career Fair at College of DuPage 2014 58\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/recruitment-hr-agencies-item-1-a.webp",
+      "alt": "Recruitment and HR agencies - Recruitment and HR agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"ACS Job Fair, USAG Humphreys, 110930\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/recruitment-hr-agencies-item-2-a.webp",
+      "alt": "Recruitment and HR agencies - Recruitment and HR agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Career Fair at College of DuPage 2014 29\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

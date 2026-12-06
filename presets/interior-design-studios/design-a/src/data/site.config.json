@@ -1,0 +1,129 @@
+{
+  "presetId": "056-a",
+  "presetName": "Interior design studios — Signature Editorial",
+  "categoryId": "056",
+  "categoryName": "Interior design studios",
+  "categorySlug": "interior-design-studios",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1F2937",
+    "secondary": "#111827",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Atelier Aura Interiors",
+  "tagline": "Atelier Aura Interiors — Signature Interior design studios & Curated Craft",
+  "description": "Atelier Aura Interiors delivers trusted interior design studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Atelier Aura Interiors",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@interior.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Home Turnkey Interiors",
+      "subtitle": "Modular kitchen, wardrobes, false ceiling & decor",
+      "priceOrMeta": "45-Day Delivery",
+      "category": "Residential"
+    },
+    {
+      "title": "Modular Kitchen Systems",
+      "subtitle": "BWP marine ply, Hettich hardware & quartz counters",
+      "priceOrMeta": "From ₹1.8 Lakhs",
+      "category": "Kitchens"
+    },
+    {
+      "title": "Boutique Retail & Cafes",
+      "subtitle": "Brand-aligned spatial design, lighting & millwork",
+      "priceOrMeta": "Commercial",
+      "category": "Hospitality"
+    },
+    {
+      "title": "3D Moodboards & Styling",
+      "subtitle": "Furniture curation, soft furnishings & art",
+      "priceOrMeta": "Consultation",
+      "category": "Styling"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/interior-design-studios-hero-a.webp",
+      "alt": "Interior design studios - Interior design studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"interiors\" by tommerton2010 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/interior-design-studios-about-a.webp",
+      "alt": "Interior design studios - Interior design studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"interiors\" by tommerton2010 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/interior-design-studios-showcase-a.webp",
+      "alt": "Interior design studios - Interior design studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"interiors\" by tommerton2010 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/interior-design-studios-item-1-a.webp",
+      "alt": "Interior design studios - Interior design studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"interiors\" by tommerton2010 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/interior-design-studios-item-2-a.webp",
+      "alt": "Interior design studios - Interior design studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"interiors\" by tommerton2010 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "034-b",
+  "presetName": "Logistics and courier companies — Modern Studio",
+  "categoryId": "034",
+  "categoryName": "Logistics and courier companies",
+  "categorySlug": "logistics-courier-companies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0EA5E9",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "GridLine Logistics",
+  "tagline": "Modern Logistics Built for Speed, Clarity & Trust",
+  "description": "GridLine Logistics delivers trusted logistics and courier companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GridLine Logistics",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@logistics.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Same-Day Hyperlocal Courier",
+      "subtitle": "Live GPS-tracked 2-wheeler & van dispatch",
+      "priceOrMeta": "From ₹65 / parcel",
+      "category": "Express"
+    },
+    {
+      "title": "FTL & PTL Surface Freight",
+      "subtitle": "Pan-India scheduled linehaul with e-POD",
+      "priceOrMeta": "Per Kg / Ton",
+      "category": "Freight"
+    },
+    {
+      "title": "Fulfillment & Warehousing",
+      "subtitle": "Barcode WMS inventory, pick-pack & COD",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "3PL"
+    },
+    {
+      "title": "Cold-Chain Pharma & Food",
+      "subtitle": "Temperature-logged reefer vehicles (-18°C to +8°C)",
+      "priceOrMeta": "Custom Route",
+      "category": "Cold Chain"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/logistics-courier-companies-hero-b.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"USACE donates office furniture to international nonprofit in Romania\" by USACE Europe District is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/logistics-courier-companies-abou-b.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"USACE donates office furniture to international nonprofit in Romania\" by USACE Europe District is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/logistics-courier-companies-show-b.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"USACE donates office furniture to international nonprofit in Romania\" by USACE Europe District is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/logistics-courier-companies-item-b.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Tahoe Reno Industrial Center, Nevada\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/logistics-courier-companies-item-b.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"22-0008-152\" by NavyMedicine is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

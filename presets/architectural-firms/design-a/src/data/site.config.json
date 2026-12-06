@@ -1,0 +1,129 @@
+{
+  "presetId": "055-a",
+  "presetName": "Architectural firms — Signature Editorial",
+  "categoryId": "055",
+  "categoryName": "Architectural firms",
+  "categorySlug": "architectural-firms",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#292524",
+    "secondary": "#1C1917",
+    "accent": "#A16207",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#F1EFEA",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Studio Vastu & Form",
+  "tagline": "Studio Vastu & Form — Signature Architectural firms & Curated Craft",
+  "description": "Studio Vastu & Form delivers trusted architectural firms backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Studio Vastu & Form",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@architectural.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Bespoke Residence Design",
+      "subtitle": "Site climate study, 3D BIM & GFC working drawings",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Architecture"
+    },
+    {
+      "title": "Commercial & Hospitality",
+      "subtitle": "Master planning, facade engineering & lighting",
+      "priceOrMeta": "Full Scope",
+      "category": "Commercial"
+    },
+    {
+      "title": "Heritage Restoration",
+      "subtitle": "Adaptive reuse of traditional timber & laterite homes",
+      "priceOrMeta": "Consultation",
+      "category": "Conservation"
+    },
+    {
+      "title": "3D Photorealistic Walkthrough",
+      "subtitle": "VR-ready daylight & material visualization",
+      "priceOrMeta": "2 Weeks",
+      "category": "Visualization"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/architectural-firms-hero-a.webp",
+      "alt": "Architectural firms - Architectural firms (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern Art Museum, Munich\" by o palsson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/architectural-firms-about-a.webp",
+      "alt": "Architectural firms - Architectural firms (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Concrete House in Vancouver\" by pnwra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/architectural-firms-showcase-a.webp",
+      "alt": "Architectural firms - Architectural firms (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"free texture, concrete modern architecture KHRAS station, bumpmap, seier+seier\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/architectural-firms-item-1-a.webp",
+      "alt": "Architectural firms - Architectural firms (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ceiling detail, Washington DC Metro\" by o palsson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/architectural-firms-item-2-a.webp",
+      "alt": "Architectural firms - Architectural firms (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lady in red\" by d26b73 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

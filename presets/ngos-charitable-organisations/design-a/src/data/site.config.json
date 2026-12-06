@@ -1,0 +1,129 @@
+{
+  "presetId": "100-a",
+  "presetName": "NGOs and charitable organisations — Signature Editorial",
+  "categoryId": "100",
+  "categoryName": "NGOs and charitable organisations",
+  "categorySlug": "ngos-charitable-organisations",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1D4ED8",
+    "secondary": "#1E3A8A",
+    "accent": "#0D9488",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "HopeBridge Foundation",
+  "tagline": "HopeBridge Foundation — Signature NGOs & Curated Craft",
+  "description": "HopeBridge Foundation delivers trusted ngos and charitable organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "HopeBridge Foundation",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@ngos.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Digital Classrooms Initiative",
+      "subtitle": "Equipping 45 rural schools with solar tablets",
+      "priceOrMeta": "12,000 Students",
+      "category": "Education"
+    },
+    {
+      "title": "Zero-Hunger Community Kitchen",
+      "subtitle": "Nutritious midday meals across 8 districts",
+      "priceOrMeta": "3,500 Meals/Day",
+      "category": "Nutrition"
+    },
+    {
+      "title": "Volunteer Weekend Drives",
+      "subtitle": "Join mentoring, clean-up & medical camps",
+      "priceOrMeta": "Open Sign-Up",
+      "category": "Volunteer"
+    },
+    {
+      "title": "80G Transparent Annual Reports",
+      "subtitle": "Audited impact ledger & CSR partnership briefs",
+      "priceOrMeta": "Verified Trust",
+      "category": "Governance"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/ngos-charitable-organisations-he-a.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"California Marine awarded for community service in Times Square-ceremony prior to Afghan deployment [Image 3 of 3]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/ngos-charitable-organisations-ab-a.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"California Marine awarded for community service in Times Square-ceremony prior to Afghan deployment [Image 2 of 3]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/ngos-charitable-organisations-sh-a.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"California Marine awarded for community service in Times Square-ceremony prior to Afghan deployment\" by NYCMarines is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/ngos-charitable-organisations-it-a.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"California Marine awarded for community service in Times Square-ceremony prior to Afghan deployment\" by NYCMarines is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/ngos-charitable-organisations-it-a.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"California Marine awarded for community service in Times Square-ceremony prior to Afghan deployment\" by NYCMarines is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

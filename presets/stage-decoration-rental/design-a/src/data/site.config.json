@@ -1,0 +1,129 @@
+{
+  "presetId": "089-a",
+  "presetName": "Stage decoration and rental — Signature Editorial",
+  "categoryId": "089",
+  "categoryName": "Stage decoration and rental",
+  "categorySlug": "stage-decoration-rental",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#4C1D95",
+    "secondary": "#2E1065",
+    "accent": "#D97706",
+    "surface": "#FFFDF9",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Marquee & Bloom Rentals",
+  "tagline": "Marquee & Bloom Rentals — Signature Stage decoration & Curated Craft",
+  "description": "Marquee & Bloom Rentals delivers trusted stage decoration and rental backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Marquee & Bloom Rentals",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@stage.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Floral & Drape Stage Sets",
+      "subtitle": "Custom 30ft backdrops with warm Edison lighting",
+      "priceOrMeta": "From ₹35,000",
+      "category": "Decor"
+    },
+    {
+      "title": "German Hanger & Waterproof Tents",
+      "subtitle": "Clear-span AC pavilions for 200–2,000 guests",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Structures"
+    },
+    {
+      "title": "P3 LED Wall & Sound Truss",
+      "subtitle": "High-brightness modular screens & line-array audio",
+      "priceOrMeta": "Per Day",
+      "category": "AV Rental"
+    },
+    {
+      "title": "Chiavari Chairs & Lounge Sets",
+      "subtitle": "Velvet sofas, cocktail tables & linen tableware",
+      "priceOrMeta": "Catalog Rental",
+      "category": "Furniture"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/stage-decoration-rental-hero-a.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"DSCF0641: a group of people standing around in costume\" by PattayaPatrol is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/stage-decoration-rental-about-a.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"china canopy on rental in gurgaon delhi ncr\" by videek is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/stage-decoration-rental-showcase-a.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"china canopy on rental in gurgaon delhi ncr\" by videek is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/stage-decoration-rental-item-1-a.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"china canopy on rental in gurgaon delhi ncr\" by videek is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/stage-decoration-rental-item-2-a.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"china canopy on rental in gurgaon delhi ncr\" by videek is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

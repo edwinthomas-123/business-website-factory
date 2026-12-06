@@ -1,0 +1,130 @@
+{
+  "presetId": "015-b",
+  "presetName": "Jewellery and gold shops — Modern Studio",
+  "categoryId": "015",
+  "categoryName": "Jewellery and gold shops",
+  "categorySlug": "jewellery-gold-shops",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Lumina Fine Studio",
+  "tagline": "Modern Jewellery Built for Speed, Clarity & Trust",
+  "description": "Lumina Fine Studio delivers trusted jewellery and gold shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Lumina Fine Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@jewellery.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "22K Temple Choker",
+      "subtitle": "BIS Hallmarked antique filigree craftsmanship (32g)",
+      "priceOrMeta": "₹2,48,000",
+      "category": "Bridal Gold"
+    },
+    {
+      "title": "Solitaire Halo Ring",
+      "subtitle": "IGI Certified 0.75ct VVS1 diamond in 18K rose gold",
+      "priceOrMeta": "₹1,15,000",
+      "category": "Diamonds"
+    },
+    {
+      "title": "Kundan Polki Jhumkas",
+      "subtitle": "Uncut stones set in 22K yellow gold",
+      "priceOrMeta": "₹78,500",
+      "category": "Earrings"
+    },
+    {
+      "title": "Minimalist Everyday Chain",
+      "subtitle": "18K solid gold box chain with bezel charm",
+      "priceOrMeta": "₹24,900",
+      "category": "Daily Wear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/jewellery-gold-shops-hero-b.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Pair Mulberry Earrings (11th-10th century\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/jewellery-gold-shops-about-b.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hoop Earring (7th century BCE)\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/jewellery-gold-shops-showcase-b.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Earring (1st century CE) Roman\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/jewellery-gold-shops-item-1-b.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Earrings\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "src": "/images/catalog/jewellery-gold-shops-item-2-b.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Earrings\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/."
+    }
+  ]
+}

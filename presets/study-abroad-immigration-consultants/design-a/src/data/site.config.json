@@ -1,0 +1,129 @@
+{
+  "presetId": "050-a",
+  "presetName": "Study abroad and immigration consultants — Signature Editorial",
+  "categoryId": "050",
+  "categoryName": "Study abroad and immigration consultants",
+  "categorySlug": "study-abroad-immigration-consultants",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#312E81",
+    "secondary": "#1E1B4B",
+    "accent": "#D97706",
+    "surface": "#FCFBF7",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "GlobalPath Overseas",
+  "tagline": "GlobalPath Overseas — Signature Study abroad & Curated Craft",
+  "description": "GlobalPath Overseas delivers trusted study abroad and immigration consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GlobalPath Overseas",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@study.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "University Shortlisting",
+      "subtitle": "Profile evaluation for UK, Germany, Canada & Australia",
+      "priceOrMeta": "Free Initial Call",
+      "category": "Admissions"
+    },
+    {
+      "title": "SOP & Scholarship Guidance",
+      "subtitle": "Editorial review for statements & funding grants",
+      "priceOrMeta": "Included",
+      "category": "Applications"
+    },
+    {
+      "title": "Visa Documentation Audit",
+      "subtitle": "Financial checklist & mock embassy interviews",
+      "priceOrMeta": "End-to-End",
+      "category": "Visa Desk"
+    },
+    {
+      "title": "Pre-Departure Briefing",
+      "subtitle": "Accommodation, forex & health cover orientation",
+      "priceOrMeta": "Student Support",
+      "category": "Onboarding"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/study-abroad-immigration-consult-a.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Georgetown University, Washington, D.C.\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/study-abroad-immigration-consult-a.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Newark, Delaware, including the University of Delaware\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/study-abroad-immigration-consult-a.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Newark, Delaware, including the University of Delaware\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/study-abroad-immigration-consult-a.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Inquiry into EU funding opportunities 2014-2020 / Ymchwiliad i gyfleoedd cyllido yr UE 2014-2020\" by National Assembly For Wales / Cynulliad Cymru is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/study-abroad-immigration-consult-a.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Inquiry into EU funding opportunities 2014-2020 / Ymchwiliad i gyfleoedd cyllido yr UE 2014-2020\" by National Assembly For Wales / Cynulliad Cymru is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

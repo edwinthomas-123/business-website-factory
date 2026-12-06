@@ -1,0 +1,130 @@
+{
+  "presetId": "045-b",
+  "presetName": "Schools and colleges — Modern Studio",
+  "categoryId": "045",
+  "categoryName": "Schools and colleges",
+  "categorySlug": "schools-colleges",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#1E1B4B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Horizon Institute of Studies",
+  "tagline": "Modern Schools Built for Speed, Clarity & Trust",
+  "description": "Horizon Institute of Studies delivers trusted schools and colleges backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Horizon Institute of Studies",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@schools.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "K-12 CBSE & IB Curriculum",
+      "subtitle": "Inquiry-led STEM, humanities & robotics labs",
+      "priceOrMeta": "Grades 1–12",
+      "category": "Schooling"
+    },
+    {
+      "title": "Undergraduate Honours",
+      "subtitle": "B.Sc, BBA & B.Com with industry internships",
+      "priceOrMeta": "3–4 Years",
+      "category": "College"
+    },
+    {
+      "title": "Athletics & Arts Campus",
+      "subtitle": "Olympic track, swimming pool & MakerSpace",
+      "priceOrMeta": "Co-Curricular",
+      "category": "Campus Life"
+    },
+    {
+      "title": "Merit Scholarship Program",
+      "subtitle": "Need & merit-based annual tuition grants",
+      "priceOrMeta": "Applications Open",
+      "category": "Admissions"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/schools-colleges-hero-b.webp",
+      "alt": "Schools and colleges - Schools and colleges (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"College of DuPage 2014 Commencement Ceremony 167\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/schools-colleges-about-b.webp",
+      "alt": "Schools and colleges - Schools and colleges (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Career Fair at College of DuPage 2014 16\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/schools-colleges-showcase-b.webp",
+      "alt": "Schools and colleges - Schools and colleges (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"New Student Orientation Fall 2013 47\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/schools-colleges-item-1-b.webp",
+      "alt": "Schools and colleges - Schools and colleges (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Campus Fall 2013 48\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/schools-colleges-item-2-b.webp",
+      "alt": "Schools and colleges - Schools and colleges (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"College of DuPage 2014 Commencement Ceremony 65\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "075-a",
+  "presetName": "Driving and transport services — Signature Editorial",
+  "categoryId": "075",
+  "categoryName": "Driving and transport services",
+  "categorySlug": "driving-transport-services",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#DC2626",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "SafeTransit Mobility",
+  "tagline": "SafeTransit Mobility — Signature Driving & Curated Craft",
+  "description": "SafeTransit Mobility delivers trusted driving and transport services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SafeTransit Mobility",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@driving.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Corporate Employee Shuttle",
+      "subtitle": "GPS-tracked AC coaches with live parent/HR alerts",
+      "priceOrMeta": "Monthly Route",
+      "category": "Corporate"
+    },
+    {
+      "title": "24/7 Airport & Outstation",
+      "subtitle": "Verified uniformed chauffeurs & fixed transparent fares",
+      "priceOrMeta": "₹16 / km",
+      "category": "Outstation"
+    },
+    {
+      "title": "Event Guest Fleet",
+      "subtitle": "Dedicated sedans & vans for weddings & summits",
+      "priceOrMeta": "Per Day",
+      "category": "Events"
+    },
+    {
+      "title": "School & Campus Transport",
+      "subtitle": "CCTV-equipped buses with female attendants",
+      "priceOrMeta": "Term Contract",
+      "category": "Institutional"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/driving-transport-services-hero-a.webp",
+      "alt": "Driving and transport services - Driving and transport services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Funny Shuttle Bus Between Terminals At Dulles Airport\" by paul_houle is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-transport-services-about-a.webp",
+      "alt": "Driving and transport services - Driving and transport services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Grand Canyon National Park South Entrance Station 1116\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-transport-services-showc-a.webp",
+      "alt": "Driving and transport services - Driving and transport services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"NYCT_4576\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-transport-services-item--a.webp",
+      "alt": "Driving and transport services - Driving and transport services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Grand Canyon National Park: South Entrance Sign 0101 World Heritage Site\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-transport-services-item--a.webp",
+      "alt": "Driving and transport services - Driving and transport services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Grand Canyon National Park South Entrance Sign 9182\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

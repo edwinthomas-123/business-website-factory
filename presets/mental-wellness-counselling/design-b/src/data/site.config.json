@@ -1,0 +1,132 @@
+{
+  "presetId": "043-b",
+  "presetName": "Mental wellness and counselling — Modern Studio",
+  "categoryId": "043",
+  "categoryName": "Mental wellness and counselling",
+  "categorySlug": "mental-wellness-counselling",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#14B8A6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "AnchorSpace Therapy",
+  "tagline": "Modern Mental wellness Built for Speed, Clarity & Trust",
+  "description": "AnchorSpace Therapy delivers trusted mental wellness and counselling backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "AnchorSpace Therapy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@mental.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Individual Counselling",
+      "subtitle": "Evidence-based CBT & person-centered sessions",
+      "priceOrMeta": "50 Mins",
+      "category": "1-on-1"
+    },
+    {
+      "title": "Couples & Family Therapy",
+      "subtitle": "Guided communication & relationship support",
+      "priceOrMeta": "60 Mins",
+      "category": "Family"
+    },
+    {
+      "title": "Workplace Stress & Burnout",
+      "subtitle": "Confidential EAP workshops & executive support",
+      "priceOrMeta": "Online / In-Person",
+      "category": "Corporate"
+    },
+    {
+      "title": "Adolescent Support",
+      "subtitle": "Safe space for exam anxiety & life transitions",
+      "priceOrMeta": "By Appointment",
+      "category": "Youth"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/mental-wellness-counselling-hero-b.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"RHS Chelsea Flower Show 2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/mental-wellness-counselling-abou-b.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"RHS Chelsea Flower Show 2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/mental-wellness-counselling-show-b.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"RHS Chelsea Flower Show 2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/mental-wellness-counselling-item-b.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Maharajas' Express - Presidential Suite, lounge\" by Luxury Train Club is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/mental-wellness-counselling-item-b.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Matt Senjem Mill City Hot Club Bassist\" by Me in ME is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

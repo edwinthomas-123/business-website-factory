@@ -1,0 +1,129 @@
+{
+  "presetId": "012-a",
+  "presetName": "Sweet shops and confectionery — Signature Editorial",
+  "categoryId": "012",
+  "categoryName": "Sweet shops and confectionery",
+  "categorySlug": "sweet-shops-confectionery",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A2F",
+    "secondary": "#14241D",
+    "accent": "#C59B43",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#EFECE4",
+    "ink": "#171C19",
+    "inkMuted": "#525B56",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Swarna Mithai Atelier",
+  "tagline": "Swarna Mithai Atelier — Signature Sweet shops & Curated Craft",
+  "description": "Swarna Mithai Atelier delivers trusted sweet shops and confectionery backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Swarna Mithai Atelier",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@sweet.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Royal Kaju Katli Box",
+      "subtitle": "Pure cashew & silver leaf artisanal fudge (500g)",
+      "priceOrMeta": "₹620",
+      "category": "Traditional"
+    },
+    {
+      "title": "Ghee Mysore Pak",
+      "subtitle": "Melt-in-mouth roasted gram & A2 cow ghee",
+      "priceOrMeta": "₹480",
+      "category": "Traditional"
+    },
+    {
+      "title": "Festive Assorted Hamper",
+      "subtitle": "24-piece gold-embossed celebration gift box",
+      "priceOrMeta": "₹1,450",
+      "category": "Gifting"
+    },
+    {
+      "title": "Hazelnut Praline Truffles",
+      "subtitle": "Hand-tempered Belgian dark chocolate (12 pcs)",
+      "priceOrMeta": "₹790",
+      "category": "Chocolates"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/sweet-shops-confectionery-hero-a.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"File:Kheer with dates added, Indian Sweets Mithai Desserts.jpg\" by Pritya Books is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/sweet-shops-confectionery-about-a.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Naral Vadi (Coconut Burfi)\" by spurekar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/sweet-shops-confectionery-showca-a.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"mithaas sweets\" by goodiesfirst is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sweet-shops-confectionery-item-1-a.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"mithaas sweets open\" by goodiesfirst is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sweet-shops-confectionery-item-2-a.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Laddoo\" by spurekar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

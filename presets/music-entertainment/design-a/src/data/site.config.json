@@ -1,0 +1,129 @@
+{
+  "presetId": "088-a",
+  "presetName": "Music and entertainment — Signature Editorial",
+  "categoryId": "088",
+  "categoryName": "Music and entertainment",
+  "categorySlug": "music-entertainment",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#831843",
+    "secondary": "#500724",
+    "accent": "#E11D48",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#1F2937",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Harmonia Live Collective",
+  "tagline": "Harmonia Live Collective — Signature Music & Curated Craft",
+  "description": "Harmonia Live Collective delivers trusted music and entertainment backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Harmonia Live Collective",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@music.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "5-Piece Live Fusion Band",
+      "subtitle": "Vocals, guitar, keys, violin & percussion",
+      "priceOrMeta": "3-Hour Set",
+      "category": "Live Bands"
+    },
+    {
+      "title": "Pro DJ & Visual Sync",
+      "subtitle": "Pioneer CDJ rig, CO2 jets & custom LED visuals",
+      "priceOrMeta": "4-Hour Set",
+      "category": "DJ"
+    },
+    {
+      "title": "Acoustic Cocktail Duo",
+      "subtitle": "Unplugged jazz, indie & classic melodies",
+      "priceOrMeta": "2-Hour Set",
+      "category": "Acoustic"
+    },
+    {
+      "title": "Sound & Studio Recording",
+      "subtitle": "Vocal tracking, jingles & podcast mastering",
+      "priceOrMeta": "Hourly",
+      "category": "Studio"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/music-entertainment-hero-a.webp",
+      "alt": "Music and entertainment - Music and entertainment (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Guitar\" by blondinrikard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-entertainment-about-a.webp",
+      "alt": "Music and entertainment - Music and entertainment (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tallest Man on Earth 1\" by linspiration01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-entertainment-showcase-a.webp",
+      "alt": "Music and entertainment - Music and entertainment (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tallest Man on Earth 2\" by linspiration01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-entertainment-item-1-a.webp",
+      "alt": "Music and entertainment - Music and entertainment (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Purple Macca\" by Rich007 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-entertainment-item-2-a.webp",
+      "alt": "Music and entertainment - Music and entertainment (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The Dust Bowl Drifters - Livingroom I\" by uitdragerij is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "088-b",
+  "presetName": "Music and entertainment — Modern Studio",
+  "categoryId": "088",
+  "categoryName": "Music and entertainment",
+  "categorySlug": "music-entertainment",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#6366F1",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "BeatPulse Entertainment",
+  "tagline": "Modern Music Built for Speed, Clarity & Trust",
+  "description": "BeatPulse Entertainment delivers trusted music and entertainment backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BeatPulse Entertainment",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@music.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "5-Piece Live Fusion Band",
+      "subtitle": "Vocals, guitar, keys, violin & percussion",
+      "priceOrMeta": "3-Hour Set",
+      "category": "Live Bands"
+    },
+    {
+      "title": "Pro DJ & Visual Sync",
+      "subtitle": "Pioneer CDJ rig, CO2 jets & custom LED visuals",
+      "priceOrMeta": "4-Hour Set",
+      "category": "DJ"
+    },
+    {
+      "title": "Acoustic Cocktail Duo",
+      "subtitle": "Unplugged jazz, indie & classic melodies",
+      "priceOrMeta": "2-Hour Set",
+      "category": "Acoustic"
+    },
+    {
+      "title": "Sound & Studio Recording",
+      "subtitle": "Vocal tracking, jingles & podcast mastering",
+      "priceOrMeta": "Hourly",
+      "category": "Studio"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/music-entertainment-hero-b.webp",
+      "alt": "Music and entertainment - Music and entertainment (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Microphone and stand at Audio Mix House, Studio B\" by audiomixhouse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-entertainment-about-b.webp",
+      "alt": "Music and entertainment - Music and entertainment (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Microphones and stands at Audio Mix House, Studio B\" by audiomixhouse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-entertainment-showcase-b.webp",
+      "alt": "Music and entertainment - Music and entertainment (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Mixed Media Painting Work-in-Progress inside Dean Russo's Studio / Dumbo Arts Center: Art Under the Bridge Festival 2009 / 20090926.10D.54887.P1.L1 / SML\" by See-ming Lee (SML) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-entertainment-item-1-b.webp",
+      "alt": "Music and entertainment - Music and entertainment (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_0299.JPG\" by Jason Lander is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-entertainment-item-2-b.webp",
+      "alt": "Music and entertainment - Music and entertainment (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"AFVR01 : Le Dragon Noir : Kinshasa Mantra\" by Marc Wathieu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

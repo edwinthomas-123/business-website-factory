@@ -1,0 +1,44 @@
+# CivicPower Service Portal
+
+> **Preset**: `116-B` (Public utilities and public service organisations — Modern Studio)  
+> **Category**: Public utilities and public service organisations (Government & Public Services)  
+> **Design System**: Modern / Creative • `grid-brutalist`
+
+## Features
+- Department Directory
+- Public Notices & Bulletins
+- Service Information
+- Office Timings & Locations
+- Accessible Navigation
+- Official Contact
+
+## Pages
+- `/` — Full Business Homepage
+- `/about` — Business Overview & Capabilities
+- `/catalog` — Interactive Public utilities and public service organisations Offerings
+- `/contact` — Enquiry & Booking Portal
+
+## Getting Started
+
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+## Production Build & Verification
+
+```bash
+npm run build
+npm run start
+```
+
+## Image Asset Licenses (`assets/images/image-manifest.json`)
+
+| File | Role | Source | Creator | License |
+|---|---|---|---|---|
+| public-utilities-service-organis-b.webp | hero | Openverse (rawpixel) | Verified Contributor | CC CC0 |
+| public-utilities-service-organis-b.webp | supporting | Openverse (flickr) | Kyle MacKenzie | CC BY |
+| public-utilities-service-organis-b.webp | supporting | Openverse (flickr) | Tim Green aka atoach | CC BY |
+| public-utilities-service-organis-b.webp | catalog | Openverse (flickr) | Tim Green aka atoach | CC BY |
+| public-utilities-service-organis-b.webp | catalog | Openverse (flickr) | moonjazz | CC PDM |

@@ -1,0 +1,130 @@
+{
+  "presetId": "018-b",
+  "presetName": "Electronics and mobile shops — Modern Studio",
+  "categoryId": "018",
+  "categoryName": "Electronics and mobile shops",
+  "categorySlug": "electronics-mobile-shops",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#059669",
+    "secondary": "#09090B",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Volt & Pixel Tech",
+  "tagline": "Modern Electronics Built for Speed, Clarity & Trust",
+  "description": "Volt & Pixel Tech delivers trusted electronics and mobile shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Volt & Pixel Tech",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@electronics.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Pro 5G Flagship Phone",
+      "subtitle": "256GB, 120Hz AMOLED, 50MP OIS triple camera",
+      "priceOrMeta": "₹64,999",
+      "category": "Smartphones"
+    },
+    {
+      "title": "ANC Studio Headphones",
+      "subtitle": "40-hour battery, lossless USB-C & multipoint BT",
+      "priceOrMeta": "₹14,990",
+      "category": "Audio"
+    },
+    {
+      "title": "65W GaN Fast Charger",
+      "subtitle": "Triple-port USB-C PD laptop & phone adapter",
+      "priceOrMeta": "₹2,499",
+      "category": "Accessories"
+    },
+    {
+      "title": "4K Smart OLED TV 55\"",
+      "subtitle": "Dolby Vision HDR, 120Hz gaming HDMI 2.1",
+      "priceOrMeta": "₹72,000",
+      "category": "Televisions"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/electronics-mobile-shops-hero-b.webp",
+      "alt": "Electronics and mobile shops - Electronics and mobile shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"MacBook and iPhone\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/electronics-mobile-shops-about-b.webp",
+      "alt": "Electronics and mobile shops - Electronics and mobile shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"iPhone 6S in black and white\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/electronics-mobile-shops-showcas-b.webp",
+      "alt": "Electronics and mobile shops - Electronics and mobile shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"iPhone and iWatch\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/electronics-mobile-shops-item-1-b.webp",
+      "alt": "Electronics and mobile shops - Electronics and mobile shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"iPhone 6s, iPhone 8 plus and iPhone X\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/electronics-mobile-shops-item-2-b.webp",
+      "alt": "Electronics and mobile shops - Electronics and mobile shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"iPhone iWatch and notebook_2\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

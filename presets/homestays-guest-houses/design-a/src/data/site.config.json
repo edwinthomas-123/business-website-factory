@@ -1,0 +1,129 @@
+{
+  "presetId": "008-a",
+  "presetName": "Homestays and guest houses — Signature Editorial",
+  "categoryId": "008",
+  "categoryName": "Homestays and guest houses",
+  "categorySlug": "homestays-guest-houses",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A2F",
+    "secondary": "#14241D",
+    "accent": "#C59B43",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#EFECE4",
+    "ink": "#171C19",
+    "inkMuted": "#525B56",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Fernwood Heritage Homestay",
+  "tagline": "Fernwood Heritage Homestay — Signature Homestays & Curated Craft",
+  "description": "Fernwood Heritage Homestay delivers trusted homestays and guest houses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Fernwood Heritage Homestay",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@homestays.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Plantation Veranda Room",
+      "subtitle": "Private porch overlooking spice gardens & breakfast",
+      "priceOrMeta": "₹3,400 / night",
+      "category": "Rooms"
+    },
+    {
+      "title": "Family Loft Cottage",
+      "subtitle": "2 bedrooms, kitchenette, garden fireplace",
+      "priceOrMeta": "₹5,800 / night",
+      "category": "Cottages"
+    },
+    {
+      "title": "Workation Studio",
+      "subtitle": "High-speed fiber Wi-Fi, ergonomic desk, meals",
+      "priceOrMeta": "₹2,900 / night",
+      "category": "Long Stay"
+    },
+    {
+      "title": "Guided Village Trail",
+      "subtitle": "Morning estate walk with homemade breakfast",
+      "priceOrMeta": "Complimentary",
+      "category": "Experiences"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/homestays-guest-houses-hero-a.webp",
+      "alt": "Homestays and guest houses - Homestays and guest houses (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"The Izaak Walton Inn @ Essex Montana ( 6 Views )\" by Loco Steve is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/homestays-guest-houses-about-a.webp",
+      "alt": "Homestays and guest houses - Homestays and guest houses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The Izaak Walton Inn @ Essex Montana\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/homestays-guest-houses-showcase-a.webp",
+      "alt": "Homestays and guest houses - Homestays and guest houses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Cozy Bed Guest Room\" by flossyflotsam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/homestays-guest-houses-item-1-a.webp",
+      "alt": "Homestays and guest houses - Homestays and guest houses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Izaak Walton Inn : Essex Montana\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/homestays-guest-houses-item-2-a.webp",
+      "alt": "Homestays and guest houses - Homestays and guest houses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"B&B Roma 'Adema' - A view of the flat!\" by B&B Roma Adema is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

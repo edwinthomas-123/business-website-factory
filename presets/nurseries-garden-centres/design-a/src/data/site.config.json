@@ -1,0 +1,129 @@
+{
+  "presetId": "112-a",
+  "presetName": "Nurseries and garden centres — Signature Editorial",
+  "categoryId": "112",
+  "categoryName": "Nurseries and garden centres",
+  "categorySlug": "nurseries-garden-centres",
+  "groupName": "Agriculture & Aquaculture",
+  "industryFamily": "agriculture",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#0C4A6E",
+    "secondary": "#082F49",
+    "accent": "#059669",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "FloraCraft Botanical Nursery",
+  "tagline": "FloraCraft Botanical Nursery — Signature Nurseries & Curated Craft",
+  "description": "FloraCraft Botanical Nursery delivers trusted nurseries and garden centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FloraCraft Botanical Nursery",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@nurseries.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Wholesale Enquiry",
+  "secondaryCtaLabel": "View Produce",
+  "features": [
+    "Produce & Inventory Catalog",
+    "Seasonal Availability",
+    "Wholesale Enquiry",
+    "Farm Practices Gallery",
+    "Delivery Coverage",
+    "Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Produce & Catalog",
+    "Seasonal Guide",
+    "Wholesale",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Indoor Air-Purifying Plants",
+      "subtitle": "Monstera, ZZ, Fiddle Leaf & ceramic planters",
+      "priceOrMeta": "From ₹350",
+      "category": "Indoor"
+    },
+    {
+      "title": "Grafted Fruit Saplings",
+      "subtitle": "Alphonso mango, rambutan, guava & coconut",
+      "priceOrMeta": "From ₹180",
+      "category": "Orchard"
+    },
+    {
+      "title": "Landscape Architecture",
+      "subtitle": "Lawn turf, vertical green walls & drip irrigation",
+      "priceOrMeta": "Site Visit",
+      "category": "Landscaping"
+    },
+    {
+      "title": "Organic Potting & Vermicompost",
+      "subtitle": "Cocopeat, neem cake & slow-release blends",
+      "priceOrMeta": "₹240 / 10kg",
+      "category": "Soil Care"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/nurseries-garden-centres-hero-a.webp",
+      "alt": "Nurseries and garden centres - Nurseries and garden centres (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"blooming garden center\" by Muffet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/nurseries-garden-centres-about-a.webp",
+      "alt": "Nurseries and garden centres - Nurseries and garden centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Cancer Root\" by GA-Kayaker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/nurseries-garden-centres-showcas-a.webp",
+      "alt": "Nurseries and garden centres - Nurseries and garden centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"RHS Chelsea Flower Show 2014\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/nurseries-garden-centres-item-1-a.webp",
+      "alt": "Nurseries and garden centres - Nurseries and garden centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Conophytum & Lithops 1546\" by yellowcloud is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/nurseries-garden-centres-item-2-a.webp",
+      "alt": "Nurseries and garden centres - Nurseries and garden centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"RHS Chelsea Flower Show 2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

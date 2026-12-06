@@ -1,0 +1,131 @@
+{
+  "presetId": "043-a",
+  "presetName": "Mental wellness and counselling — Signature Editorial",
+  "categoryId": "043",
+  "categoryName": "Mental wellness and counselling",
+  "categorySlug": "mental-wellness-counselling",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#134E4A",
+    "accent": "#0369A1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "SereneMind Counselling",
+  "tagline": "SereneMind Counselling — Signature Mental wellness & Curated Craft",
+  "description": "SereneMind Counselling delivers trusted mental wellness and counselling backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SereneMind Counselling",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@mental.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Individual Counselling",
+      "subtitle": "Evidence-based CBT & person-centered sessions",
+      "priceOrMeta": "50 Mins",
+      "category": "1-on-1"
+    },
+    {
+      "title": "Couples & Family Therapy",
+      "subtitle": "Guided communication & relationship support",
+      "priceOrMeta": "60 Mins",
+      "category": "Family"
+    },
+    {
+      "title": "Workplace Stress & Burnout",
+      "subtitle": "Confidential EAP workshops & executive support",
+      "priceOrMeta": "Online / In-Person",
+      "category": "Corporate"
+    },
+    {
+      "title": "Adolescent Support",
+      "subtitle": "Safe space for exam anxiety & life transitions",
+      "priceOrMeta": "By Appointment",
+      "category": "Youth"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/mental-wellness-counselling-hero-a.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"In Memoriam : Sirius\" by Ferlinka Borzoi (Deb West) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/mental-wellness-counselling-abou-a.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Doctor giving medication to child during a consultation in a modern medical office\" by nenad53 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/mental-wellness-counselling-show-a.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "Luke Fildes (Public domain) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/catalog/mental-wellness-counselling-item-a.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "Wikimedia Commons Contributor (CC0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/catalog/mental-wellness-counselling-item-a.webp",
+      "alt": "Mental wellness and counselling - Mental wellness and counselling (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Antique Flower Garden (Newhall Jail) - Newhall\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

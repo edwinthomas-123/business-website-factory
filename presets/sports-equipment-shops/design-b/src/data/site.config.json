@@ -1,0 +1,130 @@
+{
+  "presetId": "095-b",
+  "presetName": "Sports equipment shops — Modern Studio",
+  "categoryId": "095",
+  "categoryName": "Sports equipment shops",
+  "categorySlug": "sports-equipment-shops",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#16A34A",
+    "secondary": "#09090B",
+    "accent": "#FACC15",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "PlayHard Outfitters",
+  "tagline": "Modern Sports equipment shops Built for Speed, Clarity & Trust",
+  "description": "PlayHard Outfitters delivers trusted sports equipment shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PlayHard Outfitters",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@sports.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Carbon Badminton & Tennis",
+      "subtitle": "Yonex & Babolat racquets with custom stringing",
+      "priceOrMeta": "From ₹3,800",
+      "category": "Racquet"
+    },
+    {
+      "title": "Grade-A English Willow Bats",
+      "subtitle": "Hand-knocked & oiled match bats",
+      "priceOrMeta": "From ₹6,500",
+      "category": "Cricket"
+    },
+    {
+      "title": "Home Gym Adjustable Dumbbells",
+      "subtitle": "24 kg cast-iron dial set + foldable bench",
+      "priceOrMeta": "₹11,900",
+      "category": "Fitness"
+    },
+    {
+      "title": "Custom Team Jerseys",
+      "subtitle": "Moisture-wicking sublimation kits for clubs",
+      "priceOrMeta": "MOQ 12 Sets",
+      "category": "Teamwear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/sports-equipment-shops-hero-b.webp",
+      "alt": "Sports equipment shops - Sports equipment shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Aatif in full Cricket gear\" by G0SUB is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/sports-equipment-shops-about-b.webp",
+      "alt": "Sports equipment shops - Sports equipment shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Workout Done\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/sports-equipment-shops-showcase-b.webp",
+      "alt": "Sports equipment shops - Sports equipment shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sport Centre - Fitness\" by Learn English at DCU is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sports-equipment-shops-item-1-b.webp",
+      "alt": "Sports equipment shops - Sports equipment shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Soccer - Army Youth Sports and Fitness - CYSS - Camp Humphreys, South Korea - 111001\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sports-equipment-shops-item-2-b.webp",
+      "alt": "Sports equipment shops - Sports equipment shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Soccer - Army Youth Sports and Fitness - CYSS - Camp Humphreys, South Korea - 111001\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "035-b",
+  "presetName": "Wholesale and distribution businesses — Modern Studio",
+  "categoryId": "035",
+  "categoryName": "Wholesale and distribution businesses",
+  "categorySlug": "wholesale-distribution-businesses",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#09090B",
+    "accent": "#7C3AED",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "BulkBridge Supply",
+  "tagline": "Modern Wholesale Built for Speed, Clarity & Trust",
+  "description": "BulkBridge Supply delivers trusted wholesale and distribution businesses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BulkBridge Supply",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@wholesale.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "FMCG & Beverage Wholesale",
+      "subtitle": "Direct factory-tier pricing for 400+ retail SKUs",
+      "priceOrMeta": "Case / Pallet",
+      "category": "FMCG"
+    },
+    {
+      "title": "B2B Retailer Portal",
+      "subtitle": "GST-invoiced bulk ordering with 14-day credit terms",
+      "priceOrMeta": "Trade Account",
+      "category": "B2B"
+    },
+    {
+      "title": "Scheduled Route Van Supply",
+      "subtitle": "48-hour replenishment across district hubs",
+      "priceOrMeta": "Weekly / Biweekly",
+      "category": "Distribution"
+    },
+    {
+      "title": "Seasonal Stock Allocations",
+      "subtitle": "Festival & bulk institutional procurement packs",
+      "priceOrMeta": "MOQ 20 Cases",
+      "category": "Institutional"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/wholesale-distribution-businesse-b.webp",
+      "alt": "Wholesale and distribution businesses - Wholesale and distribution businesses (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"LAY OF THE (IS)LAND: US ARMY JAPAN COMMANDING GENERAL TOURS U.S. INSTALLATIONS, VISITS JSDF LEADERSHIP\" by LimpingFrog Productions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wholesale-distribution-businesse-b.webp",
+      "alt": "Wholesale and distribution businesses - Wholesale and distribution businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Kamppi centre\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wholesale-distribution-businesse-b.webp",
+      "alt": "Wholesale and distribution businesses - Wholesale and distribution businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"LAY OF THE (IS)LAND: US ARMY JAPAN COMMANDING GENERAL TOURS U.S. INSTALLATIONS, VISITS JSDF LEADERSHIP\" by LimpingFrog Productions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wholesale-distribution-businesse-b.webp",
+      "alt": "Wholesale and distribution businesses - Wholesale and distribution businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"DSC28615, Orchard Supply Hardware, Redwood City, CA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wholesale-distribution-businesse-b.webp",
+      "alt": "Wholesale and distribution businesses - Wholesale and distribution businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Crayola Teacher supply warehouse store 515 Ocean Ave Point Pleasant Beach, New Jersey\" by PatrickRich is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

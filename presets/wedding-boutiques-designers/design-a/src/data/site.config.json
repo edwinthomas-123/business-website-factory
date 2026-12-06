@@ -1,0 +1,129 @@
+{
+  "presetId": "064-a",
+  "presetName": "Wedding boutiques and designers — Signature Editorial",
+  "categoryId": "064",
+  "categoryName": "Wedding boutiques and designers",
+  "categorySlug": "wedding-boutiques-designers",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#3B2F2F",
+    "secondary": "#241B1B",
+    "accent": "#D4A373",
+    "surface": "#FAF7F5",
+    "surfaceAlt": "#F1EAE4",
+    "ink": "#1E1616",
+    "inkMuted": "#5C4E4E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Zari & Ivory Couture",
+  "tagline": "Zari & Ivory Couture — Signature Wedding boutiques & Curated Craft",
+  "description": "Zari & Ivory Couture delivers trusted wedding boutiques and designers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Zari & Ivory Couture",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@wedding.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hand-Embroidered Bridal Lehenga",
+      "subtitle": "Custom zardozi & gota patti craftsmanship (6–8 wks)",
+      "priceOrMeta": "From ₹48,000",
+      "category": "Bridal"
+    },
+    {
+      "title": "Kanjeevaram Trousseau Silks",
+      "subtitle": "Pure mulberry silk woven with tested zari",
+      "priceOrMeta": "From ₹22,000",
+      "category": "Sarees"
+    },
+    {
+      "title": "Bespoke Groom Sherwani",
+      "subtitle": "Tailored raw silk with hand-embroidered stole",
+      "priceOrMeta": "From ₹26,000",
+      "category": "Menswear"
+    },
+    {
+      "title": "Custom Gown Fitting",
+      "subtitle": "Private bridal suite trials & final alterations",
+      "priceOrMeta": "By Appointment",
+      "category": "Fittings"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/wedding-boutiques-designers-hero-a.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"belleeve22\" by showbride is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-boutiques-designers-abou-a.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"belleeve120\" by showbride is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-boutiques-designers-show-a.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"belleeve58\" by showbride is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-boutiques-designers-item-a.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"belleeve61\" by showbride is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-boutiques-designers-item-a.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"belleeve91\" by showbride is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

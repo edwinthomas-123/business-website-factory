@@ -1,0 +1,129 @@
+{
+  "presetId": "065-a",
+  "presetName": "Tattoo and piercing studios — Signature Editorial",
+  "categoryId": "065",
+  "categoryName": "Tattoo and piercing studios",
+  "categorySlug": "tattoo-piercing-studios",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#6B2D3E",
+    "secondary": "#3E1924",
+    "accent": "#C89B6E",
+    "surface": "#FFFDFB",
+    "surfaceAlt": "#F9F1F0",
+    "ink": "#261419",
+    "inkMuted": "#6B555B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Iron & Ink Fine Tattoo",
+  "tagline": "Iron & Ink Fine Tattoo — Signature Tattoo & Curated Craft",
+  "description": "Iron & Ink Fine Tattoo delivers trusted tattoo and piercing studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Iron & Ink Fine Tattoo",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tattoo.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Fine-Line & Realism",
+      "subtitle": "Single-use sterile cartridges & vegan EU inks",
+      "priceOrMeta": "From ₹2,500",
+      "category": "Tattoos"
+    },
+    {
+      "title": "Full / Half Sleeve Concepts",
+      "subtitle": "1-on-1 digital stencil design & multi-session plan",
+      "priceOrMeta": "Hourly / Session",
+      "category": "Custom"
+    },
+    {
+      "title": "Titanium Ear & Body Piercing",
+      "subtitle": "Implant-grade ASTM F-136 needle piercing",
+      "priceOrMeta": "From ₹900",
+      "category": "Piercing"
+    },
+    {
+      "title": "Cover-Up & Scar Camouflage",
+      "subtitle": "Bespoke re-design consultation",
+      "priceOrMeta": "Consultation",
+      "category": "Specialty"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tattoo-piercing-studios-hero-a.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Ching\" by tommy the pariah[away] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tattoo-piercing-studios-about-a.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"102 - Tattoo pt. 4\" by Jason Lander is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tattoo-piercing-studios-showcase-a.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Upper Chest Filled\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tattoo-piercing-studios-item-1-a.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_0361\" by Jason Lander is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tattoo-piercing-studios-item-2-a.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"From there to Here\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

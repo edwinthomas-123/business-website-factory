@@ -1,0 +1,129 @@
+{
+  "presetId": "068-a",
+  "presetName": "Personal styling and image consultants — Signature Editorial",
+  "categoryId": "068",
+  "categoryName": "Personal styling and image consultants",
+  "categorySlug": "personal-styling-image-consultants",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#3B2F2F",
+    "secondary": "#241B1B",
+    "accent": "#D4A373",
+    "surface": "#FAF7F5",
+    "surfaceAlt": "#F1EAE4",
+    "ink": "#1E1616",
+    "inkMuted": "#5C4E4E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Silhouette Image Advisory",
+  "tagline": "Silhouette Image Advisory — Signature Personal styling & Curated Craft",
+  "description": "Silhouette Image Advisory delivers trusted personal styling and image consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Silhouette Image Advisory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@personal.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Seasonal Color & Body Analysis",
+      "subtitle": "Personal 36-shade swatch palette & fit guide",
+      "priceOrMeta": "₹4,500",
+      "category": "Discovery"
+    },
+    {
+      "title": "Wardrobe Detox & Capsule",
+      "subtitle": "3-hour closet audit & 30-outfit lookbook",
+      "priceOrMeta": "₹8,500",
+      "category": "Wardrobe"
+    },
+    {
+      "title": "Executive Personal Shopping",
+      "subtitle": "Guided boutique sourcing for work or events",
+      "priceOrMeta": "₹10,000 / day",
+      "category": "Shopping"
+    },
+    {
+      "title": "Corporate Presence Workshop",
+      "subtitle": "Team dress-code & communication coaching",
+      "priceOrMeta": "Custom Quote",
+      "category": "Corporate"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/personal-styling-image-consultan-a.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Dani Zimmermann @ ELO Management\" by danielviero.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/personal-styling-image-consultan-a.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Stella Grutzmann @ Premier Models Management\" by danielviero.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/personal-styling-image-consultan-a.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "This work by Loredana Lavino is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/personal-styling-image-consultan-a.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Croquis menswear at JNBY on South Granville\" by South Granville Live is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/personal-styling-image-consultan-a.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Croquis menswear at JNBY on South Granville\" by South Granville Live is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

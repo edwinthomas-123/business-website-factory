@@ -1,0 +1,130 @@
+{
+  "presetId": "020-b",
+  "presetName": "Furniture and home decor — Modern Studio",
+  "categoryId": "020",
+  "categoryName": "Furniture and home decor",
+  "categorySlug": "furniture-home-decor",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#059669",
+    "secondary": "#09090B",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "NordicForm Home",
+  "tagline": "Modern Furniture Built for Speed, Clarity & Trust",
+  "description": "NordicForm Home delivers trusted furniture and home decor backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "NordicForm Home",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@furniture.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Solid Burma Teak Sofa",
+      "subtitle": "3-seater linen upholstery with kiln-dried frame",
+      "priceOrMeta": "₹58,000",
+      "category": "Living Room"
+    },
+    {
+      "title": "6-Seater Dining Ensemble",
+      "subtitle": "Live-edge acacia table with 6 upholstered chairs",
+      "priceOrMeta": "₹49,500",
+      "category": "Dining"
+    },
+    {
+      "title": "Rattan Lounge Armchair",
+      "subtitle": "Handwoven cane backrest on solid ash wood",
+      "priceOrMeta": "₹16,400",
+      "category": "Seating"
+    },
+    {
+      "title": "Travertine Floor Lamp",
+      "subtitle": "Brushed brass stem with pleated linen shade",
+      "priceOrMeta": "₹9,800",
+      "category": "Lighting"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/furniture-home-decor-hero-b.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Fjord Chair (2002)\" by Giulia Notarpietro is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-home-decor-about-b.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Michael xenia, children tsar alexander\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-home-decor-showcase-b.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "Giulia Notarpietro (CC BY-SA 4.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/catalog/furniture-home-decor-item-1-b.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Blue vintage living room\" by Foto Miki Digital is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-home-decor-item-2-b.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"green living room with tv stand and bookcase - rendering\" by Foto Miki Digital is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "080-b",
+  "presetName": "Furniture manufacturers — Modern Studio",
+  "categoryId": "080",
+  "categoryName": "Furniture manufacturers",
+  "categorySlug": "furniture-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#09090B",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#09090B",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "ModuLine Factory",
+  "tagline": "Modern Furniture manufacturers Built for Speed, Clarity & Trust",
+  "description": "ModuLine Factory delivers trusted furniture manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ModuLine Factory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@furniture.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hotel & Resort Casegoods",
+      "subtitle": "Kiln-dried hardwood beds, desks & wardrobes",
+      "priceOrMeta": "Project Bulk",
+      "category": "Hospitality"
+    },
+    {
+      "title": "Modular Office Workstations",
+      "subtitle": "Acoustic screens, cable trays & steel frames",
+      "priceOrMeta": "MOQ 20 Seats",
+      "category": "Corporate"
+    },
+    {
+      "title": "Knock-Down Flatpack Retail",
+      "subtitle": "CNC precision hardware ready for e-commerce",
+      "priceOrMeta": "Container / LCL",
+      "category": "Retail OEM"
+    },
+    {
+      "title": "Cafe & Restaurant Seating",
+      "subtitle": "Commercial-grade mortise chairs & marble tops",
+      "priceOrMeta": "Custom Finish",
+      "category": "F&B"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/furniture-manufacturers-hero-b.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Easy chair\" by dphiffer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-manufacturers-about-b.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"the VR content dev workstation and my main design & edit rig on the right #messydesk #office #studio #workspace #longbeach\" by danboarder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-manufacturers-showcase-b.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"organised studio\" by balanced.crafts is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-manufacturers-item-1-b.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Studio\" by eric dickman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-manufacturers-item-2-b.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "This work by nkeppol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

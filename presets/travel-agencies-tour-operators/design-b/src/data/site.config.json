@@ -1,0 +1,130 @@
+{
+  "presetId": "009-b",
+  "presetName": "Travel agencies and tour operators — Modern Studio",
+  "categoryId": "009",
+  "categoryName": "Travel agencies and tour operators",
+  "categorySlug": "travel-agencies-tour-operators",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "WanderCraft Expeditions",
+  "tagline": "Modern Travel agencies Built for Speed, Clarity & Trust",
+  "description": "WanderCraft Expeditions delivers trusted travel agencies and tour operators backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "WanderCraft Expeditions",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@travel.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Backwaters & Tea Trails (5D)",
+      "subtitle": "Boutique houseboat, Munnar estates, private transfers",
+      "priceOrMeta": "₹24,500 / person",
+      "category": "Domestic"
+    },
+    {
+      "title": "Alpine Explorer (7D)",
+      "subtitle": "Scenic rail passes, guided treks, 4-star stays",
+      "priceOrMeta": "₹89,000 / person",
+      "category": "International"
+    },
+    {
+      "title": "Weekend Coastal Escape",
+      "subtitle": "Beachfront resort + kayaking & sunset cruise",
+      "priceOrMeta": "₹11,900 / person",
+      "category": "Weekends"
+    },
+    {
+      "title": "Corporate Offsite Retreat",
+      "subtitle": "End-to-end flights, venue & team activities",
+      "priceOrMeta": "Custom Quote",
+      "category": "Corporate"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/travel-agencies-tour-operators-h-b.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "This work by NASA Goddard Space Flight Center is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/travel-agencies-tour-operators-a-b.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hiking, Aoraki / Mt Cook\" by True New Zealand Adventures is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/travel-agencies-tour-operators-s-b.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"2012 Adventure Photography Competition\" by Frontierofficial is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/travel-agencies-tour-operators-i-b.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"2012 Adventure Photography Competition\" by Frontierofficial is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/travel-agencies-tour-operators-i-b.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Hiking in Grindelwald, Switzerland\" by Kristoffer Trolle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

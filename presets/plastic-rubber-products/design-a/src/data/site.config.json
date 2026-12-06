@@ -1,0 +1,129 @@
+{
+  "presetId": "082-a",
+  "presetName": "Plastic and rubber products — Signature Editorial",
+  "categoryId": "082",
+  "categoryName": "Plastic and rubber products",
+  "categorySlug": "plastic-rubber-products",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#CA8A04",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "PolyMould Industries",
+  "tagline": "PolyMould Industries — Signature Plastic & Curated Craft",
+  "description": "PolyMould Industries delivers trusted plastic and rubber products backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PolyMould Industries",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@plastic.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Injection Molding",
+      "subtitle": "Multi-cavity toolroom & 80T–650T moulding presses",
+      "priceOrMeta": "OEM Parts",
+      "category": "Molding"
+    },
+    {
+      "title": "HDPE & PET Blow Containers",
+      "subtitle": "Chemical-resistant jerrycans & pharma bottles",
+      "priceOrMeta": "MOQ 2,000",
+      "category": "Containers"
+    },
+    {
+      "title": "EPDM & Silicone Gaskets",
+      "subtitle": "Heat & oil-resistant custom extruded seals",
+      "priceOrMeta": "Custom Die",
+      "category": "Rubber"
+    },
+    {
+      "title": "Recycled PCR Crates",
+      "subtitle": "Heavy-duty stackable logistics & agri crates",
+      "priceOrMeta": "Wholesale",
+      "category": "Crates"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/plastic-rubber-products-hero-a.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"injection molding machine\" by HaiflyMachine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/plastic-rubber-products-about-a.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"200 ton TRUEBLOOD Injection Molding Machine\" by Kitmondo.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/plastic-rubber-products-showcase-a.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Completed Somar Integra Installation on Injection Molding machine, by Somar International Ltd\" by Somar International Ltd. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plastic-rubber-products-item-1-a.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Completed Somar Integra Installation on Injection Molding machine, by Somar International Ltd\" by Somar International Ltd. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plastic-rubber-products-item-2-a.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Working on setting up one of the new #plastic #injection #molding #machine at Xten. Who said #manufacturing isn't strong in the #USA?\" by XtenIndustries is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

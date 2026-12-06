@@ -1,0 +1,129 @@
+{
+  "presetId": "099-a",
+  "presetName": "Pet shops and veterinary clinics — Signature Editorial",
+  "categoryId": "099",
+  "categoryName": "Pet shops and veterinary clinics",
+  "categorySlug": "pet-shops-veterinary-clinics",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#166534",
+    "secondary": "#14532D",
+    "accent": "#D97706",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#14261C",
+    "inkMuted": "#4B5E53",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "PawsCare Vet & Pet Mart",
+  "tagline": "PawsCare Vet & Pet Mart — Signature Pet shops & Curated Craft",
+  "description": "PawsCare Vet & Pet Mart delivers trusted pet shops and veterinary clinics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PawsCare Vet & Pet Mart",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pet.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vet Checkup & Vaccinations",
+      "subtitle": "Preventive health, deworming & microchipping",
+      "priceOrMeta": "₹500 Consult",
+      "category": "Veterinary"
+    },
+    {
+      "title": "Breed-Specific Grooming",
+      "subtitle": "Oatmeal bath, nail trim & sanitary clip",
+      "priceOrMeta": "From ₹999",
+      "category": "Grooming"
+    },
+    {
+      "title": "Grain-Free Nutrition & Toys",
+      "subtitle": "Royal Canin, Farmina & enrichment chews",
+      "priceOrMeta": "In Store",
+      "category": "Pet Shop"
+    },
+    {
+      "title": "Cage-Free Pet Boarding",
+      "subtitle": "Climate-controlled suites with daily photo updates",
+      "priceOrMeta": "₹750 / night",
+      "category": "Boarding"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pet-shops-veterinary-clinics-her-a.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Army Reserve civil affairs soldiers extend helping hands to furry friends [Image 5 of 6]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pet-shops-veterinary-clinics-abo-a.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Vet Visit\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pet-shops-veterinary-clinics-sho-a.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Clean Bill Of Health\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pet-shops-veterinary-clinics-ite-a.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Scout Dog 'Caesar' Gets a Physical, 1969\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pet-shops-veterinary-clinics-ite-a.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Link's Check-Up\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

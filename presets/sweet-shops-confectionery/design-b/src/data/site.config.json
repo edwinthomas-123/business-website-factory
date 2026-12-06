@@ -1,0 +1,130 @@
+{
+  "presetId": "012-b",
+  "presetName": "Sweet shops and confectionery — Modern Studio",
+  "categoryId": "012",
+  "categoryName": "Sweet shops and confectionery",
+  "categorySlug": "sweet-shops-confectionery",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#EA580C",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Cocoa & Cardamom Co.",
+  "tagline": "Modern Sweet shops Built for Speed, Clarity & Trust",
+  "description": "Cocoa & Cardamom Co. delivers trusted sweet shops and confectionery backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Cocoa & Cardamom Co.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@sweet.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Royal Kaju Katli Box",
+      "subtitle": "Pure cashew & silver leaf artisanal fudge (500g)",
+      "priceOrMeta": "₹620",
+      "category": "Traditional"
+    },
+    {
+      "title": "Ghee Mysore Pak",
+      "subtitle": "Melt-in-mouth roasted gram & A2 cow ghee",
+      "priceOrMeta": "₹480",
+      "category": "Traditional"
+    },
+    {
+      "title": "Festive Assorted Hamper",
+      "subtitle": "24-piece gold-embossed celebration gift box",
+      "priceOrMeta": "₹1,450",
+      "category": "Gifting"
+    },
+    {
+      "title": "Hazelnut Praline Truffles",
+      "subtitle": "Hand-tempered Belgian dark chocolate (12 pcs)",
+      "priceOrMeta": "₹790",
+      "category": "Chocolates"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/sweet-shops-confectionery-hero-b.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Colorful Candy Shop\" by Ivo Jansch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/sweet-shops-confectionery-about-b.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Colorful Candy Shop.\" by Miraco.hsu is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/sweet-shops-confectionery-showca-b.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Times Square m&m's\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sweet-shops-confectionery-item-1-b.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Party City\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sweet-shops-confectionery-item-2-b.webp",
+      "alt": "Sweet shops and confectionery - Sweet shops and confectionery (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Sweets shop\" by Jo@net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

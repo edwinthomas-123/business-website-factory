@@ -1,0 +1,129 @@
+{
+  "presetId": "113-a",
+  "presetName": "Fisheries and aquaculture businesses — Signature Editorial",
+  "categoryId": "113",
+  "categoryName": "Fisheries and aquaculture businesses",
+  "categorySlug": "fisheries-aquaculture-businesses",
+  "groupName": "Agriculture & Aquaculture",
+  "industryFamily": "agriculture",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#365314",
+    "secondary": "#1A2E05",
+    "accent": "#CA8A04",
+    "surface": "#FCFDF8",
+    "surfaceAlt": "#F7FEE7",
+    "ink": "#1A2E05",
+    "inkMuted": "#4D5E3A",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "BlueTide Aquaculture",
+  "tagline": "BlueTide Aquaculture — Signature Fisheries & Curated Craft",
+  "description": "BlueTide Aquaculture delivers trusted fisheries and aquaculture businesses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BlueTide Aquaculture",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@fisheries.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Wholesale Enquiry",
+  "secondaryCtaLabel": "View Produce",
+  "features": [
+    "Produce & Inventory Catalog",
+    "Seasonal Availability",
+    "Wholesale Enquiry",
+    "Farm Practices Gallery",
+    "Delivery Coverage",
+    "Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Produce & Catalog",
+    "Seasonal Guide",
+    "Wholesale",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Freshwater Pearl Spot & Tilapia",
+      "subtitle": "Biofloc-raised chemical-free farm harvest",
+      "priceOrMeta": "Daily Harvest",
+      "category": "Freshwater"
+    },
+    {
+      "title": "Export-Grade Vannamei Prawns",
+      "subtitle": "IQF peeled & deveined in vacuum packs",
+      "priceOrMeta": "B2B / Export",
+      "category": "Shrimp"
+    },
+    {
+      "title": "Hatchery Fingerlings & Feed",
+      "subtitle": "Healthy disease-screened seed for pond farmers",
+      "priceOrMeta": "Seasonal",
+      "category": "Hatchery"
+    },
+    {
+      "title": "Insulated Ice-Box Dispatch",
+      "subtitle": "Zero-ammonia 4-hour delivery to hotels & retail",
+      "priceOrMeta": "MOQ 20 Kg",
+      "category": "Wholesale"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/fisheries-aquaculture-businesses-a.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"IMG_2100\" by Norsk Havbrukssenter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/fisheries-aquaculture-businesses-a.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"IMG_2048\" by Norsk Havbrukssenter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/fisheries-aquaculture-businesses-a.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"IMG_2108rev\" by Norsk Havbrukssenter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fisheries-aquaculture-businesses-a.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_2062\" by Norsk Havbrukssenter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fisheries-aquaculture-businesses-a.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_2406rev\" by Norsk Havbrukssenter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

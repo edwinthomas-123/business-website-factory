@@ -1,0 +1,132 @@
+{
+  "presetId": "116-b",
+  "presetName": "Public utilities and public service organisations — Modern Studio",
+  "categoryId": "116",
+  "categoryName": "Public utilities and public service organisations",
+  "categorySlug": "public-utilities-service-organisations",
+  "groupName": "Government & Public Services",
+  "industryFamily": "government",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#047857",
+    "secondary": "#064E3B",
+    "accent": "#0284C7",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#334155",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "CivicPower Service Portal",
+  "tagline": "Modern Public utilities Built for Speed, Clarity & Trust",
+  "description": "CivicPower Service Portal delivers trusted public utilities and public service organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CivicPower Service Portal",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@public.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Public Services",
+  "secondaryCtaLabel": "View Notices",
+  "features": [
+    "Department Directory",
+    "Public Notices & Bulletins",
+    "Service Information",
+    "Office Timings & Locations",
+    "Accessible Navigation",
+    "Official Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Departments",
+    "Public Notices",
+    "Locations",
+    "Contact"
+  ],
+  "complianceMode": "government",
+  "complianceDisclaimer": "Official public-service design template. Do not impersonate government agencies or collect sensitive citizen identity documents without authorized government infrastructure.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Planned Outage Bulletins",
+      "subtitle": "Scheduled feeder & water pipeline maintenance alerts",
+      "priceOrMeta": "Zone-Wise",
+      "category": "Alerts"
+    },
+    {
+      "title": "24/7 Emergency Helplines",
+      "subtitle": "Toll-free fault reporting numbers (no login/data stored)",
+      "priceOrMeta": "Toll-Free",
+      "category": "Helpline"
+    },
+    {
+      "title": "New Connection Guidelines",
+      "subtitle": "Tariff slabs, safety norms & official portal links",
+      "priceOrMeta": "Public Guide",
+      "category": "Tariffs"
+    },
+    {
+      "title": "Conservation & Safety Tips",
+      "subtitle": "Solar net-metering & monsoon electrical safety",
+      "priceOrMeta": "Resources",
+      "category": "Awareness"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/public-utilities-service-organis-b.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Wind turbine, renewables\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/public-utilities-service-organis-b.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sustainability\" by Kyle MacKenzie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/public-utilities-service-organis-b.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Turbine 2\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/public-utilities-service-organis-b.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Turbine 1\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/public-utilities-service-organis-b.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Wind Energy, Southern California\" by moonjazz is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

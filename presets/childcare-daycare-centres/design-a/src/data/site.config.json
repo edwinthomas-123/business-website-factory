@@ -1,0 +1,129 @@
+{
+  "presetId": "103-a",
+  "presetName": "Childcare and daycare centres — Signature Editorial",
+  "categoryId": "103",
+  "categoryName": "Childcare and daycare centres",
+  "categorySlug": "childcare-daycare-centres",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#166534",
+    "secondary": "#14532D",
+    "accent": "#D97706",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#14261C",
+    "inkMuted": "#4B5E53",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "LittleAcorn Montessori",
+  "tagline": "LittleAcorn Montessori — Signature Childcare & Curated Craft",
+  "description": "LittleAcorn Montessori delivers trusted childcare and daycare centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LittleAcorn Montessori",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@childcare.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Infant & Toddler Care (6m–2y)",
+      "subtitle": "1:3 caregiver ratio, nap room & freshly cooked meals",
+      "priceOrMeta": "8am–7pm",
+      "category": "Daycare"
+    },
+    {
+      "title": "Montessori Preschool (2–5y)",
+      "subtitle": "Sensory phonics, numeracy & nature garden play",
+      "priceOrMeta": "Morning / Full",
+      "category": "Preschool"
+    },
+    {
+      "title": "After-School Homework Club",
+      "subtitle": "Safe pickup, warm snacks & creative STEM crafts",
+      "priceOrMeta": "3pm–7pm",
+      "category": "After-School"
+    },
+    {
+      "title": "Live Parent Check-In Updates",
+      "subtitle": "CCTV-secured campus & daily meal/nap reports",
+      "priceOrMeta": "Included",
+      "category": "Safety"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/childcare-daycare-centres-hero-a.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Sharing Foundation Fall 2008 Newsletter\" by cambodia4kidsorg is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/childcare-daycare-centres-about-a.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A day at a Kindergarten\" by amrufm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/childcare-daycare-centres-showca-a.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Squeeeeeze - who needs an Xbox anyway? Two kids in a tiny wooden cart, ca 1930\" by whatsthatpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/childcare-daycare-centres-item-1-a.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"JJunior table and Chairs set\" by PINTOY® is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/childcare-daycare-centres-item-2-a.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"11591_Junior Football Table\" by PINTOY® is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "046-b",
+  "presetName": "Tuition and coaching centres — Modern Studio",
+  "categoryId": "046",
+  "categoryName": "Tuition and coaching centres",
+  "categorySlug": "tuition-coaching-centres",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "RankCraft Coaching",
+  "tagline": "Modern Tuition Built for Speed, Clarity & Trust",
+  "description": "RankCraft Coaching delivers trusted tuition and coaching centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "RankCraft Coaching",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tuition.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Board Exam Foundation (8–10)",
+      "subtitle": "Concept mastery in Math & Science with weekly tests",
+      "priceOrMeta": "Small Batch (20)",
+      "category": "Foundation"
+    },
+    {
+      "title": "NEET & JEE Intensive",
+      "subtitle": "Daily doubt clinics, OMR mocks & rank analytics",
+      "priceOrMeta": "1 & 2 Year Batches",
+      "category": "Entrance"
+    },
+    {
+      "title": "1-on-1 Remedial Mentoring",
+      "subtitle": "Personalized pace recovery & parent progress reports",
+      "priceOrMeta": "Flexible Slots",
+      "category": "Personal"
+    },
+    {
+      "title": "Summer Crash Workshops",
+      "subtitle": "6-week formula & problem-solving bootcamps",
+      "priceOrMeta": "Seasonal",
+      "category": "Workshops"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tuition-coaching-centres-hero-b.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"gottfried böhm, bensberg town hall, 1962-1967\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tuition-coaching-centres-about-b.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tower of London: Public Art by Stephen B Whatley. 2012\" by Stephen B. Whatley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tuition-coaching-centres-showcas-b.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Looking E up W Grant St at VCB Bldg and Gaines Hall - Montana State University - Bozeman, Montana - 2013-07-09\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/tuition-coaching-centres-item-1-b.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"steampunk steelworks - 9 ton cast steel\" by uair01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tuition-coaching-centres-item-2-b.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Industrial High School, Brisbane, Science Class, April 1951\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

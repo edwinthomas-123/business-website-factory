@@ -1,0 +1,129 @@
+{
+  "presetId": "072-a",
+  "presetName": "Car washing and detailing — Signature Editorial",
+  "categoryId": "072",
+  "categoryName": "Car washing and detailing",
+  "categorySlug": "car-washing-detailing",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E2E8F0",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "MirrorCoat Detailing Studio",
+  "tagline": "MirrorCoat Detailing Studio — Signature Car washing & Curated Craft",
+  "description": "MirrorCoat Detailing Studio delivers trusted car washing and detailing backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MirrorCoat Detailing Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@car.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "9H Graphene Ceramic Coat",
+      "subtitle": "5-year hydrophobic gloss & UV protection warranty",
+      "priceOrMeta": "₹14,999",
+      "category": "Ceramic"
+    },
+    {
+      "title": "Self-Healing TPU PPF",
+      "subtitle": "8-mil clear paint protection film for full body",
+      "priceOrMeta": "From ₹45,000",
+      "category": "PPF"
+    },
+    {
+      "title": "Deep Steam Interior Spa",
+      "subtitle": "Leather conditioning, AC vent sanitize & carpet",
+      "priceOrMeta": "₹1,899",
+      "category": "Interior"
+    },
+    {
+      "title": "Snow Foam Express Wash",
+      "subtitle": "pH-neutral wash, wheel iron decon & wax",
+      "priceOrMeta": "₹599",
+      "category": "Wash"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/car-washing-detailing-hero-a.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Car Wash\" by bark is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-washing-detailing-about-a.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"At the car wash, talking about the car wash yeah.\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-washing-detailing-showcase-a.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Project 365 #180: 290614 Cleanup Time\" by comedy_nose is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/car-washing-detailing-item-1-a.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"294-DSC06212\" by vauvau is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-washing-detailing-item-2-a.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"297-DSC06218\" by vauvau is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

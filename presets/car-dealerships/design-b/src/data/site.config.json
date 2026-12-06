@@ -1,0 +1,130 @@
+{
+  "presetId": "069-b",
+  "presetName": "Car dealerships — Modern Studio",
+  "categoryId": "069",
+  "categoryName": "Car dealerships",
+  "categorySlug": "car-dealerships",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#EF4444",
+    "secondary": "#09090B",
+    "accent": "#3B82F6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FEF2F2",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Velocity Auto Hub",
+  "tagline": "Modern Car dealerships Built for Speed, Clarity & Trust",
+  "description": "Velocity Auto Hub delivers trusted car dealerships backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Velocity Auto Hub",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@car.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "2026 Hybrid SUV Lineup",
+      "subtitle": "5-star safety, panoramic roof, 21 km/l hybrid",
+      "priceOrMeta": "From ₹14.9 Lakhs",
+      "category": "New Cars"
+    },
+    {
+      "title": "100% Electric City Hatch",
+      "subtitle": "420 km range, DC fast charge (10–80% in 32m)",
+      "priceOrMeta": "From ₹11.5 Lakhs",
+      "category": "EVs"
+    },
+    {
+      "title": "Certified Pre-Owned",
+      "subtitle": "140-point inspection + 2-year powertrain warranty",
+      "priceOrMeta": "From ₹5.2 Lakhs",
+      "category": "Pre-Owned"
+    },
+    {
+      "title": "Instant Exchange & Finance",
+      "subtitle": "On-spot valuation & low-APR bank tie-ups",
+      "priceOrMeta": "Same-Day Approval",
+      "category": "Finance"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/car-dealerships-hero-b.webp",
+      "alt": "Car dealerships - Car dealerships (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"2016 Citroen C4 Cactus: Australia's Auto Sales - March 2016:\" by TuRbO_J is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-dealerships-about-b.webp",
+      "alt": "Car dealerships - Car dealerships (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sunbeam Talbot 90 Convertible Gleaming in the Sunshine - Front - Westminster - July 2013\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-dealerships-showcase-b.webp",
+      "alt": "Car dealerships - Car dealerships (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sunbeam Talbot 90 Convertible Gleaming in the Sunshine - Rear - Westminster - July 2013\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-dealerships-item-1-b.webp",
+      "alt": "Car dealerships - Car dealerships (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"rear interior\" by Phil Denton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-dealerships-item-2-b.webp",
+      "alt": "Car dealerships - Car dealerships (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Geneva Motor Show 2011 - BMW M3 Coupe Interior\" by Cedric_Ramirez is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

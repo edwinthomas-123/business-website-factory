@@ -1,0 +1,129 @@
+{
+  "presetId": "009-a",
+  "presetName": "Travel agencies and tour operators — Signature Editorial",
+  "categoryId": "009",
+  "categoryName": "Travel agencies and tour operators",
+  "categorySlug": "travel-agencies-tour-operators",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Meridian Private Journeys",
+  "tagline": "Meridian Private Journeys — Signature Travel agencies & Curated Craft",
+  "description": "Meridian Private Journeys delivers trusted travel agencies and tour operators backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Meridian Private Journeys",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@travel.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Backwaters & Tea Trails (5D)",
+      "subtitle": "Boutique houseboat, Munnar estates, private transfers",
+      "priceOrMeta": "₹24,500 / person",
+      "category": "Domestic"
+    },
+    {
+      "title": "Alpine Explorer (7D)",
+      "subtitle": "Scenic rail passes, guided treks, 4-star stays",
+      "priceOrMeta": "₹89,000 / person",
+      "category": "International"
+    },
+    {
+      "title": "Weekend Coastal Escape",
+      "subtitle": "Beachfront resort + kayaking & sunset cruise",
+      "priceOrMeta": "₹11,900 / person",
+      "category": "Weekends"
+    },
+    {
+      "title": "Corporate Offsite Retreat",
+      "subtitle": "End-to-end flights, venue & team activities",
+      "priceOrMeta": "Custom Quote",
+      "category": "Corporate"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/travel-agencies-tour-operators-h-a.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"mountain\" by Kiwi Tom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/travel-agencies-tour-operators-a-a.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Machu Picchu\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/travel-agencies-tour-operators-s-a.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sonamarg Landscape, Kashmir\" by www.kashmir123.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/travel-agencies-tour-operators-i-a.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The Great wall\" by topgold is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/travel-agencies-tour-operators-i-a.webp",
+      "alt": "Travel agencies and tour operators - Travel agencies and tour operators (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Helicopter Over The River\" by iamkory is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

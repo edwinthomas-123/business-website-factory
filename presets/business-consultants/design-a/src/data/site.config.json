@@ -1,0 +1,129 @@
+{
+  "presetId": "030-a",
+  "presetName": "Business consultants — Signature Editorial",
+  "categoryId": "030",
+  "categoryName": "Business consultants",
+  "categorySlug": "business-consultants",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Apexion Strategy Group",
+  "tagline": "Apexion Strategy Group — Signature Business consultants & Curated Craft",
+  "description": "Apexion Strategy Group delivers trusted business consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Apexion Strategy Group",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@business.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Go-To-Market Blueprint",
+      "subtitle": "Market sizing, pricing strategy & channel roadmap",
+      "priceOrMeta": "6-Week Sprint",
+      "category": "Strategy"
+    },
+    {
+      "title": "Operations & SOP Excellence",
+      "subtitle": "Lean process mapping & KPI governance",
+      "priceOrMeta": "8-Week Engagement",
+      "category": "Operations"
+    },
+    {
+      "title": "Franchise Expansion Advisory",
+      "subtitle": "Unit economics, legal kit & partner onboarding",
+      "priceOrMeta": "Custom Scope",
+      "category": "Growth"
+    },
+    {
+      "title": "Investor Pitch & Valuation",
+      "subtitle": "Financial model, deck narrative & data room",
+      "priceOrMeta": "4-Week Sprint",
+      "category": "Fundraising"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/business-consultants-hero-a.webp",
+      "alt": "Business consultants - Business consultants (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Presentation by EarthKeepers II Energy Conservation Consultant Doug Russell, Executive Director of Delta Green (Nonprofit corp.), of Marquette at EarthKeepers II Big Bay Lighthouse Meeting April 2013 4-5-13 photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/business-consultants-about-a.webp",
+      "alt": "Business consultants - Business consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bezos’ Iconic Laugh\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/business-consultants-showcase-a.webp",
+      "alt": "Business consultants - Business consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"US Gun Ownership Grows Under Obama Presidency - FBI NICS\" by Cory M. Grenier is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/business-consultants-item-1-a.webp",
+      "alt": "Business consultants - Business consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Presentation by EarthKeepers II Energy Conservation Consultant Doug Russell, Executive Director of Delta Green (Nonprofit corp.), of Marquette at EarthKeepers II Big Bay Lighthouse Meeting April 2013 4-5-13 photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/business-consultants-item-2-a.webp",
+      "alt": "Business consultants - Business consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Presentation by EarthKeepers II Energy Conservation Consultant Doug Russell, Executive Director of Delta Green (Nonprofit corp.), of Marquette at EarthKeepers II Big Bay Lighthouse Meeting April 2013 4-5-13 photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

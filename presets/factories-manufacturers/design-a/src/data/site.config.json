@@ -1,0 +1,129 @@
+{
+  "presetId": "076-a",
+  "presetName": "Factories and manufacturers — Signature Editorial",
+  "categoryId": "076",
+  "categoryName": "Factories and manufacturers",
+  "categorySlug": "factories-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#CA8A04",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Vanguard Precision Mfg.",
+  "tagline": "Vanguard Precision Mfg. — Signature Factories & Curated Craft",
+  "description": "Vanguard Precision Mfg. delivers trusted factories and manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Vanguard Precision Mfg.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@factories.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "High-Volume OEM Production",
+      "subtitle": "ISO 9001:2015 certified multi-shift assembly lines",
+      "priceOrMeta": "MOQ 1,000 Units",
+      "category": "OEM"
+    },
+    {
+      "title": "Custom Contract Manufacturing",
+      "subtitle": "Design-for-manufacturing (DFM) to packed pallet",
+      "priceOrMeta": "Turnkey",
+      "category": "Contract"
+    },
+    {
+      "title": "In-House QA & Metrology",
+      "subtitle": "CMM inspection & batch traceability reports",
+      "priceOrMeta": "Zero-Defect SOP",
+      "category": "Quality"
+    },
+    {
+      "title": "Export-Ready Container Load",
+      "subtitle": "RoHS & CE compliant documentation",
+      "priceOrMeta": "Global Shipping",
+      "category": "Export"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/factories-manufacturers-hero-a.webp",
+      "alt": "Factories and manufacturers - Factories and manufacturers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Tesla Motors Assembly Line\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/factories-manufacturers-about-a.webp",
+      "alt": "Factories and manufacturers - Factories and manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Milton Keynes Recycling Factory\" by gavinandrewstewart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/factories-manufacturers-showcase-a.webp",
+      "alt": "Factories and manufacturers - Factories and manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Timisoara: Fabrica de bere\" by Daniel ENGELVIN (ONE Million thanks) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/factories-manufacturers-item-1-a.webp",
+      "alt": "Factories and manufacturers - Factories and manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"VIA EPIA-M840 Mini-ITX Board - Front I/O\" by viagallery.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/factories-manufacturers-item-2-a.webp",
+      "alt": "Factories and manufacturers - Factories and manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mauna Loa Macadamia Nut Factory\" by ewen and donabel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

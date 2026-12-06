@@ -1,0 +1,129 @@
+{
+  "presetId": "026-a",
+  "presetName": "Digital marketing agencies — Signature Editorial",
+  "categoryId": "026",
+  "categoryName": "Digital marketing agencies",
+  "categorySlug": "digital-marketing-agencies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Vantage Growth Partners",
+  "tagline": "Vantage Growth Partners — Signature Digital marketing agencies & Curated Craft",
+  "description": "Vantage Growth Partners delivers trusted digital marketing agencies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Vantage Growth Partners",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@digital.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Performance Ads & ROAS",
+      "subtitle": "Meta, Google & YouTube paid acquisition funnels",
+      "priceOrMeta": "From ₹35,000/mo",
+      "category": "Paid Media"
+    },
+    {
+      "title": "Technical & Local SEO",
+      "subtitle": "Core Web Vitals, schema & high-intent content",
+      "priceOrMeta": "From ₹25,000/mo",
+      "category": "SEO"
+    },
+    {
+      "title": "Social Media & Reels Studio",
+      "subtitle": "Monthly video production & community management",
+      "priceOrMeta": "From ₹30,000/mo",
+      "category": "Content"
+    },
+    {
+      "title": "Conversion Rate Optimization",
+      "subtitle": "Landing page A/B testing & heatmap audits",
+      "priceOrMeta": "One-Time / Retainer",
+      "category": "CRO"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/digital-marketing-agencies-hero-a.webp",
+      "alt": "Digital marketing agencies - Digital marketing agencies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"A Meeting Apart: leaders from An Event Apart, A Book Apart, and A List Apart meet to plan the future\" by Jeffrey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/digital-marketing-agencies-about-a.webp",
+      "alt": "Digital marketing agencies - Digital marketing agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A Meeting Apart: leaders from An Event Apart, A Book Apart, and A List Apart meet to plan the future\" by Jeffrey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/digital-marketing-agencies-showc-a.webp",
+      "alt": "Digital marketing agencies - Digital marketing agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A Meeting Apart: leaders from An Event Apart, A Book Apart, and A List Apart meet to plan the future\" by Jeffrey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/digital-marketing-agencies-item--a.webp",
+      "alt": "Digital marketing agencies - Digital marketing agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A Meeting Apart: leaders from An Event Apart, A Book Apart, and A List Apart meet to plan the future\" by Jeffrey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/digital-marketing-agencies-item--a.webp",
+      "alt": "Digital marketing agencies - Digital marketing agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A Meeting Apart: leaders from An Event Apart, A Book Apart, and A List Apart meet to plan the future\" by Jeffrey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

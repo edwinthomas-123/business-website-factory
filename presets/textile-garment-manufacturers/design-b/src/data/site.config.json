@@ -1,0 +1,130 @@
+{
+  "presetId": "079-b",
+  "presetName": "Textile and garment manufacturers — Modern Studio",
+  "categoryId": "079",
+  "categoryName": "Textile and garment manufacturers",
+  "categorySlug": "textile-garment-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#D97706",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFBEB",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "KnitCraft Textiles",
+  "tagline": "Modern Textile Built for Speed, Clarity & Trust",
+  "description": "KnitCraft Textiles delivers trusted textile and garment manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "KnitCraft Textiles",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@textile.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Organic Cotton Knitwear",
+      "subtitle": "GOTS-certified combed jersey & French terry tees",
+      "priceOrMeta": "MOQ 200 / Style",
+      "category": "Knits"
+    },
+    {
+      "title": "Woven Shirts & Uniforms",
+      "subtitle": "Corporate, hospitality & school bulk tailoring",
+      "priceOrMeta": "MOQ 100 Sets",
+      "category": "Uniforms"
+    },
+    {
+      "title": "Home Linen & Towels",
+      "subtitle": "Hotel-grade 400TC percale sheets & bath terry",
+      "priceOrMeta": "Bulk Export",
+      "category": "Home Textile"
+    },
+    {
+      "title": "Private Label Cut & Sew",
+      "subtitle": "Tech-pack sampling in 10 days + screen/DTF print",
+      "priceOrMeta": "Full Package",
+      "category": "OEM"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/textile-garment-manufacturers-he-b.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Red Hot Mama Apron\" by Fair Trade Designs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/textile-garment-manufacturers-ab-b.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"REVIEW: THE HAUSER 10L – Hydration Pack\" by Pack Config is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/textile-garment-manufacturers-sh-b.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Violet details - by inspired ... - PANTONE® Color of the Year 2018\" by screen printing - workshop is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/textile-garment-manufacturers-it-b.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pantone color of the year 2018 tools for designers fashion\" by screen printing - workshop is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/textile-garment-manufacturers-it-b.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"DSCN0757\" by Tor Lindstrand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

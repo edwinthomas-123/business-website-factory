@@ -1,0 +1,130 @@
+{
+  "presetId": "047-b",
+  "presetName": "Professional training institutes — Modern Studio",
+  "categoryId": "047",
+  "categoryName": "Professional training institutes",
+  "categorySlug": "professional-training-institutes",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#1E1B4B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "NextGen Career Labs",
+  "tagline": "Modern Professional training institutes Built for Speed, Clarity & Trust",
+  "description": "NextGen Career Labs delivers trusted professional training institutes backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "NextGen Career Labs",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@professional.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full-Stack Engineering",
+      "subtitle": "React, Node.js, SQL & live capstone deployment",
+      "priceOrMeta": "16 Weeks",
+      "category": "Software"
+    },
+    {
+      "title": "Applied Data Analytics",
+      "subtitle": "Python, Power BI, SQL & business storytelling",
+      "priceOrMeta": "12 Weeks",
+      "category": "Data"
+    },
+    {
+      "title": "Digital Marketing Mastery",
+      "subtitle": "Performance ads, SEO & portfolio projects",
+      "priceOrMeta": "10 Weeks",
+      "category": "Marketing"
+    },
+    {
+      "title": "Placement & Mock Interviews",
+      "subtitle": "Resume reviews & hiring partner drives",
+      "priceOrMeta": "Included",
+      "category": "Career Support"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/professional-training-institutes-b.webp",
+      "alt": "Professional training institutes - Professional training institutes (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Bug Labs = Mindstorms for Super-Geeks / 2007-11-02 / SML Screenshots\" by See-ming Lee (SML) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/professional-training-institutes-b.webp",
+      "alt": "Professional training institutes - Professional training institutes (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"898 - Tron, meet HAL... HAL, meet Tron - Seamless Texture\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/professional-training-institutes-b.webp",
+      "alt": "Professional training institutes - Professional training institutes (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"iPhone Wallpaper - Ventalation Grill\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/professional-training-institutes-b.webp",
+      "alt": "Professional training institutes - Professional training institutes (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"iPhone Wallpaper - Sepia Sphere\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/professional-training-institutes-b.webp",
+      "alt": "Professional training institutes - Professional training institutes (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"iPhone Background - Blue Squared\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "058-a",
+  "presetName": "Property rental and management — Signature Editorial",
+  "categoryId": "058",
+  "categoryName": "Property rental and management",
+  "categorySlug": "property-rental-management",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1F2937",
+    "secondary": "#111827",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "KeyHold Property Care",
+  "tagline": "KeyHold Property Care — Signature Property rental & Curated Craft",
+  "description": "KeyHold Property Care delivers trusted property rental and management backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "KeyHold Property Care",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@property.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "NRI Property Management",
+      "subtitle": "Tenant vetting, rent collection & quarterly inspections",
+      "priceOrMeta": "8% of Rent",
+      "category": "Management"
+    },
+    {
+      "title": "Furnished Corporate Rentals",
+      "subtitle": "Move-in ready 1–3 BHK apartments with Wi-Fi",
+      "priceOrMeta": "Monthly Lease",
+      "category": "Rentals"
+    },
+    {
+      "title": "Digital Lease & KYC",
+      "subtitle": "Registered rental agreements & police verification",
+      "priceOrMeta": "Included",
+      "category": "Compliance"
+    },
+    {
+      "title": "On-Demand Maintenance",
+      "subtitle": "Verified plumbers, electricians & deep cleaning",
+      "priceOrMeta": "At Cost",
+      "category": "Upkeep"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/property-rental-management-hero-a.webp",
+      "alt": "Property rental and management - Property rental and management (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Expat Malaysia - Bedroom Mont Kiara condo, Kuala Lumpur, Malaysia\" by Conny Sandland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/property-rental-management-about-a.webp",
+      "alt": "Property rental and management - Property rental and management (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Plage Colección My Wall\" by Plage Vinilos y Decoración is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/property-rental-management-showc-a.webp",
+      "alt": "Property rental and management - Property rental and management (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Christopher Barson Interior Associates Project: Prominent DC Residence\" by Christopher Barson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/property-rental-management-item--a.webp",
+      "alt": "Property rental and management - Property rental and management (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Cardiff Castle - Duke Street, Cardiff - clock tower\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/property-rental-management-item--a.webp",
+      "alt": "Property rental and management - Property rental and management (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Cardiff Castle - Kingsway, Cardiff\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

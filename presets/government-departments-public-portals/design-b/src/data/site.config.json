@@ -1,0 +1,132 @@
+{
+  "presetId": "114-b",
+  "presetName": "Government departments and public information portals — Modern Studio",
+  "categoryId": "114",
+  "categoryName": "Government departments and public information portals",
+  "categorySlug": "government-departments-public-portals",
+  "groupName": "Government & Public Services",
+  "industryFamily": "government",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#047857",
+    "secondary": "#064E3B",
+    "accent": "#0284C7",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#334155",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "PublicWorks InfoHub Template",
+  "tagline": "Modern Government departments Built for Speed, Clarity & Trust",
+  "description": "PublicWorks InfoHub Template delivers trusted government departments and public information portals backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PublicWorks InfoHub Template",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@government.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Public Services",
+  "secondaryCtaLabel": "View Notices",
+  "features": [
+    "Department Directory",
+    "Public Notices & Bulletins",
+    "Service Information",
+    "Office Timings & Locations",
+    "Accessible Navigation",
+    "Official Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Departments",
+    "Public Notices",
+    "Locations",
+    "Contact"
+  ],
+  "complianceMode": "government",
+  "complianceDisclaimer": "Official public-service design template. Do not impersonate government agencies or collect sensitive citizen identity documents without authorized government infrastructure.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Department Directory",
+      "subtitle": "Public contact numbers, office designations & timings",
+      "priceOrMeta": "Mon–Fri 10am–5pm",
+      "category": "Directory"
+    },
+    {
+      "title": "Public Notices & Circulars",
+      "subtitle": "Timestamped official bulletins & tender summaries",
+      "priceOrMeta": "Updated Weekly",
+      "category": "Notices"
+    },
+    {
+      "title": "Citizen Service Guides",
+      "subtitle": "Required document checklists & official portal links",
+      "priceOrMeta": "Information Only",
+      "category": "Guides"
+    },
+    {
+      "title": "Accessibility & RTI Desk",
+      "subtitle": "WCAG AA compliant navigation & public info officer",
+      "priceOrMeta": "Public Access",
+      "category": "Transparency"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/government-departments-public-po-b.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Bikes Parking - Paris - France\" by Arch_Sam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/government-departments-public-po-b.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Colorado State Capitol, Denver, Colorado\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/government-departments-public-po-b.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Marin Civic Center, San Rafael, California\" by Bob Dass is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/government-departments-public-po-b.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Dell Webb's Towne House (Trinity Plaza), Heart of Civic Center, San Francisco (1962)\" by Eric Fischer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/government-departments-public-po-b.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Union Station Abstract\" by dualdflipflop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

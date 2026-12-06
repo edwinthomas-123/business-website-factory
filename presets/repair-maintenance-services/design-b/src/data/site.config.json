@@ -1,0 +1,130 @@
+{
+  "presetId": "107-b",
+  "presetName": "Repair and maintenance services — Modern Studio",
+  "categoryId": "107",
+  "categoryName": "Repair and maintenance services",
+  "categorySlug": "repair-maintenance-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "HandySquad Maintenance",
+  "tagline": "Modern Repair Built for Speed, Clarity & Trust",
+  "description": "HandySquad Maintenance delivers trusted repair and maintenance services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "HandySquad Maintenance",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@repair.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "AC Jet-Pump Service & Gas",
+      "subtitle": "Foam wash, coil cleaning & pressure check",
+      "priceOrMeta": "₹599",
+      "category": "HVAC"
+    },
+    {
+      "title": "Appliance Repair (WM / Fridge)",
+      "subtitle": "Genuine spare parts with 90-day service warranty",
+      "priceOrMeta": "₹349 Visit",
+      "category": "Appliances"
+    },
+    {
+      "title": "Carpentry & Locksmith",
+      "subtitle": "Hinge alignment, door closers & furniture assembly",
+      "priceOrMeta": "₹299 / hr",
+      "category": "Carpentry"
+    },
+    {
+      "title": "Annual Home Care AMC",
+      "subtitle": "4 scheduled AC, plumbing & electrical checkups",
+      "priceOrMeta": "₹4,999 / yr",
+      "category": "AMC"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/repair-maintenance-services-hero-b.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Washing machine repair selfie\" by djuggler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/repair-maintenance-services-abou-b.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Washing machine repair selfie\" by djuggler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/repair-maintenance-services-show-b.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Broken Washing Machine-1\" by akeg is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/repair-maintenance-services-item-b.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Laundry and homework...finally. [Day 146/365]\" by rocknroll_guitar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/repair-maintenance-services-item-b.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Washing Machine\" by Nick Holloway is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

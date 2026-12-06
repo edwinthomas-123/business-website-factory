@@ -1,0 +1,130 @@
+{
+  "presetId": "064-b",
+  "presetName": "Wedding boutiques and designers — Modern Studio",
+  "categoryId": "064",
+  "categoryName": "Wedding boutiques and designers",
+  "categorySlug": "wedding-boutiques-designers",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#09090B",
+    "secondary": "#18181B",
+    "accent": "#E11D48",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F4F4F5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Atelier Bridal Studio",
+  "tagline": "Modern Wedding boutiques Built for Speed, Clarity & Trust",
+  "description": "Atelier Bridal Studio delivers trusted wedding boutiques and designers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Atelier Bridal Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@wedding.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hand-Embroidered Bridal Lehenga",
+      "subtitle": "Custom zardozi & gota patti craftsmanship (6–8 wks)",
+      "priceOrMeta": "From ₹48,000",
+      "category": "Bridal"
+    },
+    {
+      "title": "Kanjeevaram Trousseau Silks",
+      "subtitle": "Pure mulberry silk woven with tested zari",
+      "priceOrMeta": "From ₹22,000",
+      "category": "Sarees"
+    },
+    {
+      "title": "Bespoke Groom Sherwani",
+      "subtitle": "Tailored raw silk with hand-embroidered stole",
+      "priceOrMeta": "From ₹26,000",
+      "category": "Menswear"
+    },
+    {
+      "title": "Custom Gown Fitting",
+      "subtitle": "Private bridal suite trials & final alterations",
+      "priceOrMeta": "By Appointment",
+      "category": "Fittings"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/wedding-boutiques-designers-hero-b.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "Jason Hargrove (CC BY 2.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/wedding-boutiques-designers-abou-b.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"B O X Haute Couture Wedding Dresses Bibirasta With normal resell right Limited to 4 Customers\" by namminliz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-boutiques-designers-show-b.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A Beautiful Woman At Wolford\" by hosiery_advocate is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-boutiques-designers-item-b.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Asset forfeiture Dresses-1\" by U.S. Marshals Service is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-boutiques-designers-item-b.webp",
+      "alt": "Wedding boutiques and designers - Wedding boutiques and designers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"2010-Fashion-08\" by University of Salford is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

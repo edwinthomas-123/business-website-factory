@@ -1,0 +1,130 @@
+{
+  "presetId": "098-b",
+  "presetName": "Dance and fitness studios — Modern Studio",
+  "categoryId": "098",
+  "categoryName": "Dance and fitness studios",
+  "categorySlug": "dance-fitness-studios",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "MoveSync Studio",
+  "tagline": "Modern Dance Built for Speed, Clarity & Trust",
+  "description": "MoveSync Studio delivers trusted dance and fitness studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MoveSync Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@dance.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Zumba & Bollywood Cardio",
+      "subtitle": "High-burn 55-minute rhythm workouts",
+      "priceOrMeta": "₹1,900 / mo",
+      "category": "Cardio"
+    },
+    {
+      "title": "Hip-Hop & Contemporary",
+      "subtitle": "Beginner to intermediate choreography batches",
+      "priceOrMeta": "₹2,200 / mo",
+      "category": "Dance"
+    },
+    {
+      "title": "Mat Pilates & Core",
+      "subtitle": "Posture, flexibility & low-impact toning",
+      "priceOrMeta": "₹2,400 / mo",
+      "category": "Pilates"
+    },
+    {
+      "title": "Couple Sangeet Choreography",
+      "subtitle": "Custom wedding medley in 6 private sessions",
+      "priceOrMeta": "₹7,500",
+      "category": "Private"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/dance-fitness-studios-hero-b.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Reformer Pilates Photography - Reformer Bed\" by runwaypilates is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/dance-fitness-studios-about-b.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Dancing girl, candid from Prague streets\" by prague.czech.photo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/dance-fitness-studios-showcase-b.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A matter of keeping upright\" by on1stsite. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/dance-fitness-studios-item-1-b.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Icy flatiron\" by on1stsite. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/dance-fitness-studios-item-2-b.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Misty flatiron and its companion\" by on1stsite. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

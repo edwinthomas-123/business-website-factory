@@ -1,0 +1,129 @@
+{
+  "presetId": "027-a",
+  "presetName": "Graphic design and branding studios — Signature Editorial",
+  "categoryId": "027",
+  "categoryName": "Graphic design and branding studios",
+  "categorySlug": "graphic-design-branding-studios",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Monograph Brand Atelier",
+  "tagline": "Monograph Brand Atelier — Signature Graphic design & Curated Craft",
+  "description": "Monograph Brand Atelier delivers trusted graphic design and branding studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Monograph Brand Atelier",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@graphic.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Complete Brand Identity",
+      "subtitle": "Logo suite, typography, color tokens & brand book",
+      "priceOrMeta": "₹65,000",
+      "category": "Identity"
+    },
+    {
+      "title": "Retail Packaging System",
+      "subtitle": "Dielines, 3D renders & print-ready press files",
+      "priceOrMeta": "₹45,000",
+      "category": "Packaging"
+    },
+    {
+      "title": "UI/UX Product Design",
+      "subtitle": "Figma component system & interactive prototypes",
+      "priceOrMeta": "₹80,000",
+      "category": "Digital"
+    },
+    {
+      "title": "Editorial & Print Collateral",
+      "subtitle": "Catalogues, lookbooks & exhibition graphics",
+      "priceOrMeta": "Custom Quote",
+      "category": "Print"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/graphic-design-branding-studios--a.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Swatch in SML Brand Colors / SML.20120916.IP3\" by See-ming Lee (SML) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/graphic-design-branding-studios--a.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Swatch\" by tophomedesign is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/graphic-design-branding-studios--a.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Simple Wall Decor Tips for Your New Home\" by linwoodpenn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/graphic-design-branding-studios--a.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"MixColors 4.0 for Photoshop - physically accurate color mixing panel, palette extractor and pro swatch manager\" by colorwheels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/graphic-design-branding-studios--a.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Exclusive Mockups for Branding and Packaging Design\" by skeyndor.oficial is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

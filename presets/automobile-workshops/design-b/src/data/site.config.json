@@ -1,0 +1,130 @@
+{
+  "presetId": "071-b",
+  "presetName": "Automobile workshops — Modern Studio",
+  "categoryId": "071",
+  "categoryName": "Automobile workshops",
+  "categorySlug": "automobile-workshops",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#EF4444",
+    "secondary": "#09090B",
+    "accent": "#3B82F6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FEF2F2",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "PitStop Multi-Brand Garage",
+  "tagline": "Modern Automobile workshops Built for Speed, Clarity & Trust",
+  "description": "PitStop Multi-Brand Garage delivers trusted automobile workshops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PitStop Multi-Brand Garage",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@automobile.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Periodic Express Service",
+      "subtitle": "Synthetic oil, OEM filters & 40-point safety check",
+      "priceOrMeta": "₹3,499",
+      "category": "Maintenance"
+    },
+    {
+      "title": "OBD-II Computer Diagnostics",
+      "subtitle": "Sensor fault scanning, AC gas & battery health",
+      "priceOrMeta": "₹799",
+      "category": "Diagnostics"
+    },
+    {
+      "title": "Dent, Paint & Insurance",
+      "subtitle": "Dust-free paint booth & cashless claim support",
+      "priceOrMeta": "Estimate",
+      "category": "Bodyshop"
+    },
+    {
+      "title": "3D Wheel Alignment & Brakes",
+      "subtitle": "Laser alignment, balancing & pad replacement",
+      "priceOrMeta": "₹1,199",
+      "category": "Suspension"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/automobile-workshops-hero-b.webp",
+      "alt": "Automobile workshops - Automobile workshops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Sunway GIZA Mall in Kota Damansara, Petaling Jaya\" by WohinAuswandern is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/automobile-workshops-about-b.webp",
+      "alt": "Automobile workshops - Automobile workshops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"KMart\" by tomasher is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/automobile-workshops-showcase-b.webp",
+      "alt": "Automobile workshops - Automobile workshops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Billetproof - 'A' Sedan\" by Hugo-90, Thanks for 50,000,000 views is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/automobile-workshops-item-1-b.webp",
+      "alt": "Automobile workshops - Automobile workshops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Postcard: Lily Auto Court, Burnaby, BC, c.1937\" by blizzy63 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/automobile-workshops-item-2-b.webp",
+      "alt": "Automobile workshops - Automobile workshops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"El Dorado Sanborn Map 1924\" by Farther Along is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

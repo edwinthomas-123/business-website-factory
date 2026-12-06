@@ -1,0 +1,129 @@
+{
+  "presetId": "028-a",
+  "presetName": "Accounting and tax consultants — Signature Editorial",
+  "categoryId": "028",
+  "categoryName": "Accounting and tax consultants",
+  "categorySlug": "accounting-tax-consultants",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Varghese & Co. Chartered",
+  "tagline": "Varghese & Co. Chartered — Signature Accounting & Curated Craft",
+  "description": "Varghese & Co. Chartered delivers trusted accounting and tax consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Varghese & Co. Chartered",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@accounting.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "GST & Tax Compliance",
+      "subtitle": "Monthly return filings, reconciliations & audits",
+      "priceOrMeta": "From ₹4,500/mo",
+      "category": "Taxation"
+    },
+    {
+      "title": "Virtual CFO & Bookkeeping",
+      "subtitle": "MIS dashboards, payroll & cashflow forecasting",
+      "priceOrMeta": "From ₹18,000/mo",
+      "category": "Advisory"
+    },
+    {
+      "title": "Company Incorporation",
+      "subtitle": "Private Limited, LLP registration & PAN/TAN",
+      "priceOrMeta": "₹12,500",
+      "category": "Incorporation"
+    },
+    {
+      "title": "Statutory & Internal Audit",
+      "subtitle": "Annual compliance reporting & risk review",
+      "priceOrMeta": "Custom Quote",
+      "category": "Audit"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/accounting-tax-consultants-hero-a.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Annotated Images- Easy As Pie\" by cogdogblog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/accounting-tax-consultants-about-a.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"And Then There Was One (Laptop)\" by cogdogblog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/accounting-tax-consultants-showc-a.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Lecture room\" by Honou is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/accounting-tax-consultants-item--a.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"What Can We Do With Flickr?\" by cogdogblog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/accounting-tax-consultants-item--a.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Tax Center Education - U.S. Army Garrison Humphreys, South Korea - 15 January 2013\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

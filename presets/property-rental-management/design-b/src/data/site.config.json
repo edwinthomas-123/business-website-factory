@@ -1,0 +1,130 @@
+{
+  "presetId": "058-b",
+  "presetName": "Property rental and management — Modern Studio",
+  "categoryId": "058",
+  "categoryName": "Property rental and management",
+  "categorySlug": "property-rental-management",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#111827",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "NestManage Rentals",
+  "tagline": "Modern Property rental Built for Speed, Clarity & Trust",
+  "description": "NestManage Rentals delivers trusted property rental and management backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "NestManage Rentals",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@property.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "NRI Property Management",
+      "subtitle": "Tenant vetting, rent collection & quarterly inspections",
+      "priceOrMeta": "8% of Rent",
+      "category": "Management"
+    },
+    {
+      "title": "Furnished Corporate Rentals",
+      "subtitle": "Move-in ready 1–3 BHK apartments with Wi-Fi",
+      "priceOrMeta": "Monthly Lease",
+      "category": "Rentals"
+    },
+    {
+      "title": "Digital Lease & KYC",
+      "subtitle": "Registered rental agreements & police verification",
+      "priceOrMeta": "Included",
+      "category": "Compliance"
+    },
+    {
+      "title": "On-Demand Maintenance",
+      "subtitle": "Verified plumbers, electricians & deep cleaning",
+      "priceOrMeta": "At Cost",
+      "category": "Upkeep"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/property-rental-management-hero-b.webp",
+      "alt": "Property rental and management - Property rental and management (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Desain Kamar Tidur Idaman - Luxurious Master Bedroom\" by Gambar Rumah + Desain Interior ANNAHAPE GALLERY is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/property-rental-management-about-b.webp",
+      "alt": "Property rental and management - Property rental and management (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Gambar Rumah Minimalis Modern di Jakarta\" by Gambar Rumah + Desain Interior ANNAHAPE GALLERY is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/property-rental-management-showc-b.webp",
+      "alt": "Property rental and management - Property rental and management (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Quickie composite of the studio\" by juhansonin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/property-rental-management-item--b.webp",
+      "alt": "Property rental and management - Property rental and management (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Kitchen set koleksi desain, foto kitchen set terbaru, modern kitchen set design\" by Gambar Rumah + Desain Interior ANNAHAPE GALLERY is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/property-rental-management-item--b.webp",
+      "alt": "Property rental and management - Property rental and management (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Wall of Shelves\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

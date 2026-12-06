@@ -1,0 +1,130 @@
+{
+  "presetId": "072-b",
+  "presetName": "Car washing and detailing — Modern Studio",
+  "categoryId": "072",
+  "categoryName": "Car washing and detailing",
+  "categorySlug": "car-washing-detailing",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#0F172A",
+    "accent": "#F97316",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "FoamForce Auto Spa",
+  "tagline": "Modern Car washing Built for Speed, Clarity & Trust",
+  "description": "FoamForce Auto Spa delivers trusted car washing and detailing backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FoamForce Auto Spa",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@car.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "9H Graphene Ceramic Coat",
+      "subtitle": "5-year hydrophobic gloss & UV protection warranty",
+      "priceOrMeta": "₹14,999",
+      "category": "Ceramic"
+    },
+    {
+      "title": "Self-Healing TPU PPF",
+      "subtitle": "8-mil clear paint protection film for full body",
+      "priceOrMeta": "From ₹45,000",
+      "category": "PPF"
+    },
+    {
+      "title": "Deep Steam Interior Spa",
+      "subtitle": "Leather conditioning, AC vent sanitize & carpet",
+      "priceOrMeta": "₹1,899",
+      "category": "Interior"
+    },
+    {
+      "title": "Snow Foam Express Wash",
+      "subtitle": "pH-neutral wash, wheel iron decon & wax",
+      "priceOrMeta": "₹599",
+      "category": "Wash"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/car-washing-detailing-hero-b.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Porsche 911 GT1 engine pipes cartoon, hoses, soft stuff, normal colors\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-washing-detailing-about-b.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Billetproof - 1949 Rambler convertible\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-washing-detailing-showcase-b.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"job done\" by ndrwfgg is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-washing-detailing-item-1-b.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Genuine 427 Cobra front fender, vent, badge, wheel, knock-off. John Hogg looking alert as he jacks it up VERY gently...\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-washing-detailing-item-2-b.webp",
+      "alt": "Car washing and detailing - Car washing and detailing (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"25.b. BRIDGESTONE SF 330 Eager shod & AUNGER 'jelly bean' 5 slot alloy wheels\" by 70_musclecar_RT+6 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "presetId": "038-b",
+  "presetName": "Dental clinics — Modern Studio",
+  "categoryId": "038",
+  "categoryName": "Dental clinics",
+  "categorySlug": "dental-clinics",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#10B981",
+    "secondary": "#064E3B",
+    "accent": "#0EA5E9",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "BrightBite Orthodontics",
+  "tagline": "Modern Dental clinics Built for Speed, Clarity & Trust",
+  "description": "BrightBite Orthodontics delivers trusted dental clinics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BrightBite Orthodontics",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@dental.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Preventive Scaling & Checkup",
+      "subtitle": "Digital intraoral scan & ultrasonic prophylaxis",
+      "priceOrMeta": "45 Mins",
+      "category": "Preventive"
+    },
+    {
+      "title": "Clear Aligners & Braces",
+      "subtitle": "3D smile simulation & custom orthodontic trays",
+      "priceOrMeta": "Consultation",
+      "category": "Orthodontics"
+    },
+    {
+      "title": "Single-Visit Root Canal",
+      "subtitle": "Microscope-assisted painless endodontic care",
+      "priceOrMeta": "60 Mins",
+      "category": "Restorative"
+    },
+    {
+      "title": "Ceramic Veneers & Implants",
+      "subtitle": "Digital smile design & titanium implant prosthetics",
+      "priceOrMeta": "By Appointment",
+      "category": "Cosmetic"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/dental-clinics-hero-b.webp",
+      "alt": "Dental clinics - Dental clinics (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Clear aligner orthodontics done at our office. This case took 6 months and 13 steps to complete. You just wear... https://t.co/LL0WDlGMzO\" by mcomiefamilydentistry is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/dental-clinics-about-b.webp",
+      "alt": "Dental clinics - Dental clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Invisalign Braces - Invisalign Clear Aligners\" by finnhilldental is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/dental-clinics-showcase-b.webp",
+      "alt": "Dental clinics - Dental clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "Smikey Io (CC BY-SA 3.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/catalog/dental-clinics-item-1-b.webp",
+      "alt": "Dental clinics - Dental clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"006\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/dental-clinics-item-2-b.webp",
+      "alt": "Dental clinics - Dental clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Symposium hits on several medical issues [Image 1 of 2]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

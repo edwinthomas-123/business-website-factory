@@ -1,0 +1,130 @@
+{
+  "presetId": "061-b",
+  "presetName": "Men's salons and barber shops — Modern Studio",
+  "categoryId": "061",
+  "categoryName": "Men's salons and barber shops",
+  "categorySlug": "mens-salons-barber-shops",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#DB2777",
+    "secondary": "#1F2937",
+    "accent": "#8B5CF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Blade & Fade Studio",
+  "tagline": "Modern Men's salons Built for Speed, Clarity & Trust",
+  "description": "Blade & Fade Studio delivers trusted men's salons and barber shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Blade & Fade Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@mens.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Signature Cut & Hot Towel",
+      "subtitle": "Tailored scissor/fade cut, wash & eucalyptus towel",
+      "priceOrMeta": "₹450",
+      "category": "Hair"
+    },
+    {
+      "title": "Precision Beard Sculpt",
+      "subtitle": "Straight-razor line-up, cedarwood balm & steam",
+      "priceOrMeta": "₹300",
+      "category": "Beard"
+    },
+    {
+      "title": "Charcoal Detox Facial",
+      "subtitle": "Deep pore cleanse & soothing cryo-mask",
+      "priceOrMeta": "₹850",
+      "category": "Skin"
+    },
+    {
+      "title": "Groom Royal Package",
+      "subtitle": "Haircut, beard, facial & head massage combo",
+      "priceOrMeta": "₹1,499",
+      "category": "Packages"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/mens-salons-barber-shops-hero-b.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Business Man\" by gilmorec is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/mens-salons-barber-shops-about-b.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"BLOW OUT HAIR STYLES FOR WOMEN IN HANOI KORIGAMI SALON 0915804875\" by www.korigami.vn + Zalo 0915804875 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/mens-salons-barber-shops-showcas-b.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"BLOW OUT HAIR STYLES FOR WOMEN IN HANOI KORIGAMI SALON 0915804875\" by www.korigami.vn + Zalo 0915804875 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/mens-salons-barber-shops-item-1-b.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"BLOW OUT HAIR STYLES FOR WOMEN IN HANOI KORIGAMI SALON 0915804875\" by www.korigami.vn + Zalo 0915804875 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/mens-salons-barber-shops-item-2-b.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"BLOW OUT HAIR STYLES FOR WOMEN IN HANOI KORIGAMI SALON 0915804875\" by www.korigami.vn + Zalo 0915804875 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

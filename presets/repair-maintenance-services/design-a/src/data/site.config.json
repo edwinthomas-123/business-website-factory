@@ -1,0 +1,129 @@
+{
+  "presetId": "107-a",
+  "presetName": "Repair and maintenance services — Signature Editorial",
+  "categoryId": "107",
+  "categoryName": "Repair and maintenance services",
+  "categorySlug": "repair-maintenance-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#166534",
+    "secondary": "#14532D",
+    "accent": "#D97706",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#14261C",
+    "inkMuted": "#4B5E53",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "FixItPro Home Techs",
+  "tagline": "FixItPro Home Techs — Signature Repair & Curated Craft",
+  "description": "FixItPro Home Techs delivers trusted repair and maintenance services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FixItPro Home Techs",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@repair.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "AC Jet-Pump Service & Gas",
+      "subtitle": "Foam wash, coil cleaning & pressure check",
+      "priceOrMeta": "₹599",
+      "category": "HVAC"
+    },
+    {
+      "title": "Appliance Repair (WM / Fridge)",
+      "subtitle": "Genuine spare parts with 90-day service warranty",
+      "priceOrMeta": "₹349 Visit",
+      "category": "Appliances"
+    },
+    {
+      "title": "Carpentry & Locksmith",
+      "subtitle": "Hinge alignment, door closers & furniture assembly",
+      "priceOrMeta": "₹299 / hr",
+      "category": "Carpentry"
+    },
+    {
+      "title": "Annual Home Care AMC",
+      "subtitle": "4 scheduled AC, plumbing & electrical checkups",
+      "priceOrMeta": "₹4,999 / yr",
+      "category": "AMC"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/repair-maintenance-services-hero-a.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"DSC_0655\" by sadexec is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/repair-maintenance-services-abou-a.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Father, Daughter Reunite\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/repair-maintenance-services-show-a.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"BEST OF THE MARINE CORPS - May 2006 - Defense Visual Information Center\" by expertinfantry is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/repair-maintenance-services-item-a.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"COVID-19 testing for returning deployed SCANG Airmen\" by SC Guard is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/repair-maintenance-services-item-a.webp",
+      "alt": "Repair and maintenance services - Repair and maintenance services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"COVID-19 testing for returning deployed SCANG Airmen\" by S.C. Air National Guard is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

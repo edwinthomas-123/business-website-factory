@@ -1,0 +1,129 @@
+{
+  "presetId": "054-a",
+  "presetName": "Builders and construction companies — Signature Editorial",
+  "categoryId": "054",
+  "categoryName": "Builders and construction companies",
+  "categorySlug": "builders-construction-companies",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1F2937",
+    "secondary": "#111827",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Pinnacle Infra Builders",
+  "tagline": "Pinnacle Infra Builders — Signature Builders & Curated Craft",
+  "description": "Pinnacle Infra Builders delivers trusted builders and construction companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Pinnacle Infra Builders",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@builders.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Turnkey Residential Villas",
+      "subtitle": "RCC framed structure with 10-year structural warranty",
+      "priceOrMeta": "From ₹2,150 / sq.ft",
+      "category": "Residential"
+    },
+    {
+      "title": "Commercial Complexes",
+      "subtitle": "Pre-engineered steel & glass corporate towers",
+      "priceOrMeta": "Turnkey Contract",
+      "category": "Commercial"
+    },
+    {
+      "title": "Eco-Smart Green Homes",
+      "subtitle": "Rainwater harvesting, solar & AAC thermal blocks",
+      "priceOrMeta": "IGBC Aligned",
+      "category": "Sustainable"
+    },
+    {
+      "title": "Transparent Milestone App",
+      "subtitle": "Weekly site photos & itemized BOQ billing",
+      "priceOrMeta": "Included",
+      "category": "Tracking"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/builders-construction-companies--a.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "Boudoirphotographyguide (CC BY 4.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/builders-construction-companies--a.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"New Home Construction\" by Great Valley Center is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/builders-construction-companies--a.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"House with big windows\" by pnwra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/builders-construction-companies--a.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Arsitek Rumah minimalis modern, Gambar Desain Rumah Tropis\" by Gambar Rumah + Desain Interior ANNAHAPE GALLERY is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/builders-construction-companies--a.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Westcoast Contemporary\" by pnwra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "071-a",
+  "presetName": "Automobile workshops — Signature Editorial",
+  "categoryId": "071",
+  "categoryName": "Automobile workshops",
+  "categorySlug": "automobile-workshops",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#DC2626",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "TorqueMaster Auto Care",
+  "tagline": "TorqueMaster Auto Care — Signature Automobile workshops & Curated Craft",
+  "description": "TorqueMaster Auto Care delivers trusted automobile workshops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TorqueMaster Auto Care",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@automobile.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Periodic Express Service",
+      "subtitle": "Synthetic oil, OEM filters & 40-point safety check",
+      "priceOrMeta": "₹3,499",
+      "category": "Maintenance"
+    },
+    {
+      "title": "OBD-II Computer Diagnostics",
+      "subtitle": "Sensor fault scanning, AC gas & battery health",
+      "priceOrMeta": "₹799",
+      "category": "Diagnostics"
+    },
+    {
+      "title": "Dent, Paint & Insurance",
+      "subtitle": "Dust-free paint booth & cashless claim support",
+      "priceOrMeta": "Estimate",
+      "category": "Bodyshop"
+    },
+    {
+      "title": "3D Wheel Alignment & Brakes",
+      "subtitle": "Laser alignment, balancing & pad replacement",
+      "priceOrMeta": "₹1,199",
+      "category": "Suspension"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/automobile-workshops-hero-a.webp",
+      "alt": "Automobile workshops - Automobile workshops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Converted car mechanic garage as an IGA Supermarket, South Yarra\" by philip.mallis is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/automobile-workshops-about-a.webp",
+      "alt": "Automobile workshops - Automobile workshops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"1998 Nissan Skyline GT-R V-spec (R34)\" by vetaturfumare - thanks for 4 MILLION views!!! is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/automobile-workshops-showcase-a.webp",
+      "alt": "Automobile workshops - Automobile workshops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Chiriaco Summit Classic Car Garage - No Service Available\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/automobile-workshops-item-1-a.webp",
+      "alt": "Automobile workshops - Automobile workshops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"chucky at work.jpg\" by Jo Naylor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/automobile-workshops-item-2-a.webp",
+      "alt": "Automobile workshops - Automobile workshops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"My brother Ian - a handsome fellow by any standard!\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

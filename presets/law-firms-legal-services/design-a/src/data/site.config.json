@@ -1,0 +1,129 @@
+{
+  "presetId": "029-a",
+  "presetName": "Law firms and legal services — Signature Editorial",
+  "categoryId": "029",
+  "categoryName": "Law firms and legal services",
+  "categorySlug": "law-firms-legal-services",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Menon & Associates Advocates",
+  "tagline": "Menon & Associates Advocates — Signature Law firms & Curated Craft",
+  "description": "Menon & Associates Advocates delivers trusted law firms and legal services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Menon & Associates Advocates",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@law.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Corporate & M&A Counsel",
+      "subtitle": "Shareholder agreements, due diligence & structuring",
+      "priceOrMeta": "Retainer / Matter",
+      "category": "Corporate"
+    },
+    {
+      "title": "Real Estate & Title Audit",
+      "subtitle": "30-year encumbrance checks & RERA documentation",
+      "priceOrMeta": "Fixed Fee",
+      "category": "Property"
+    },
+    {
+      "title": "Intellectual Property & TM",
+      "subtitle": "Trademark registration, copyright & licensing",
+      "priceOrMeta": "₹9,500 + Govt Fee",
+      "category": "IP Law"
+    },
+    {
+      "title": "Commercial Dispute Resolution",
+      "subtitle": "Arbitration, mediation & High Court representation",
+      "priceOrMeta": "Consultation",
+      "category": "Litigation"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/law-firms-legal-services-hero-a.webp",
+      "alt": "Law firms and legal services - Law firms and legal services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Public Domain: President John F. Kennedy with Robert F. Kennedy and J. Edgar Hoover by Cecil Stoughton (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/law-firms-legal-services-about-a.webp",
+      "alt": "Law firms and legal services - Law firms and legal services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Public Domain: President Nixon, Elliot Richardson, and FBI Director-Designate Clarence M. Kelly, 1973 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/law-firms-legal-services-showcas-a.webp",
+      "alt": "Law firms and legal services - Law firms and legal services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Churchill Square - Taste of Edmonton\" by Kurayba is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/law-firms-legal-services-item-1-a.webp",
+      "alt": "Law firms and legal services - Law firms and legal services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Jefferson Building, Library of Congress\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/law-firms-legal-services-item-2-a.webp",
+      "alt": "Law firms and legal services - Law firms and legal services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"US Supreme Court\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "093-b",
+  "presetName": "Yoga and meditation studios — Modern Studio",
+  "categoryId": "093",
+  "categoryName": "Yoga and meditation studios",
+  "categorySlug": "yoga-meditation-studios",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#16A34A",
+    "secondary": "#09090B",
+    "accent": "#FACC15",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Breathe & Flow Studio",
+  "tagline": "Modern Yoga Built for Speed, Clarity & Trust",
+  "description": "Breathe & Flow Studio delivers trusted yoga and meditation studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Breathe & Flow Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@yoga.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hatha & Vinyasa Flow",
+      "subtitle": "Morning & evening breath-led alignment classes",
+      "priceOrMeta": "₹1,800 / mo",
+      "category": "Daily Practice"
+    },
+    {
+      "title": "Yin & Sound Bath Meditation",
+      "subtitle": "Deep fascia release & Tibetan singing bowls",
+      "priceOrMeta": "Wed / Sun",
+      "category": "Mindfulness"
+    },
+    {
+      "title": "Prenatal & Restorative Yoga",
+      "subtitle": "Gentle pelvic & back support with props",
+      "priceOrMeta": "Small Batch",
+      "category": "Specialty"
+    },
+    {
+      "title": "200-Hr Teacher Training",
+      "subtitle": "Yoga Alliance certified 4-week immersion",
+      "priceOrMeta": "Next Cohort",
+      "category": "Certification"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/yoga-meditation-studios-hero-b.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Yoga Teacher Training\" by kellinahandbasket is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/yoga-meditation-studios-about-b.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bodhisattva Yoga\" by lucytoon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/yoga-meditation-studios-showcase-b.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Yoga Love\" by kellinahandbasket is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/yoga-meditation-studios-item-1-b.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Yoga Teacher Training\" by kellinahandbasket is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/yoga-meditation-studios-item-2-b.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Yoga on the Lawn\" by OakleyOriginals is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

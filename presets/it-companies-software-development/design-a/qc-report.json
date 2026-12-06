@@ -1,0 +1,24 @@
+{
+  "presetId": "025-a",
+  "repoName": "website-it-companies-software-development-design-a",
+  "buildPassed": true,
+  "testsPassed": true,
+  "statusLabel": "passed-build-and-playwright-qc",
+  "checkedAt": "2026-12-06T13:34:47.530Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": true,
+    "mobileOverflowOk": true,
+    "imagesLoadedOk": true,
+    "seoMetadataOk": true,
+    "innerRoutesOk": true,
+    "consoleErrors": []
+  },
+  "screenshots": {
+    "desktopHome": "presets/it-companies-software-development/design-a/screenshots/desktop-home.png",
+    "mobileHome": "presets/it-companies-software-development/design-a/screenshots/mobile-home.png",
+    "innerPage": "presets/it-companies-software-development/design-a/screenshots/inner-page.png"
+  }
+}

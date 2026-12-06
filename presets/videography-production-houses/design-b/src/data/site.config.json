@@ -1,0 +1,130 @@
+{
+  "presetId": "087-b",
+  "presetName": "Videography and production houses — Modern Studio",
+  "categoryId": "087",
+  "categoryName": "Videography and production houses",
+  "categorySlug": "videography-production-houses",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#09090B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "CutFrame Studios",
+  "tagline": "Modern Videography Built for Speed, Clarity & Trust",
+  "description": "CutFrame Studios delivers trusted videography and production houses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CutFrame Studios",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@videography.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Brand Commercial & Ad Films",
+      "subtitle": "Script-to-screen 4K/6K cinema production",
+      "priceOrMeta": "Custom Budget",
+      "category": "Commercials"
+    },
+    {
+      "title": "Corporate & Factory Documentaries",
+      "subtitle": "FPV drone tours, interviews & motion graphics",
+      "priceOrMeta": "From ₹45,000",
+      "category": "Corporate"
+    },
+    {
+      "title": "Social Reels & Podcast Production",
+      "subtitle": "Multi-cam studio rental & rapid vertical edits",
+      "priceOrMeta": "Monthly Retainer",
+      "category": "Digital"
+    },
+    {
+      "title": "4K Wedding Cinema",
+      "subtitle": "Teaser reel + 25-minute documentary film",
+      "priceOrMeta": "From ₹65,000",
+      "category": "Weddings"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/videography-production-houses-he-b.webp",
+      "alt": "Videography and production houses - Videography and production houses (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"New Space News\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/videography-production-houses-ab-b.webp",
+      "alt": "Videography and production houses - Videography and production houses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Lena studio photoshot\" by rennes_i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/videography-production-houses-sh-b.webp",
+      "alt": "Videography and production houses - Videography and production houses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Saugus Train Station - Heritage Junction\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/videography-production-houses-it-b.webp",
+      "alt": "Videography and production houses - Videography and production houses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Saugus Train Station - Heritage Junction\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/videography-production-houses-it-b.webp",
+      "alt": "Videography and production houses - Videography and production houses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Saugus Train Station - Heritage Junction\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

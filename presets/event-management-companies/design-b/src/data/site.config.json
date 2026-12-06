@@ -1,0 +1,130 @@
+{
+  "presetId": "085-b",
+  "presetName": "Event management companies — Modern Studio",
+  "categoryId": "085",
+  "categoryName": "Event management companies",
+  "categorySlug": "event-management-companies",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#09090B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "SparkGrid Events",
+  "tagline": "Modern Event management companies Built for Speed, Clarity & Trust",
+  "description": "SparkGrid Events delivers trusted event management companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SparkGrid Events",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@event.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Corporate Conferences & Expos",
+      "subtitle": "Stage fabrication, badge check-in & keynote AV",
+      "priceOrMeta": "100–5,000 Pax",
+      "category": "Corporate"
+    },
+    {
+      "title": "Product Launches & Activations",
+      "subtitle": "Experiential pop-ups, LED tunnels & PR coverage",
+      "priceOrMeta": "Turnkey",
+      "category": "Brand"
+    },
+    {
+      "title": "Annual Gala & Awards Nights",
+      "subtitle": "Scripted show-calling, trophies & live streaming",
+      "priceOrMeta": "Full Production",
+      "category": "Gala"
+    },
+    {
+      "title": "College & Music Festivals",
+      "subtitle": "Line-array sound, trussing & safety barricades",
+      "priceOrMeta": "Festival Rig",
+      "category": "Live Concerts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/event-management-companies-hero-b.webp",
+      "alt": "Event management companies - Event management companies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Milwaukee Tool New Product Launch Event\" by Charles & Hudson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-management-companies-about-b.webp",
+      "alt": "Event management companies - Event management companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Milwaukee Tool New Product Launch Event\" by Charles & Hudson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-management-companies-showc-b.webp",
+      "alt": "Event management companies - Event management companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Milwaukee Tool New Product Launch Event\" by Charles & Hudson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-management-companies-item--b.webp",
+      "alt": "Event management companies - Event management companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Milwaukee Tool New Product Launch Event\" by Charles & Hudson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-management-companies-item--b.webp",
+      "alt": "Event management companies - Event management companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Milwaukee Tool New Product Launch Event\" by Charles & Hudson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

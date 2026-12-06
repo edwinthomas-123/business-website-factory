@@ -1,0 +1,129 @@
+{
+  "presetId": "062-a",
+  "presetName": "Beauty salons and spas — Signature Editorial",
+  "categoryId": "062",
+  "categoryName": "Beauty salons and spas",
+  "categorySlug": "beauty-salons-spas",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#3B2F2F",
+    "secondary": "#241B1B",
+    "accent": "#D4A373",
+    "surface": "#FAF7F5",
+    "surfaceAlt": "#F1EAE4",
+    "ink": "#1E1616",
+    "inkMuted": "#5C4E4E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Velvet & Lotus Spa Salon",
+  "tagline": "Velvet & Lotus Spa Salon — Signature Beauty salons & Curated Craft",
+  "description": "Velvet & Lotus Spa Salon delivers trusted beauty salons and spas backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Velvet & Lotus Spa Salon",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@beauty.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Keratin & Silk Hair Ritual",
+      "subtitle": "Formaldehyde-free smoothing & bond repair treatment",
+      "priceOrMeta": "₹3,900",
+      "category": "Hair Care"
+    },
+    {
+      "title": "HydraGlow Botanical Facial",
+      "subtitle": "Ultrasonic exfoliation & hyaluronic infusion",
+      "priceOrMeta": "₹2,200",
+      "category": "Skin"
+    },
+    {
+      "title": "Aromatherapy Deep Massage",
+      "subtitle": "75-minute Swedish/Balinese full-body relaxation",
+      "priceOrMeta": "₹2,600",
+      "category": "Spa"
+    },
+    {
+      "title": "Gel Nail Extensions & Spa",
+      "subtitle": "Cuticle care, builder gel & hand paraffin",
+      "priceOrMeta": "₹1,450",
+      "category": "Nails"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/beauty-salons-spas-hero-a.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Glen-Marie Frost\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/beauty-salons-spas-about-a.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Catriona Rowntree\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/beauty-salons-spas-showcase-a.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sandra Sully\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/beauty-salons-spas-item-1-a.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lizzy Lovette\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/beauty-salons-spas-item-2-a.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Catriona Rowntree\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

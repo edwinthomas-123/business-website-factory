@@ -1,0 +1,130 @@
+{
+  "presetId": "017-b",
+  "presetName": "Cosmetics and beauty products — Modern Studio",
+  "categoryId": "017",
+  "categoryName": "Cosmetics and beauty products",
+  "categorySlug": "cosmetics-beauty-products",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Dew & Glow Skincare",
+  "tagline": "Modern Cosmetics Built for Speed, Clarity & Trust",
+  "description": "Dew & Glow Skincare delivers trusted cosmetics and beauty products backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Dew & Glow Skincare",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cosmetics.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vitamin C + Ferulic Serum",
+      "subtitle": "15% stabilized L-ascorbic brightening drops (30ml)",
+      "priceOrMeta": "₹1,450",
+      "category": "Serums"
+    },
+    {
+      "title": "Ceramide Barrier Cream",
+      "subtitle": "Deep hydration with squalane & niacinamide",
+      "priceOrMeta": "₹980",
+      "category": "Moisturizers"
+    },
+    {
+      "title": "Velvet Matte Lip Tint",
+      "subtitle": "Weightless mineral pigment with jojoba oil",
+      "priceOrMeta": "₹690",
+      "category": "Makeup"
+    },
+    {
+      "title": "Kumkumadi Night Oil",
+      "subtitle": "Saffron & sandalwood restorative facial oil",
+      "priceOrMeta": "₹1,850",
+      "category": "Ayurvedic"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cosmetics-beauty-products-hero-b.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"baby after bath #34\" by tec_estromberg is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cosmetics-beauty-products-about-b.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Aromatherapy Essential Oils ~ Natural Perfume Absolute Oils ~ Beauty Skin Care\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cosmetics-beauty-products-showca-b.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pure Jasmine Oil Absolute Perfume - All Natural Aromatherapy Essential Oil ~ Bridal Perfume\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/cosmetics-beauty-products-item-1-b.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Aromatherapy Essential Oils ~ Organic Perfume Absolute ~ Bridesmaids Gift Ideas\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/cosmetics-beauty-products-item-2-b.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"626647832\" by skeyndor.oficial is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

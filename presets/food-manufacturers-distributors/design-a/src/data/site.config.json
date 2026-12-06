@@ -1,0 +1,129 @@
+{
+  "presetId": "011-a",
+  "presetName": "Food manufacturers and distributors — Signature Editorial",
+  "categoryId": "011",
+  "categoryName": "Food manufacturers and distributors",
+  "categorySlug": "food-manufacturers-distributors",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Kaveri Agro Foods Pvt Ltd",
+  "tagline": "Kaveri Agro Foods Pvt Ltd — Signature Food manufacturers & Curated Craft",
+  "description": "Kaveri Agro Foods Pvt Ltd delivers trusted food manufacturers and distributors backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kaveri Agro Foods Pvt Ltd",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@food.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Cold-Pressed Coconut Oil",
+      "subtitle": "200L food-grade drums & retail PET packs (FSSAI)",
+      "priceOrMeta": "MOQ 500 Liters",
+      "category": "Oils"
+    },
+    {
+      "title": "Single-Estate Whole Spices",
+      "subtitle": "Steam-sterilized black pepper, cardamom & turmeric",
+      "priceOrMeta": "MOQ 100 Kg",
+      "category": "Spices"
+    },
+    {
+      "title": "Artisan Grain Flours",
+      "subtitle": "Stone-milled rice, millet & wheat bulk sacks",
+      "priceOrMeta": "MOQ 250 Kg",
+      "category": "Grains"
+    },
+    {
+      "title": "Private Label Packaging",
+      "subtitle": "Custom OEM pouch & tin co-packing line",
+      "priceOrMeta": "Custom Contract",
+      "category": "OEM"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/food-manufacturers-distributors--a.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"The production of chocolate\" by kristinewade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/food-manufacturers-distributors--a.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Travel Food\" by moria is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/food-manufacturers-distributors--a.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Packaging and Labeling in Modern Era\" by johnconway8 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/food-manufacturers-distributors--a.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20230208-USDA-RD-OH-HAS-0033\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/food-manufacturers-distributors--a.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"HC03760\" by Community Archives of Belleville & Hastings County is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

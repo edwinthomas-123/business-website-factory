@@ -1,0 +1,129 @@
+{
+  "presetId": "094-a",
+  "presetName": "Sports academies — Signature Editorial",
+  "categoryId": "094",
+  "categoryName": "Sports academies",
+  "categorySlug": "sports-academies",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Apex Champions Academy",
+  "tagline": "Apex Champions Academy — Signature Sports academies & Curated Craft",
+  "description": "Apex Champions Academy delivers trusted sports academies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Apex Champions Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@sports.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Youth Football & Cricket",
+      "subtitle": "FIFA/BCCI-certified coaches for U-10 to U-19",
+      "priceOrMeta": "₹2,500 / mo",
+      "category": "Youth"
+    },
+    {
+      "title": "BWF-Grade Badminton Courts",
+      "subtitle": "8 wooden-cushion courts with pay-and-play",
+      "priceOrMeta": "₹450 / hr",
+      "category": "Court Booking"
+    },
+    {
+      "title": "Athletic Conditioning Lab",
+      "subtitle": "Sprint mechanics, agility & injury prevention",
+      "priceOrMeta": "Included",
+      "category": "Performance"
+    },
+    {
+      "title": "Inter-Club Tournaments",
+      "subtitle": "Weekend leagues & annual championship cups",
+      "priceOrMeta": "Seasonal",
+      "category": "Leagues"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/sports-academies-hero-a.webp",
+      "alt": "Sports academies - Sports academies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"On the Pitch\" by robinrimbaud is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/sports-academies-about-a.webp",
+      "alt": "Sports academies - Sports academies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Heimspiel - home game ( #cc )\" by marfis75 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/sports-academies-showcase-a.webp",
+      "alt": "Sports academies - Sports academies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"FC Barcelona Pitch\" by dersportmanager is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sports-academies-item-1-a.webp",
+      "alt": "Sports academies - Sports academies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"“夜間足球 Nighttime Football (Soccer)” / 香港體育男運動員 Hong Kong Men in Sports / SML.20130413.6D.00556\" by See-ming Lee (SML) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/sports-academies-item-2-a.webp",
+      "alt": "Sports academies - Sports academies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"3G synthetic turf sports surfaces for football and hockey\" by Soft Surfaces Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

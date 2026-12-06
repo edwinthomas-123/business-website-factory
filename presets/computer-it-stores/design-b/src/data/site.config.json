@@ -1,0 +1,130 @@
+{
+  "presetId": "019-b",
+  "presetName": "Computer and IT stores — Modern Studio",
+  "categoryId": "019",
+  "categoryName": "Computer and IT stores",
+  "categorySlug": "computer-it-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "CoreRig PC & Laptops",
+  "tagline": "Modern Computer Built for Speed, Clarity & Trust",
+  "description": "CoreRig PC & Laptops delivers trusted computer and it stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CoreRig PC & Laptops",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@computer.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Ultrabook Pro 14\"",
+      "subtitle": "Core Ultra 7, 32GB RAM, 1TB NVMe Gen4 SSD",
+      "priceOrMeta": "₹1,18,000",
+      "category": "Laptops"
+    },
+    {
+      "title": "Custom Creator Workstation",
+      "subtitle": "Ryzen 9, RTX 4070 Ti Super, liquid cooled",
+      "priceOrMeta": "₹1,65,000",
+      "category": "Desktops"
+    },
+    {
+      "title": "27\" 4K IPS Color Monitor",
+      "subtitle": "99% DCI-P3 factory calibrated with 90W USB-C",
+      "priceOrMeta": "₹34,500",
+      "category": "Monitors"
+    },
+    {
+      "title": "Hot-Swap Mechanical Keyboard",
+      "subtitle": "Aluminum gasket mount, tactile switches",
+      "priceOrMeta": "₹6,800",
+      "category": "Peripherals"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/computer-it-stores-hero-b.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Microsoft Type Cover 2 - IMG_4252\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/computer-it-stores-about-b.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Microsoft Type Cover 2 - IMG_4253\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/computer-it-stores-showcase-b.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Windows 10 - Battlestation 2\" by morrisonbrett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/computer-it-stores-item-1-b.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ergonomic Workstation\" by Marcel Kollmar & Partynia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/."
+    },
+    {
+      "src": "/images/catalog/computer-it-stores-item-2-b.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ducky Shine Mechanical keyboard and Razer Naga Epic Mouse\" by rmhowie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

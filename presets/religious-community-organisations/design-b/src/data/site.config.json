@@ -1,0 +1,130 @@
+{
+  "presetId": "101-b",
+  "presetName": "Religious and community organisations — Modern Studio",
+  "categoryId": "101",
+  "categoryName": "Religious and community organisations",
+  "categorySlug": "religious-community-organisations",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Grace Fellowship & Outreach",
+  "tagline": "Modern Religious Built for Speed, Clarity & Trust",
+  "description": "Grace Fellowship & Outreach delivers trusted religious and community organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Grace Fellowship & Outreach",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@religious.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Weekly Prayer & Gatherings",
+      "subtitle": "Open community timings, festivals & choir schedules",
+      "priceOrMeta": "Daily Timings",
+      "category": "Schedule"
+    },
+    {
+      "title": "Community Dining & Aid",
+      "subtitle": "Free weekly meals, clothing & elder outreach",
+      "priceOrMeta": "Every Sunday",
+      "category": "Outreach"
+    },
+    {
+      "title": "Youth & Cultural Classes",
+      "subtitle": "Music, heritage language & value workshops",
+      "priceOrMeta": "Saturdays",
+      "category": "Programs"
+    },
+    {
+      "title": "Hall & Ceremony Bookings",
+      "subtitle": "Transparent calendar for naming & marriage rites",
+      "priceOrMeta": "Enquire",
+      "category": "Facilities"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/religious-community-organisation-b.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Grand Canyon National Park: Community Building (2014) 8247\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/religious-community-organisation-b.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Islamic Center of Washington DC\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/religious-community-organisation-b.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Grand Canyon National Park: Community Building (2014) 8251\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/religious-community-organisation-b.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Centro do Rio de Janeiro\" by Rodrigo_Soldon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/religious-community-organisation-b.webp",
+      "alt": "Religious and community organisations - Religious and community organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Centro do Rio de Janeiro\" by Rodrigo_Soldon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

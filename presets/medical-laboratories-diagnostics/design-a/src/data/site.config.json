@@ -1,0 +1,131 @@
+{
+  "presetId": "039-a",
+  "presetName": "Medical laboratories and diagnostics — Signature Editorial",
+  "categoryId": "039",
+  "categoryName": "Medical laboratories and diagnostics",
+  "categorySlug": "medical-laboratories-diagnostics",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#134E4A",
+    "accent": "#0369A1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "PrecisionDx Diagnostics",
+  "tagline": "PrecisionDx Diagnostics — Signature Medical laboratories & Curated Craft",
+  "description": "PrecisionDx Diagnostics delivers trusted medical laboratories and diagnostics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PrecisionDx Diagnostics",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@medical.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Body Wellness Panel",
+      "subtitle": "72 biomarkers including CBC, lipid, thyroid & HbA1c",
+      "priceOrMeta": "Same-Day Report",
+      "category": "Packages"
+    },
+    {
+      "title": "Home Sample Collection",
+      "subtitle": "Certified phlebotomist doorstep pickup (6am–11am)",
+      "priceOrMeta": "Zero Extra Fee",
+      "category": "Home Visit"
+    },
+    {
+      "title": "Digital Ultrasound & X-Ray",
+      "subtitle": "Low-dose high-resolution radiology imaging",
+      "priceOrMeta": "Walk-In / Slot",
+      "category": "Imaging"
+    },
+    {
+      "title": "PCR & Microbiology",
+      "subtitle": "Automated molecular & culture sensitivity assays",
+      "priceOrMeta": "24-Hour Turnaround",
+      "category": "Molecular"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/medical-laboratories-diagnostics-a.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"USAMRUK Malaria Diagnostics and Control Center of Excellence microscopy training - Nigeria, Africa 092009\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/medical-laboratories-diagnostics-a.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/medical-laboratories-diagnostics-a.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/medical-laboratories-diagnostics-a.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/medical-laboratories-diagnostics-a.webp",
+      "alt": "Medical laboratories and diagnostics - Medical laboratories and diagnostics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

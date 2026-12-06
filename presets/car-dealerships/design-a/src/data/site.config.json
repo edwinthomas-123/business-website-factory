@@ -1,0 +1,129 @@
+{
+  "presetId": "069-a",
+  "presetName": "Car dealerships — Signature Editorial",
+  "categoryId": "069",
+  "categoryName": "Car dealerships",
+  "categorySlug": "car-dealerships",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#DC2626",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Grandeur Motors Showroom",
+  "tagline": "Grandeur Motors Showroom — Signature Car dealerships & Curated Craft",
+  "description": "Grandeur Motors Showroom delivers trusted car dealerships backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Grandeur Motors Showroom",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@car.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "2026 Hybrid SUV Lineup",
+      "subtitle": "5-star safety, panoramic roof, 21 km/l hybrid",
+      "priceOrMeta": "From ₹14.9 Lakhs",
+      "category": "New Cars"
+    },
+    {
+      "title": "100% Electric City Hatch",
+      "subtitle": "420 km range, DC fast charge (10–80% in 32m)",
+      "priceOrMeta": "From ₹11.5 Lakhs",
+      "category": "EVs"
+    },
+    {
+      "title": "Certified Pre-Owned",
+      "subtitle": "140-point inspection + 2-year powertrain warranty",
+      "priceOrMeta": "From ₹5.2 Lakhs",
+      "category": "Pre-Owned"
+    },
+    {
+      "title": "Instant Exchange & Finance",
+      "subtitle": "On-spot valuation & low-APR bank tie-ups",
+      "priceOrMeta": "Same-Day Approval",
+      "category": "Finance"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/car-dealerships-hero-a.webp",
+      "alt": "Car dealerships - Car dealerships (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Model X Design\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-dealerships-about-a.webp",
+      "alt": "Car dealerships - Car dealerships (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Roseberry Buildings, John Bright Street\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/car-dealerships-showcase-a.webp",
+      "alt": "Car dealerships - Car dealerships (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Rusnak Porsche-Audi, Pasadena CA\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-dealerships-item-1-a.webp",
+      "alt": "Car dealerships - Car dealerships (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Gilroy Motor Co., Gilroy CA, Olds, Cadillac, Pontiac, GMC, 1984\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/car-dealerships-item-2-a.webp",
+      "alt": "Car dealerships - Car dealerships (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20120831-OC-LSC-0016\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

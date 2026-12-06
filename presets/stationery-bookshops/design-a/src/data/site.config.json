@@ -1,0 +1,129 @@
+{
+  "presetId": "023-a",
+  "presetName": "Stationery and bookshops — Signature Editorial",
+  "categoryId": "023",
+  "categoryName": "Stationery and bookshops",
+  "categorySlug": "stationery-bookshops",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Page & Nib Bookshop",
+  "tagline": "Page & Nib Bookshop — Signature Stationery & Curated Craft",
+  "description": "Page & Nib Bookshop delivers trusted stationery and bookshops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Page & Nib Bookshop",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@stationery.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Fountain Pen & Leather Journal",
+      "subtitle": "120gsm acid-free dotted notebook + brass pen",
+      "priceOrMeta": "₹1,490",
+      "category": "Stationery"
+    },
+    {
+      "title": "Curated Fiction Collector Set",
+      "subtitle": "5 award-winning contemporary hardcover editions",
+      "priceOrMeta": "₹2,850",
+      "category": "Books"
+    },
+    {
+      "title": "Architect Watercolor Kit",
+      "subtitle": "24 half-pan artist pigments & sable brushes",
+      "priceOrMeta": "₹2,100",
+      "category": "Art Supplies"
+    },
+    {
+      "title": "Desk Organizer Tray Set",
+      "subtitle": "Walnut wood & recycled felt modular deskware",
+      "priceOrMeta": "₹1,750",
+      "category": "Office"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/stationery-bookshops-hero-a.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"06c-interiorwoodpile\" by peregrinebookcompany is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/stationery-bookshops-about-a.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Blog Marketing Up Close Pen Graphic\" by Maria Reyes-McDavis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/stationery-bookshops-showcase-a.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Esterbrook vintage pen\" by vidalia_11 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/stationery-bookshops-item-1-a.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Leather (Pen and paper)\" by Unhindered by Talent is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/stationery-bookshops-item-2-a.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Fountain & Regular Pens\" by mrbill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

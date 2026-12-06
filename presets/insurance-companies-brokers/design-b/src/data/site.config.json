@@ -1,0 +1,132 @@
+{
+  "presetId": "109-b",
+  "presetName": "Insurance companies and insurance brokers — Modern Studio",
+  "categoryId": "109",
+  "categoryName": "Insurance companies and insurance brokers",
+  "categorySlug": "insurance-companies-brokers",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0369A1",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "AssureLine Brokers",
+  "tagline": "Modern Insurance companies Built for Speed, Clarity & Trust",
+  "description": "AssureLine Brokers delivers trusted insurance companies and insurance brokers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "AssureLine Brokers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@insurance.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Health & Family Floater Info",
+      "subtitle": "Hospitalization cover comparison & network clinics",
+      "priceOrMeta": "Estimator Available",
+      "category": "Health"
+    },
+    {
+      "title": "Term Life Protection",
+      "subtitle": "Coverage calculator & claim settlement disclosures",
+      "priceOrMeta": "Advisory Call",
+      "category": "Life"
+    },
+    {
+      "title": "Motor & Fleet Policies",
+      "subtitle": "Zero-depreciation & commercial transit comparisons",
+      "priceOrMeta": "Quote Request",
+      "category": "Motor"
+    },
+    {
+      "title": "Commercial Fire & Marine",
+      "subtitle": "Warehouse stock & transit risk coverage guides",
+      "priceOrMeta": "Corporate Desk",
+      "category": "Commercial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/insurance-companies-brokers-hero-b.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"New prescription\" by Plutor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/insurance-companies-brokers-abou-b.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Achmea\" by on1stsite. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/insurance-companies-brokers-show-b.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Reflections\" by TBoard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/insurance-companies-brokers-item-b.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Chicago (ILL) Downtown, S Wabash Ave, ' CNA Center ' 1972.\" by (vincent desjardins) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/insurance-companies-brokers-item-b.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"'F&M The Bank for Savings and Home Loans' / postcard\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

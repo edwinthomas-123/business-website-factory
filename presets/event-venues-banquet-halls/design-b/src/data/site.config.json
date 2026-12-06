@@ -1,0 +1,130 @@
+{
+  "presetId": "010-b",
+  "presetName": "Event venues and banquet halls — Modern Studio",
+  "categoryId": "010",
+  "categoryName": "Event venues and banquet halls",
+  "categorySlug": "event-venues-banquet-halls",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#EA580C",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Atelier Space & Hall",
+  "tagline": "Modern Event venues Built for Speed, Clarity & Trust",
+  "description": "Atelier Space & Hall delivers trusted event venues and banquet halls backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Atelier Space & Hall",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@event.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Grand Imperial Ballroom",
+      "subtitle": "1,200 guest capacity, acoustic ceiling, bridal suite",
+      "priceOrMeta": "₹1,80,000 / day",
+      "category": "Ballrooms"
+    },
+    {
+      "title": "Emerald Lawn Pavilion",
+      "subtitle": "Open-air manicured garden for 800 guests",
+      "priceOrMeta": "₹1,25,000 / day",
+      "category": "Outdoor"
+    },
+    {
+      "title": "Summit Conference Hall",
+      "subtitle": "350-seat theater with 4K LED wall & AV rig",
+      "priceOrMeta": "₹75,000 / day",
+      "category": "Corporate"
+    },
+    {
+      "title": "Intimate Glass Conservatory",
+      "subtitle": "120 guests, natural daylight for receptions",
+      "priceOrMeta": "₹60,000 / day",
+      "category": "Boutique"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/event-venues-banquet-halls-hero-b.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Self portrait - Henry Wallace Visitor Center - FDR Presidential Museum and Library - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-venues-banquet-halls-about-b.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"FDR inter-war exhibit - FDR Presidential Library and Museum - Springwood Estate - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-venues-banquet-halls-showc-b.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Main entrance - S side - Henry Wallace Welcome Center - Springwood Estate - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-venues-banquet-halls-item--b.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"East Hall S exit - Henry Wallace Visitor Center - FDR Presidential Museum and Library - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-venues-banquet-halls-item--b.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Education Center - Henry Wallace Visitor Center - FDR Presidential Museum and Library - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

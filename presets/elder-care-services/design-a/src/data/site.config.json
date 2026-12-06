@@ -1,0 +1,129 @@
+{
+  "presetId": "104-a",
+  "presetName": "Elder care services — Signature Editorial",
+  "categoryId": "104",
+  "categoryName": "Elder care services",
+  "categorySlug": "elder-care-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1D4ED8",
+    "secondary": "#1E3A8A",
+    "accent": "#0D9488",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "SilverHaven Elder Care",
+  "tagline": "SilverHaven Elder Care — Signature Elder care services & Curated Craft",
+  "description": "SilverHaven Elder Care delivers trusted elder care services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SilverHaven Elder Care",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@elder.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Trained Home Attendants",
+      "subtitle": "Background-verified 12h/24h daily living support",
+      "priceOrMeta": "Monthly / Daily",
+      "category": "Home Care"
+    },
+    {
+      "title": "Post-Hospital Nursing Care",
+      "subtitle": "Vitals, wound dressing & medication management",
+      "priceOrMeta": "RN Supervised",
+      "category": "Nursing"
+    },
+    {
+      "title": "Assisted Living Residences",
+      "subtitle": "Wheelchair-friendly suites, physio & dietitian meals",
+      "priceOrMeta": "Long / Short Stay",
+      "category": "Residences"
+    },
+    {
+      "title": "NRI Parent Check-In Plan",
+      "subtitle": "Weekly doctor visits & WhatsApp family updates",
+      "priceOrMeta": "Monthly Plan",
+      "category": "NRI Care"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/elder-care-services-hero-a.webp",
+      "alt": "Elder care services - Elder care services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Ok!\" by 16:9clue is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/elder-care-services-about-a.webp",
+      "alt": "Elder care services - Elder care services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Smiling caregiver embracing happy senior woman in nursing home\" by agilemktg1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/elder-care-services-showcase-a.webp",
+      "alt": "Elder care services - Elder care services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Nursing Home\" by agilemktg1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/elder-care-services-item-1-a.webp",
+      "alt": "Elder care services - Elder care services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Nurse measuring blood pressure of senior woman at home. Looking at camera, smiling.?\" by agilemktg1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/elder-care-services-item-2-a.webp",
+      "alt": "Elder care services - Elder care services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Visiting Senior Patients\" by agilemktg1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

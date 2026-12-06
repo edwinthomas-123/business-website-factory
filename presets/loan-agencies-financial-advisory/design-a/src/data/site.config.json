@@ -1,0 +1,131 @@
+{
+  "presetId": "110-a",
+  "presetName": "Loan agencies and financial advisory services — Signature Editorial",
+  "categoryId": "110",
+  "categoryName": "Loan agencies and financial advisory services",
+  "categorySlug": "loan-agencies-financial-advisory",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#0369A1",
+    "surface": "#FAFBF9",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Credence Wealth & Credit",
+  "tagline": "Credence Wealth & Credit — Signature Loan agencies & Curated Craft",
+  "description": "Credence Wealth & Credit delivers trusted loan agencies and financial advisory services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Credence Wealth & Credit",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@loan.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Home & Mortgage Advisory",
+      "subtitle": "EMI estimator & multi-bank eligibility guidance",
+      "priceOrMeta": "Informational",
+      "category": "Housing"
+    },
+    {
+      "title": "Business & Machinery Credit",
+      "subtitle": "Document checklist for MSME term loans",
+      "priceOrMeta": "Consultation",
+      "category": "Business"
+    },
+    {
+      "title": "Mutual Fund & Goal Planning",
+      "subtitle": "SIP goal calculator & risk-profile education",
+      "priceOrMeta": "SEBI/AMFI Norms",
+      "category": "Wealth"
+    },
+    {
+      "title": "Credit Score Health Check",
+      "subtitle": "Guidance on improving bureau hygiene (no OTPs)",
+      "priceOrMeta": "Advisory",
+      "category": "Education"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/loan-agencies-financial-advisory-a.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Presentation on importance of native species plants and protecting pollinators by Jan Schultz, U.S. Forest Service Region 9 (Midwest office in Milwaukee) Botanist at EarthKeepers II Big Bay Lighthouse Meeting April 2013 4-5-13 photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/loan-agencies-financial-advisory-a.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A group shot of some members of the interfaith EarthKeepers II during April 2013 planning meeting at the Big Bay Lighthouse in Big Bay, MI 4-5-13 Photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/loan-agencies-financial-advisory-a.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A group shot of some members of the interfaith EarthKeepers II during April 2013 planning meeting at the Big Bay Lighthouse in Big Bay, MI 4-5-13 Photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/loan-agencies-financial-advisory-a.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"EarthKeepers II map of 30 interfaith community gardens, 40 energy audits at houses of worship taken at Big Bay Lighthouse Meeting 4-5-13 photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/loan-agencies-financial-advisory-a.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A group shot of some members of the interfaith EarthKeepers II during April 2013 planning meeting at the Big Bay Lighthouse in Big Bay, MI 4-5-13 Photo by Greg Peterson\" by Yoopernewsman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

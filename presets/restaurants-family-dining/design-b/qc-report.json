@@ -1,0 +1,24 @@
+{
+  "presetId": "001-b",
+  "repoName": "website-restaurants-family-dining-design-b",
+  "buildPassed": true,
+  "testsPassed": true,
+  "statusLabel": "passed-build-and-playwright-qc",
+  "checkedAt": "2026-12-06T13:30:29.423Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": true,
+    "mobileOverflowOk": true,
+    "imagesLoadedOk": true,
+    "seoMetadataOk": true,
+    "innerRoutesOk": true,
+    "consoleErrors": []
+  },
+  "screenshots": {
+    "desktopHome": "presets/restaurants-family-dining/design-b/screenshots/desktop-home.png",
+    "mobileHome": "presets/restaurants-family-dining/design-b/screenshots/mobile-home.png",
+    "innerPage": "presets/restaurants-family-dining/design-b/screenshots/inner-page.png"
+  }
+}

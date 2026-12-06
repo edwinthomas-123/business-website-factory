@@ -1,0 +1,129 @@
+{
+  "presetId": "083-a",
+  "presetName": "Industrial machinery suppliers — Signature Editorial",
+  "categoryId": "083",
+  "categoryName": "Industrial machinery suppliers",
+  "categorySlug": "industrial-machinery-suppliers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "MechaPro Machinery Corp.",
+  "tagline": "MechaPro Machinery Corp. — Signature Industrial machinery suppliers & Curated Craft",
+  "description": "MechaPro Machinery Corp. delivers trusted industrial machinery suppliers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MechaPro Machinery Corp.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@industrial.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "CNC Turning & VMC Centers",
+      "subtitle": "High-torque spindle with Fanuc/Siemens controller",
+      "priceOrMeta": "Installation Incl.",
+      "category": "Machine Tools"
+    },
+    {
+      "title": "Rotary Screw Compressors",
+      "subtitle": "VFD energy-saving 10–100 HP with air dryer",
+      "priceOrMeta": "2-Yr Warranty",
+      "category": "Pneumatics"
+    },
+    {
+      "title": "Automated Pouch Packing",
+      "subtitle": "Servo-driven FFS granular & liquid fillers",
+      "priceOrMeta": "45–80 PPM",
+      "category": "Packaging"
+    },
+    {
+      "title": "AMC & Genuine Spares",
+      "subtitle": "On-site preventive servicing within 24 hours",
+      "priceOrMeta": "Pan-Region",
+      "category": "Support"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/industrial-machinery-suppliers-h-a.webp",
+      "alt": "Industrial machinery suppliers - Industrial machinery suppliers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"3D Printshow 2014 London - Roland DG monoFab SRM-20 Desktop CNC milling machine\" by Creative Tools is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/industrial-machinery-suppliers-a-a.webp",
+      "alt": "Industrial machinery suppliers - Industrial machinery suppliers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"3D Printshow 2014 London - Roland DG monoFab SRM-20 Desktop CNC milling machine (inside)\" by Creative Tools is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/industrial-machinery-suppliers-s-a.webp",
+      "alt": "Industrial machinery suppliers - Industrial machinery suppliers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"CNC Milling machine\" by A.M. Kuchling is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/industrial-machinery-suppliers-i-a.webp",
+      "alt": "Industrial machinery suppliers - Industrial machinery suppliers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"CNC machine cleaning\" by feesta is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/industrial-machinery-suppliers-i-a.webp",
+      "alt": "Industrial machinery suppliers - Industrial machinery suppliers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Solid wood enclosure\" by dam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

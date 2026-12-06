@@ -1,0 +1,129 @@
+{
+  "presetId": "084-a",
+  "presetName": "Wedding planners — Signature Editorial",
+  "categoryId": "084",
+  "categoryName": "Wedding planners",
+  "categorySlug": "wedding-planners",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#831843",
+    "secondary": "#500724",
+    "accent": "#E11D48",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#1F2937",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Vows & Velvet Weddings",
+  "tagline": "Vows & Velvet Weddings — Signature Wedding planners & Curated Craft",
+  "description": "Vows & Velvet Weddings delivers trusted wedding planners backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Vows & Velvet Weddings",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@wedding.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Destination Planning",
+      "subtitle": "Venue scouting, hospitality, logistics & RSVP desk",
+      "priceOrMeta": "End-to-End",
+      "category": "Full Service"
+    },
+    {
+      "title": "Bespoke Floral & Mandap Design",
+      "subtitle": "Custom architectural sets & fresh blooms",
+      "priceOrMeta": "Custom Theme",
+      "category": "Design"
+    },
+    {
+      "title": "Day-Of Production & Runsheet",
+      "subtitle": "Multi-coordinator execution & vendor management",
+      "priceOrMeta": "3-Day Coverage",
+      "category": "Coordination"
+    },
+    {
+      "title": "Entertainment & Artist Booking",
+      "subtitle": "Live Sufi bands, DJs & folk troupes",
+      "priceOrMeta": "Curated",
+      "category": "Entertainment"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/wedding-planners-hero-a.webp",
+      "alt": "Wedding planners - Wedding planners (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Wedding\" by Katsunojiri is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-planners-about-a.webp",
+      "alt": "Wedding planners - Wedding planners (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Y&K_2505\" by WriteAwaybyKarylle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-planners-showcase-a.webp",
+      "alt": "Wedding planners - Wedding planners (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Wedding Photos\" by Katsunojiri is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-planners-item-1-a.webp",
+      "alt": "Wedding planners - Wedding planners (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Wedding Dress\" by Tokuriki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-planners-item-2-a.webp",
+      "alt": "Wedding planners - Wedding planners (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Y&K_2944\" by WriteAwaybyKarylle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

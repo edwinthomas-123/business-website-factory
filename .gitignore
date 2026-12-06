@@ -1,0 +1,15 @@
+/node_modules
+/.next/
+/out/
+/exports/
+/test-results/
+/playwright-report/
+/presets/**/node_modules
+/presets/**/.next
+/presets/**/out
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+Thumbs.db
+.DS_Store

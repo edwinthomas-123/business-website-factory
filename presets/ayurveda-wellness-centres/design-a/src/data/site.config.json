@@ -1,0 +1,131 @@
+{
+  "presetId": "044-a",
+  "presetName": "Ayurveda and wellness centres — Signature Editorial",
+  "categoryId": "044",
+  "categoryName": "Ayurveda and wellness centres",
+  "categorySlug": "ayurveda-wellness-centres",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#155E75",
+    "secondary": "#083344",
+    "accent": "#059669",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFEFF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "PranaVeda Ayurveda Retreat",
+  "tagline": "PranaVeda Ayurveda Retreat — Signature Ayurveda & Curated Craft",
+  "description": "PranaVeda Ayurveda Retreat delivers trusted ayurveda and wellness centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PranaVeda Ayurveda Retreat",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@ayurveda.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Abhyanga & Swedana",
+      "subtitle": "Warm medicated herbal oil synchronization therapy",
+      "priceOrMeta": "60 Mins",
+      "category": "Therapies"
+    },
+    {
+      "title": "Shirodhara Stress Relief",
+      "subtitle": "Continuous warm oil stream for deep calm & sleep",
+      "priceOrMeta": "45 Mins",
+      "category": "Relaxation"
+    },
+    {
+      "title": "Panchakarma Detox (7–14D)",
+      "subtitle": "Physician-guided traditional cleansing regimen",
+      "priceOrMeta": "Residential / OPD",
+      "category": "Programs"
+    },
+    {
+      "title": "Prakriti Lifestyle Consult",
+      "subtitle": "Dosha evaluation with seasonal diet guidance",
+      "priceOrMeta": "40 Mins",
+      "category": "Consultation"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/ayurveda-wellness-centres-hero-a.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"The spa in the grounds of Bliss, Bali\" by shankar s. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/ayurveda-wellness-centres-about-a.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Ayurvedic Massage\" by Kerala Tourism is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/ayurveda-wellness-centres-showca-a.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Lily of the Valley Perfume Absolute Oil ~ Aromatherapy Essential Oils ~ Bridal Perfume\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/ayurveda-wellness-centres-item-1-a.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lily of the Valley Absolute Perfume Oil ~ Aromatherapy Essential Oils ~ Bridal Perfume\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/ayurveda-wellness-centres-item-2-a.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pure Rose Oil - Absolute Perfume Oil - All Natural Aromatherapy Essential Rose Oil ~ Bridal Perfume\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

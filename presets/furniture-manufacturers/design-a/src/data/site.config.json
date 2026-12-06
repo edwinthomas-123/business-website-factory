@@ -1,0 +1,129 @@
+{
+  "presetId": "080-a",
+  "presetName": "Furniture manufacturers — Signature Editorial",
+  "categoryId": "080",
+  "categoryName": "Furniture manufacturers",
+  "categorySlug": "furniture-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#CA8A04",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "TimberForge Contract Mfg.",
+  "tagline": "TimberForge Contract Mfg. — Signature Furniture manufacturers & Curated Craft",
+  "description": "TimberForge Contract Mfg. delivers trusted furniture manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TimberForge Contract Mfg.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@furniture.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hotel & Resort Casegoods",
+      "subtitle": "Kiln-dried hardwood beds, desks & wardrobes",
+      "priceOrMeta": "Project Bulk",
+      "category": "Hospitality"
+    },
+    {
+      "title": "Modular Office Workstations",
+      "subtitle": "Acoustic screens, cable trays & steel frames",
+      "priceOrMeta": "MOQ 20 Seats",
+      "category": "Corporate"
+    },
+    {
+      "title": "Knock-Down Flatpack Retail",
+      "subtitle": "CNC precision hardware ready for e-commerce",
+      "priceOrMeta": "Container / LCL",
+      "category": "Retail OEM"
+    },
+    {
+      "title": "Cafe & Restaurant Seating",
+      "subtitle": "Commercial-grade mortise chairs & marble tops",
+      "priceOrMeta": "Custom Finish",
+      "category": "F&B"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/furniture-manufacturers-hero-a.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"workshop - inside finished\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-manufacturers-about-a.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Router jig, ready for action\" by danja. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-manufacturers-showcase-a.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"An old man carving wooden furniture in a workshop\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-manufacturers-item-1-a.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A young man working alone in a furniture workshop\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-manufacturers-item-2-a.webp",
+      "alt": "Furniture manufacturers - Furniture manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A ruler, a meter, sandpaper and a pen on a table in a furniture workshop\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

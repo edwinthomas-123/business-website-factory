@@ -1,0 +1,129 @@
+{
+  "presetId": "085-a",
+  "presetName": "Event management companies — Signature Editorial",
+  "categoryId": "085",
+  "categoryName": "Event management companies",
+  "categorySlug": "event-management-companies",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#4C1D95",
+    "secondary": "#2E1065",
+    "accent": "#D97706",
+    "surface": "#FFFDF9",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "SummitLive Productions",
+  "tagline": "SummitLive Productions — Signature Event management companies & Curated Craft",
+  "description": "SummitLive Productions delivers trusted event management companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SummitLive Productions",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@event.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Corporate Conferences & Expos",
+      "subtitle": "Stage fabrication, badge check-in & keynote AV",
+      "priceOrMeta": "100–5,000 Pax",
+      "category": "Corporate"
+    },
+    {
+      "title": "Product Launches & Activations",
+      "subtitle": "Experiential pop-ups, LED tunnels & PR coverage",
+      "priceOrMeta": "Turnkey",
+      "category": "Brand"
+    },
+    {
+      "title": "Annual Gala & Awards Nights",
+      "subtitle": "Scripted show-calling, trophies & live streaming",
+      "priceOrMeta": "Full Production",
+      "category": "Gala"
+    },
+    {
+      "title": "College & Music Festivals",
+      "subtitle": "Line-array sound, trussing & safety barricades",
+      "priceOrMeta": "Festival Rig",
+      "category": "Live Concerts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/event-management-companies-hero-a.webp",
+      "alt": "Event management companies - Event management companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"APPLE/IPHONE\" by James Mitchell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-management-companies-about-a.webp",
+      "alt": "Event management companies - Event management companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Accelerate Collaborating for Sustainability Conference 2013 (Guelph, ON)\" by The Natural Step Canada is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-management-companies-showc-a.webp",
+      "alt": "Event management companies - Event management companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Doug Fisher, Vice President and General Manager, Systems Software Division, Software & Services Group, Intel Corporation\" by Oracle PR is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-management-companies-item--a.webp",
+      "alt": "Event management companies - Event management companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Stephanie Bension\" by TEDxYouthTheWoodlands is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/event-management-companies-item--a.webp",
+      "alt": "Event management companies - Event management companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Plugg 2010:\" by Plugg Conference is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

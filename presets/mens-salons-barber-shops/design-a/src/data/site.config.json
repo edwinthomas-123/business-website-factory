@@ -1,0 +1,129 @@
+{
+  "presetId": "061-a",
+  "presetName": "Men's salons and barber shops — Signature Editorial",
+  "categoryId": "061",
+  "categoryName": "Men's salons and barber shops",
+  "categorySlug": "mens-salons-barber-shops",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#6B2D3E",
+    "secondary": "#3E1924",
+    "accent": "#C89B6E",
+    "surface": "#FFFDFB",
+    "surfaceAlt": "#F9F1F0",
+    "ink": "#261419",
+    "inkMuted": "#6B555B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "The Gentry Barber Club",
+  "tagline": "The Gentry Barber Club — Signature Men's salons & Curated Craft",
+  "description": "The Gentry Barber Club delivers trusted men's salons and barber shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "The Gentry Barber Club",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@mens.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Signature Cut & Hot Towel",
+      "subtitle": "Tailored scissor/fade cut, wash & eucalyptus towel",
+      "priceOrMeta": "₹450",
+      "category": "Hair"
+    },
+    {
+      "title": "Precision Beard Sculpt",
+      "subtitle": "Straight-razor line-up, cedarwood balm & steam",
+      "priceOrMeta": "₹300",
+      "category": "Beard"
+    },
+    {
+      "title": "Charcoal Detox Facial",
+      "subtitle": "Deep pore cleanse & soothing cryo-mask",
+      "priceOrMeta": "₹850",
+      "category": "Skin"
+    },
+    {
+      "title": "Groom Royal Package",
+      "subtitle": "Haircut, beard, facial & head massage combo",
+      "priceOrMeta": "₹1,499",
+      "category": "Packages"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/mens-salons-barber-shops-hero-a.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Aldo's Classical Barber Shop - Streetsville, ON\" by Danielle Scott is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/mens-salons-barber-shops-about-a.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Classic barber shop\" by acidpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/mens-salons-barber-shops-showcas-a.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"What eventually became Russell's Classic Barber Shop - Stratford Road, Hall Green\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/mens-salons-barber-shops-item-1-a.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Classic barber shop in #memphis. I'm due a cut.\" by brantleydavidson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/mens-salons-barber-shops-item-2-a.webp",
+      "alt": "Men's salons and barber shops - Men's salons and barber shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Stage Fright\" by ATOMIC Hot Links is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

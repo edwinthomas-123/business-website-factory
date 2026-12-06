@@ -1,0 +1,67 @@
+{
+  "001-a": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "001-b": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "002-a": {
+    "buildPassed": true,
+    "testsPassed": false,
+    "statusLabel": "build-ok-qc-partial"
+  },
+  "002-b": {
+    "buildPassed": true,
+    "testsPassed": false,
+    "statusLabel": "build-ok-qc-partial"
+  },
+  "003-a": {
+    "buildPassed": true,
+    "testsPassed": false,
+    "statusLabel": "build-ok-qc-partial"
+  },
+  "003-b": {
+    "buildPassed": true,
+    "testsPassed": false,
+    "statusLabel": "build-ok-qc-partial"
+  },
+  "004-a": {
+    "buildPassed": true,
+    "testsPassed": false,
+    "statusLabel": "build-ok-qc-partial"
+  },
+  "007-a": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "007-b": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "013-a": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "013-b": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "025-a": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  },
+  "025-b": {
+    "buildPassed": true,
+    "testsPassed": true,
+    "statusLabel": "passed-build-and-playwright-qc"
+  }
+}

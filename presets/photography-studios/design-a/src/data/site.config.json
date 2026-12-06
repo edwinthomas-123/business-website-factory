@@ -1,0 +1,129 @@
+{
+  "presetId": "086-a",
+  "presetName": "Photography studios — Signature Editorial",
+  "categoryId": "086",
+  "categoryName": "Photography studios",
+  "categorySlug": "photography-studios",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#831843",
+    "secondary": "#500724",
+    "accent": "#E11D48",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#1F2937",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Aperture & Light Studio",
+  "tagline": "Aperture & Light Studio — Signature Photography studios & Curated Craft",
+  "description": "Aperture & Light Studio delivers trusted photography studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Aperture & Light Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@photography.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Candid Wedding Storytelling",
+      "subtitle": "2 lead photographers + handcrafted linen photobook",
+      "priceOrMeta": "₹55,000 / day",
+      "category": "Weddings"
+    },
+    {
+      "title": "E-Commerce & Food Shoots",
+      "subtitle": "Tethered studio lighting, styling & color grading",
+      "priceOrMeta": "From ₹12,000",
+      "category": "Commercial"
+    },
+    {
+      "title": "Executive & Family Portraits",
+      "subtitle": "Controlled studio cyclorama & same-week retouch",
+      "priceOrMeta": "₹6,500",
+      "category": "Portraits"
+    },
+    {
+      "title": "Architectural & Hotel Shoots",
+      "subtitle": "Tilt-shift interiors & twilight drone stills",
+      "priceOrMeta": "Custom Quote",
+      "category": "Architecture"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/photography-studios-hero-a.webp",
+      "alt": "Photography studios - Photography studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Behind the scenes\" by Incase. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/photography-studios-about-a.webp",
+      "alt": "Photography studios - Photography studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Cello\" by nosha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/photography-studios-showcase-a.webp",
+      "alt": "Photography studios - Photography studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Ariane\" by Rodrigo Berton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/photography-studios-item-1-a.webp",
+      "alt": "Photography studios - Photography studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Portrait photography\" by James Willamor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/photography-studios-item-2-a.webp",
+      "alt": "Photography studios - Photography studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Gathering the 'Fourth'\" by SodanieChea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

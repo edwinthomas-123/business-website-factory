@@ -1,0 +1,129 @@
+{
+  "presetId": "001-a",
+  "presetName": "Restaurants and family dining — Signature Editorial",
+  "categoryId": "001",
+  "categoryName": "Restaurants and family dining",
+  "categorySlug": "restaurants-family-dining",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Verandah Heritage Dining",
+  "tagline": "Verandah Heritage Dining — Signature Restaurants & Curated Craft",
+  "description": "Verandah Heritage Dining delivers trusted restaurants and family dining backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Verandah Heritage Dining",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@restaurants.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Malabar Pepper Roast",
+      "subtitle": "Slow-braised coastal specialty served with flaky parotta",
+      "priceOrMeta": "₹420",
+      "category": "Mains"
+    },
+    {
+      "title": "Wood-Fired Herb Chicken",
+      "subtitle": "Charred rosemary chicken with roasted root vegetables",
+      "priceOrMeta": "₹480",
+      "category": "Mains"
+    },
+    {
+      "title": "Mango Panna Cotta",
+      "subtitle": "Silky cream dessert with Alphonso reduction",
+      "priceOrMeta": "₹240",
+      "category": "Desserts"
+    },
+    {
+      "title": "Smoked Tamarind Cooler",
+      "subtitle": "House botanical infusion with sparkling citrus",
+      "priceOrMeta": "₹160",
+      "category": "Beverages"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/restaurants-family-dining-hero-a.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Beringer Vineyards, Napa Valley, California, USA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/restaurants-family-dining-about-a.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Fine Dining\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/restaurants-family-dining-showca-a.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hotel Ca' Sagredo - Grand Canal - Rialto - Venice Italy Venezia - Creative Commons by gnuckx\" by gnuckx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/restaurants-family-dining-item-1-a.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Our old apartment! It was nice knowing you.\" by longlostcousin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/restaurants-family-dining-item-2-a.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Our old apartment! It was nice knowing you.\" by longlostcousin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

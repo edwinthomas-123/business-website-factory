@@ -1,0 +1,130 @@
+{
+  "presetId": "090-b",
+  "presetName": "Influencers and personal brands — Modern Studio",
+  "categoryId": "090",
+  "categoryName": "Influencers and personal brands",
+  "categorySlug": "influencers-personal-brands",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#6366F1",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Kabir Studio Official",
+  "tagline": "Modern Influencers Built for Speed, Clarity & Trust",
+  "description": "Kabir Studio Official delivers trusted influencers and personal brands backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kabir Studio Official",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@influencers.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Brand Collaborations & Media Kit",
+      "subtitle": "Sponsored reels, product integrations & reach metrics",
+      "priceOrMeta": "480K+ Reach",
+      "category": "Partnerships"
+    },
+    {
+      "title": "Keynote Speaking & Panels",
+      "subtitle": "Tech, design & creator economy talks",
+      "priceOrMeta": "Book Date",
+      "category": "Speaking"
+    },
+    {
+      "title": "1:1 Creator Strategy Calls",
+      "subtitle": "45-minute channel audit & monetization roadmap",
+      "priceOrMeta": "₹3,500",
+      "category": "Mentoring"
+    },
+    {
+      "title": "Digital Presets & Playbooks",
+      "subtitle": "LUT packs, Notion templates & newsletters",
+      "priceOrMeta": "Instant Download",
+      "category": "Digital"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/influencers-personal-brands-hero-b.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Plage Colección My Wall\" by Plage Vinilos y Decoración is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/influencers-personal-brands-abou-b.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Plage Colección My Wall\" by Plage Vinilos y Decoración is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/influencers-personal-brands-show-b.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Casual Man\" by Burst is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/influencers-personal-brands-item-b.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Young woman with natural look in black hoodie – minimalist portrait in modern street style with calm expression\" by joachim353 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/influencers-personal-brands-item-b.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"graffiti in Yokohama\" by Mike B in Colorado is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

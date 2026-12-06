@@ -1,0 +1,130 @@
+{
+  "presetId": "063-b",
+  "presetName": "Makeup artists — Modern Studio",
+  "categoryId": "063",
+  "categoryName": "Makeup artists",
+  "categorySlug": "makeup-artists",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#DB2777",
+    "secondary": "#1F2937",
+    "accent": "#8B5CF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "LuxeBrush Studio",
+  "tagline": "Modern Makeup artists Built for Speed, Clarity & Trust",
+  "description": "LuxeBrush Studio delivers trusted makeup artists backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LuxeBrush Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@makeup.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "HD & Airbrush Bridal Look",
+      "subtitle": "Includes hair styling, saree/dupatta draping & trial",
+      "priceOrMeta": "₹18,500",
+      "category": "Bridal"
+    },
+    {
+      "title": "Party & Reception Glam",
+      "subtitle": "Soft matte or dewy editorial finish (MAC/NARS)",
+      "priceOrMeta": "₹5,500",
+      "category": "Events"
+    },
+    {
+      "title": "Commercial & Editorial Shoot",
+      "subtitle": "Full-day on-set hair & makeup artist",
+      "priceOrMeta": "₹12,000 / day",
+      "category": "Editorial"
+    },
+    {
+      "title": "Self-Makeup Masterclass",
+      "subtitle": "3-hour personal skincare & everyday kit workshop",
+      "priceOrMeta": "₹4,000",
+      "category": "Workshops"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/makeup-artists-hero-b.webp",
+      "alt": "Makeup artists - Makeup artists (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"There are times in life when people must know when not to let go.\" by cajsa.lilliehook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/makeup-artists-about-b.webp",
+      "alt": "Makeup artists - Makeup artists (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"There are times in life when people must know when not to let go.\" by cajsa.lilliehook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/makeup-artists-showcase-b.webp",
+      "alt": "Makeup artists - Makeup artists (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"There are times in life when people must know when not to let go.\" by cajsa.lilliehook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/makeup-artists-item-1-b.webp",
+      "alt": "Makeup artists - Makeup artists (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"There are times in life when people must know when not to let go.\" by cajsa.lilliehook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/makeup-artists-item-2-b.webp",
+      "alt": "Makeup artists - Makeup artists (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"There are times in life when people must know when not to let go.\" by cajsa.lilliehook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

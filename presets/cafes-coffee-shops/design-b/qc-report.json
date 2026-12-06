@@ -1,0 +1,24 @@
+{
+  "presetId": "002-b",
+  "repoName": "website-cafes-coffee-shops-design-b",
+  "buildPassed": true,
+  "testsPassed": false,
+  "statusLabel": "build-ok-qc-partial",
+  "checkedAt": "2026-12-06T13:19:18.938Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": false,
+    "mobileOverflowOk": false,
+    "imagesLoadedOk": false,
+    "seoMetadataOk": false,
+    "innerRoutesOk": false,
+    "consoleErrors": []
+  },
+  "screenshots": {
+    "desktopHome": "presets/cafes-coffee-shops/design-b/screenshots/desktop-home.png",
+    "mobileHome": "presets/cafes-coffee-shops/design-b/screenshots/mobile-home.png",
+    "innerPage": "presets/cafes-coffee-shops/design-b/screenshots/inner-page.png"
+  }
+}

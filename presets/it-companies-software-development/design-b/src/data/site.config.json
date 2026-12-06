@@ -1,0 +1,130 @@
+{
+  "presetId": "025-b",
+  "presetName": "IT companies and software development — Modern Studio",
+  "categoryId": "025",
+  "categoryName": "IT companies and software development",
+  "categorySlug": "it-companies-software-development",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#09090B",
+    "accent": "#7C3AED",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Kinetik Cloud Labs",
+  "tagline": "Modern IT companies Built for Speed, Clarity & Trust",
+  "description": "Kinetik Cloud Labs delivers trusted it companies and software development backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kinetik Cloud Labs",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@it.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Web & SaaS Platforms",
+      "subtitle": "Next.js, TypeScript & PostgreSQL scalable builds",
+      "priceOrMeta": "4–10 Weeks",
+      "category": "Engineering"
+    },
+    {
+      "title": "iOS & Android Mobile Apps",
+      "subtitle": "Cross-platform Flutter/React Native with CI/CD",
+      "priceOrMeta": "6–12 Weeks",
+      "category": "Mobile"
+    },
+    {
+      "title": "Cloud & DevOps Modernization",
+      "subtitle": "Kubernetes, AWS/GCP Terraform & zero-downtime",
+      "priceOrMeta": "Retainer / Project",
+      "category": "Cloud"
+    },
+    {
+      "title": "AI Workflow Automation",
+      "subtitle": "Custom LLM RAG pipelines & ERP integrations",
+      "priceOrMeta": "Custom Scope",
+      "category": "AI Systems"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/it-companies-software-developmen-b.webp",
+      "alt": "IT companies and software development - IT companies and software development (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The Edge of Gamification\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/it-companies-software-developmen-b.webp",
+      "alt": "IT companies and software development - IT companies and software development (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Girls Just Wanna Have Funds\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/it-companies-software-developmen-b.webp",
+      "alt": "IT companies and software development - IT companies and software development (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"SF Slideshare team 06/30/2011\" by sylvain kalache is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/it-companies-software-developmen-b.webp",
+      "alt": "IT companies and software development - IT companies and software development (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Team SlideShare 06/30/2012\" by sylvain kalache is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/it-companies-software-developmen-b.webp",
+      "alt": "IT companies and software development - IT companies and software development (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Vancouver Island's @PostachioApp team at #GROWConf ... #tech #startups\" by hanspetermeyer.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

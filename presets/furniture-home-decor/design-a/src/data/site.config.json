@@ -1,0 +1,129 @@
+{
+  "presetId": "020-a",
+  "presetName": "Furniture and home decor — Signature Editorial",
+  "categoryId": "020",
+  "categoryName": "Furniture and home decor",
+  "categorySlug": "furniture-home-decor",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#4A2C2A",
+    "secondary": "#2E1A19",
+    "accent": "#C28E5C",
+    "surface": "#FDFBF9",
+    "surfaceAlt": "#F4ECE6",
+    "ink": "#1E1514",
+    "inkMuted": "#635351",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Teak & Linen Living",
+  "tagline": "Teak & Linen Living — Signature Furniture & Curated Craft",
+  "description": "Teak & Linen Living delivers trusted furniture and home decor backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Teak & Linen Living",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@furniture.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Solid Burma Teak Sofa",
+      "subtitle": "3-seater linen upholstery with kiln-dried frame",
+      "priceOrMeta": "₹58,000",
+      "category": "Living Room"
+    },
+    {
+      "title": "6-Seater Dining Ensemble",
+      "subtitle": "Live-edge acacia table with 6 upholstered chairs",
+      "priceOrMeta": "₹49,500",
+      "category": "Dining"
+    },
+    {
+      "title": "Rattan Lounge Armchair",
+      "subtitle": "Handwoven cane backrest on solid ash wood",
+      "priceOrMeta": "₹16,400",
+      "category": "Seating"
+    },
+    {
+      "title": "Travertine Floor Lamp",
+      "subtitle": "Brushed brass stem with pleated linen shade",
+      "priceOrMeta": "₹9,800",
+      "category": "Lighting"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/furniture-home-decor-hero-a.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern Living Room Sofa Interior\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-home-decor-about-a.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Peggy's Zen living room makeover, white sofa, pink tulips, bright pillows, maroon throw, natural woven drum shaped tables, jute rug, refinished floor, old brass floor lamp, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/furniture-home-decor-showcase-a.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Lachmannsvei 39C - living room/stue\" by Oyvind Solstad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-home-decor-item-1-a.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Marmont Modern House Los Angeles\" by Chase Lindberg Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/furniture-home-decor-item-2-a.webp",
+      "alt": "Furniture and home decor - Furniture and home decor (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Maple Sonora [living room]\" by Mirage floors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

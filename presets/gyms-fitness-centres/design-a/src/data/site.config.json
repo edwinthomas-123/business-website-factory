@@ -1,0 +1,129 @@
+{
+  "presetId": "092-a",
+  "presetName": "Gyms and fitness centres — Signature Editorial",
+  "categoryId": "092",
+  "categoryName": "Gyms and fitness centres",
+  "categorySlug": "gyms-fitness-centres",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "IronPeak Athletic Club",
+  "tagline": "IronPeak Athletic Club — Signature Gyms & Curated Craft",
+  "description": "IronPeak Athletic Club delivers trusted gyms and fitness centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "IronPeak Athletic Club",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@gyms.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "All-Access Strength & Cardio",
+      "subtitle": "Olympic racks, Hammer Strength & recovery sauna",
+      "priceOrMeta": "₹2,499 / mo",
+      "category": "Memberships"
+    },
+    {
+      "title": "1-on-1 Personal Transformation",
+      "subtitle": "Custom macros, InBody scans & 12 coached sessions",
+      "priceOrMeta": "₹8,500 / mo",
+      "category": "Coaching"
+    },
+    {
+      "title": "Small-Group HIIT & Mobility",
+      "subtitle": "6am–8pm high-energy coach-led metabolic classes",
+      "priceOrMeta": "Included",
+      "category": "Classes"
+    },
+    {
+      "title": "7-Day Trial Pass",
+      "subtitle": "Experience the floor & get a movement assessment",
+      "priceOrMeta": "₹499",
+      "category": "Trial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/gyms-fitness-centres-hero-a.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Recycled Overnight Bag--$40\" by Fair Trade Designs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gyms-fitness-centres-about-a.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Seattle Kingdome, 1991\" by theslowlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gyms-fitness-centres-showcase-a.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"171204-N-YG414-027\" by SurfaceWarriors is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/gyms-fitness-centres-item-1-a.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Art Deco, Maidstone\" by JOHN K THORNE is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/gyms-fitness-centres-item-2-a.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Art Deco, Maidstone\" by JOHN K THORNE is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

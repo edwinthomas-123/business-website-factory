@@ -1,0 +1,131 @@
+{
+  "presetId": "114-a",
+  "presetName": "Government departments and public information portals — Signature Editorial",
+  "categoryId": "114",
+  "categoryName": "Government departments and public information portals",
+  "categorySlug": "government-departments-public-portals",
+  "groupName": "Government & Public Services",
+  "industryFamily": "government",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "civic-banner",
+  "palette": {
+    "primary": "#0F4C81",
+    "secondary": "#092D4D",
+    "accent": "#047857",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E2E8F0",
+    "ink": "#0F172A",
+    "inkMuted": "#334155",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "CivicInfo Public Portal Template",
+  "tagline": "CivicInfo Public Portal Template — Signature Government departments & Curated Craft",
+  "description": "CivicInfo Public Portal Template delivers trusted government departments and public information portals backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CivicInfo Public Portal Template",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@government.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Public Services",
+  "secondaryCtaLabel": "View Notices",
+  "features": [
+    "Department Directory",
+    "Public Notices & Bulletins",
+    "Service Information",
+    "Office Timings & Locations",
+    "Accessible Navigation",
+    "Official Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Departments",
+    "Public Notices",
+    "Locations",
+    "Contact"
+  ],
+  "complianceMode": "government",
+  "complianceDisclaimer": "Official public-service design template. Do not impersonate government agencies or collect sensitive citizen identity documents without authorized government infrastructure.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Department Directory",
+      "subtitle": "Public contact numbers, office designations & timings",
+      "priceOrMeta": "Mon–Fri 10am–5pm",
+      "category": "Directory"
+    },
+    {
+      "title": "Public Notices & Circulars",
+      "subtitle": "Timestamped official bulletins & tender summaries",
+      "priceOrMeta": "Updated Weekly",
+      "category": "Notices"
+    },
+    {
+      "title": "Citizen Service Guides",
+      "subtitle": "Required document checklists & official portal links",
+      "priceOrMeta": "Information Only",
+      "category": "Guides"
+    },
+    {
+      "title": "Accessibility & RTI Desk",
+      "subtitle": "WCAG AA compliant navigation & public info officer",
+      "priceOrMeta": "Public Access",
+      "category": "Transparency"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/government-departments-public-po-a.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"La Habra Branch, Orange County Public Library, 1957\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/government-departments-public-po-a.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Denver City and County Building from Colorado State Capitol, Denver Civic Center, Denver, Colorado\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/government-departments-public-po-a.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Harris: Finding 'real people' to test civic apps\" by danxoneil is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/government-departments-public-po-a.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"060752:Bus Station Haymarket Ermel T. 1995\" by Newcastle Libraries is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/government-departments-public-po-a.webp",
+      "alt": "Government departments and public information portals - Government departments and public information portals (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Erdington Library - Orphanage Road, Erdington - Free Library sign\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

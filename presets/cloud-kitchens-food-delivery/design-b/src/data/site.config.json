@@ -1,0 +1,130 @@
+{
+  "presetId": "005-b",
+  "presetName": "Cloud kitchens and food delivery — Modern Studio",
+  "categoryId": "005",
+  "categoryName": "Cloud kitchens and food delivery",
+  "categorySlug": "cloud-kitchens-food-delivery",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "DashBowl Express",
+  "tagline": "Modern Cloud kitchens Built for Speed, Clarity & Trust",
+  "description": "DashBowl Express delivers trusted cloud kitchens and food delivery backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "DashBowl Express",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cloud.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Protein Teriyaki Bowl",
+      "subtitle": "Jasmine rice, charred greens, sesame glaze",
+      "priceOrMeta": "₹290",
+      "category": "Bowls"
+    },
+    {
+      "title": "Classic Butter Chicken Box",
+      "subtitle": "Includes jeera rice, 2 naans & mint chutney",
+      "priceOrMeta": "₹340",
+      "category": "Combo Boxes"
+    },
+    {
+      "title": "Mediterranean Falafel Salad",
+      "subtitle": "Hummus, roasted chickpeas, tahini dressing",
+      "priceOrMeta": "₹270",
+      "category": "Healthy"
+    },
+    {
+      "title": "Midnight Biryani Pack",
+      "subtitle": "Slow-dum aromatic basmati with raita",
+      "priceOrMeta": "₹310",
+      "category": "Specials"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cloud-kitchens-food-delivery-her-b.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Infographic: Yemen Crisis UK aid funding 27 September 2015\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cloud-kitchens-food-delivery-abo-b.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20131022-OO-AC-0012\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cloud-kitchens-food-delivery-sho-b.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20160101-FNS-LSC-2981\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/cloud-kitchens-food-delivery-ite-b.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20131022-OO-AC-0013\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/cloud-kitchens-food-delivery-ite-b.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lieferung 2\" by erix! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

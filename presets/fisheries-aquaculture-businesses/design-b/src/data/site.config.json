@@ -1,0 +1,130 @@
+{
+  "presetId": "113-b",
+  "presetName": "Fisheries and aquaculture businesses — Modern Studio",
+  "categoryId": "113",
+  "categoryName": "Fisheries and aquaculture businesses",
+  "categorySlug": "fisheries-aquaculture-businesses",
+  "groupName": "Agriculture & Aquaculture",
+  "industryFamily": "agriculture",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#15803D",
+    "secondary": "#052E16",
+    "accent": "#EA580C",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "CoastLine Fisheries",
+  "tagline": "Modern Fisheries Built for Speed, Clarity & Trust",
+  "description": "CoastLine Fisheries delivers trusted fisheries and aquaculture businesses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CoastLine Fisheries",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@fisheries.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Wholesale Enquiry",
+  "secondaryCtaLabel": "View Produce",
+  "features": [
+    "Produce & Inventory Catalog",
+    "Seasonal Availability",
+    "Wholesale Enquiry",
+    "Farm Practices Gallery",
+    "Delivery Coverage",
+    "Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Produce & Catalog",
+    "Seasonal Guide",
+    "Wholesale",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Freshwater Pearl Spot & Tilapia",
+      "subtitle": "Biofloc-raised chemical-free farm harvest",
+      "priceOrMeta": "Daily Harvest",
+      "category": "Freshwater"
+    },
+    {
+      "title": "Export-Grade Vannamei Prawns",
+      "subtitle": "IQF peeled & deveined in vacuum packs",
+      "priceOrMeta": "B2B / Export",
+      "category": "Shrimp"
+    },
+    {
+      "title": "Hatchery Fingerlings & Feed",
+      "subtitle": "Healthy disease-screened seed for pond farmers",
+      "priceOrMeta": "Seasonal",
+      "category": "Hatchery"
+    },
+    {
+      "title": "Insulated Ice-Box Dispatch",
+      "subtitle": "Zero-ammonia 4-hour delivery to hotels & retail",
+      "priceOrMeta": "MOQ 20 Kg",
+      "category": "Wholesale"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/fisheries-aquaculture-businesses-b.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Pier in Prawn Farm at Sunset Puttalam\" by jaliyaj is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fisheries-aquaculture-businesses-b.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"post0284\" by NOAA Photo Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fisheries-aquaculture-businesses-b.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Chetlo on grid 10.10.19a\" by VIUDeepBay is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/fisheries-aquaculture-businesses-b.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Chetlo on grid 10.10.19c\" by VIUDeepBay is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/fisheries-aquaculture-businesses-b.webp",
+      "alt": "Fisheries and aquaculture businesses - Fisheries and aquaculture businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Shell Baskets\" by risdell3 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

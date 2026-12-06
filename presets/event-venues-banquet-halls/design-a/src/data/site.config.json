@@ -1,0 +1,129 @@
+{
+  "presetId": "010-a",
+  "presetName": "Event venues and banquet halls — Signature Editorial",
+  "categoryId": "010",
+  "categoryName": "Event venues and banquet halls",
+  "categorySlug": "event-venues-banquet-halls",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "hospitality",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A2F",
+    "secondary": "#14241D",
+    "accent": "#C59B43",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#EFECE4",
+    "ink": "#171C19",
+    "inkMuted": "#525B56",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "The Ivory Grand Pavilion",
+  "tagline": "The Ivory Grand Pavilion — Signature Event venues & Curated Craft",
+  "description": "The Ivory Grand Pavilion delivers trusted event venues and banquet halls backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "The Ivory Grand Pavilion",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@event.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Availability",
+  "secondaryCtaLabel": "Explore Suites",
+  "features": [
+    "Room & Package Showcase",
+    "Booking Enquiry",
+    "Amenities Grid",
+    "Photo Gallery",
+    "Location Map",
+    "Guest Reviews"
+  ],
+  "includedPages": [
+    "Home",
+    "Rooms & Suites",
+    "Amenities",
+    "Gallery",
+    "Booking",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Grand Imperial Ballroom",
+      "subtitle": "1,200 guest capacity, acoustic ceiling, bridal suite",
+      "priceOrMeta": "₹1,80,000 / day",
+      "category": "Ballrooms"
+    },
+    {
+      "title": "Emerald Lawn Pavilion",
+      "subtitle": "Open-air manicured garden for 800 guests",
+      "priceOrMeta": "₹1,25,000 / day",
+      "category": "Outdoor"
+    },
+    {
+      "title": "Summit Conference Hall",
+      "subtitle": "350-seat theater with 4K LED wall & AV rig",
+      "priceOrMeta": "₹75,000 / day",
+      "category": "Corporate"
+    },
+    {
+      "title": "Intimate Glass Conservatory",
+      "subtitle": "120 guests, natural daylight for receptions",
+      "priceOrMeta": "₹60,000 / day",
+      "category": "Boutique"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/event-venues-banquet-halls-hero-a.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"NEW DUBLIN HOTEL AND RESIDENCES TO SET THE MARKER\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-venues-banquet-halls-about-a.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"blacksher hall\" by digitizedchaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/event-venues-banquet-halls-showc-a.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"down the hallway\" by ▓▒░ TORLEY ░▒▓ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-venues-banquet-halls-item--a.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Regency Ballroom\" by dalecruse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/event-venues-banquet-halls-item--a.webp",
+      "alt": "Event venues and banquet halls - Event venues and banquet halls (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Regency Ballroom\" by dalecruse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

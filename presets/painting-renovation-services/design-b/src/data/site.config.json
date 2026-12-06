@@ -1,0 +1,130 @@
+{
+  "presetId": "060-b",
+  "presetName": "Painting and renovation services — Modern Studio",
+  "categoryId": "060",
+  "categoryName": "Painting and renovation services",
+  "categorySlug": "painting-renovation-services",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#111827",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "ReviveHome Renovations",
+  "tagline": "Modern Painting Built for Speed, Clarity & Trust",
+  "description": "ReviveHome Renovations delivers trusted painting and renovation services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ReviveHome Renovations",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@painting.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Dust-Free Interior Painting",
+      "subtitle": "Laser measurement, putty, primer & washable matte",
+      "priceOrMeta": "₹22 / sq.ft",
+      "category": "Painting"
+    },
+    {
+      "title": "Terrace Waterproofing",
+      "subtitle": "PU elastomeric membrane with 5-year leak warranty",
+      "priceOrMeta": "₹58 / sq.ft",
+      "category": "Waterproofing"
+    },
+    {
+      "title": "Bathroom & Kitchen Remodel",
+      "subtitle": "Retiling, plumbing upgrade & vanity in 10 days",
+      "priceOrMeta": "Custom Quote",
+      "category": "Remodeling"
+    },
+    {
+      "title": "Exterior Texture & Weathercoat",
+      "subtitle": "Crack bridging & UV-resistant facade finish",
+      "priceOrMeta": "₹32 / sq.ft",
+      "category": "Exterior"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/painting-renovation-services-her-b.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"dual-head shower\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/painting-renovation-services-abo-b.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bathroom Remodel\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/painting-renovation-services-sho-b.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bathroom Remodel\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/painting-renovation-services-ite-b.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Urban Cabin\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/painting-renovation-services-ite-b.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Guest Bathroom\" by thetimchannel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "066-b",
+  "presetName": "Laundry and dry cleaning — Modern Studio",
+  "categoryId": "066",
+  "categoryName": "Laundry and dry cleaning",
+  "categorySlug": "laundry-dry-cleaning",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#09090B",
+    "secondary": "#18181B",
+    "accent": "#E11D48",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F4F4F5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "SpinCycle Express",
+  "tagline": "Modern Laundry Built for Speed, Clarity & Trust",
+  "description": "SpinCycle Express delivers trusted laundry and dry cleaning backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SpinCycle Express",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@laundry.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Wash & Steam Fold (Per Kg)",
+      "subtitle": "Hypoallergenic detergent & soft-water rinse",
+      "priceOrMeta": "₹79 / kg",
+      "category": "Daily Laundry"
+    },
+    {
+      "title": "Hydrocarbon Silk Dry Clean",
+      "subtitle": "Zero-shrinkage solvent care for sarees & suits",
+      "priceOrMeta": "From ₹220 / pc",
+      "category": "Dry Clean"
+    },
+    {
+      "title": "Sneaker & Leather Spa",
+      "subtitle": "Deep suede/mesh restoration & odor shield",
+      "priceOrMeta": "₹399 / pair",
+      "category": "Footwear Care"
+    },
+    {
+      "title": "24-Hr Doorstep Pickup",
+      "subtitle": "Free pickup & delivery within 5 km radius",
+      "priceOrMeta": "Free > ₹300",
+      "category": "Delivery"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/laundry-dry-cleaning-hero-b.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"laundromat\" by Muffet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/laundry-dry-cleaning-about-b.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"laundromat 1\" by Muffet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/laundry-dry-cleaning-showcase-b.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Grand Tourer Coach\" by shearings is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/laundry-dry-cleaning-item-1-b.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"We are putting the finishing details on a new fall color of The Jessica, our best-selling shirt of this year. Coming your way soon! 👀\" by Tradlands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/laundry-dry-cleaning-item-2-b.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Evolving business models\" by Eric Kilby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

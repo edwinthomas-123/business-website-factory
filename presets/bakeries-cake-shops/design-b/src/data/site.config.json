@@ -1,0 +1,130 @@
+{
+  "presetId": "003-b",
+  "presetName": "Bakeries and cake shops — Modern Studio",
+  "categoryId": "003",
+  "categoryName": "Bakeries and cake shops",
+  "categorySlug": "bakeries-cake-shops",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Sugar & Stone Bakehouse",
+  "tagline": "Modern Bakeries Built for Speed, Clarity & Trust",
+  "description": "Sugar & Stone Bakehouse delivers trusted bakeries and cake shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Sugar & Stone Bakehouse",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@bakeries.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Belgian Dark Truffle Cake",
+      "subtitle": "70% couverture ganache layered sponge (1 kg)",
+      "priceOrMeta": "₹1,250",
+      "category": "Cakes"
+    },
+    {
+      "title": "Country Sourdough Loaf",
+      "subtitle": "36-hour naturally leavened crusty boule",
+      "priceOrMeta": "₹260",
+      "category": "Breads"
+    },
+    {
+      "title": "Salted Caramel Tart",
+      "subtitle": "Crisp pate sucree with fleur de sel caramel",
+      "priceOrMeta": "₹195",
+      "category": "Pastries"
+    },
+    {
+      "title": "Custom Celebration Tier",
+      "subtitle": "Bespoke floral buttercream wedding & event cakes",
+      "priceOrMeta": "From ₹3,500",
+      "category": "Custom"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/bakeries-cake-shops-hero-b.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern Pastry Shop\" by grongar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bakeries-cake-shops-about-b.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"modern PASTRY SHOP\" by psd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bakeries-cake-shops-showcase-b.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"modern pastry shop\" by shinya is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bakeries-cake-shops-item-1-b.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"modern pastry shop\" by peretzpup is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/bakeries-cake-shops-item-2-b.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Modern Pastry\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

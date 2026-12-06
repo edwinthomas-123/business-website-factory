@@ -1,0 +1,130 @@
+{
+  "presetId": "073-b",
+  "presetName": "Vehicle rental services — Modern Studio",
+  "categoryId": "073",
+  "categoryName": "Vehicle rental services",
+  "categorySlug": "vehicle-rental-services",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#EF4444",
+    "secondary": "#09090B",
+    "accent": "#3B82F6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FEF2F2",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "GoWheelz Self-Drive",
+  "tagline": "Modern Vehicle rental services Built for Speed, Clarity & Trust",
+  "description": "GoWheelz Self-Drive delivers trusted vehicle rental services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GoWheelz Self-Drive",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@vehicle.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Self-Drive SUVs (Unlimited Km)",
+      "subtitle": "7-seater automatics with Fastag & roadside assist",
+      "priceOrMeta": "₹2,800 / day",
+      "category": "SUVs"
+    },
+    {
+      "title": "Chauffeur Executive Sedans",
+      "subtitle": "Airport transfers & full-day corporate packages",
+      "priceOrMeta": "₹2,200 / 8hr",
+      "category": "Chauffeur"
+    },
+    {
+      "title": "Monthly Car Subscriptions",
+      "subtitle": "Zero down payment, insurance & maintenance included",
+      "priceOrMeta": "From ₹24,000/mo",
+      "category": "Subscriptions"
+    },
+    {
+      "title": "17-Seater Luxury Tempo",
+      "subtitle": "Reclining seats for group & family tours",
+      "priceOrMeta": "₹28 / km",
+      "category": "Group Travel"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/vehicle-rental-services-hero-b.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The Happy Freedom Rainbow Warrior Inspiration Exclamation Hippy Dippy Travel Van\" by moonjazz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/vehicle-rental-services-about-b.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Suzuki Joy Pop van\" by dave_7 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/vehicle-rental-services-showcase-b.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Yellow VW Bus Campmobile Bay Window in Arlington, Texas - Driver Side Side View\" by VWBuses is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/vehicle-rental-services-item-1-b.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"VW Transporter Camper\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/vehicle-rental-services-item-2-b.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Camper in the New Forest\" by ShedBOy^ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

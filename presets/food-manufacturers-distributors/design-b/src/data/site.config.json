@@ -1,0 +1,130 @@
+{
+  "presetId": "011-b",
+  "presetName": "Food manufacturers and distributors — Modern Studio",
+  "categoryId": "011",
+  "categoryName": "Food manufacturers and distributors",
+  "categorySlug": "food-manufacturers-distributors",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "PureHarvest Supply Co.",
+  "tagline": "Modern Food manufacturers Built for Speed, Clarity & Trust",
+  "description": "PureHarvest Supply Co. delivers trusted food manufacturers and distributors backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PureHarvest Supply Co.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@food.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Cold-Pressed Coconut Oil",
+      "subtitle": "200L food-grade drums & retail PET packs (FSSAI)",
+      "priceOrMeta": "MOQ 500 Liters",
+      "category": "Oils"
+    },
+    {
+      "title": "Single-Estate Whole Spices",
+      "subtitle": "Steam-sterilized black pepper, cardamom & turmeric",
+      "priceOrMeta": "MOQ 100 Kg",
+      "category": "Spices"
+    },
+    {
+      "title": "Artisan Grain Flours",
+      "subtitle": "Stone-milled rice, millet & wheat bulk sacks",
+      "priceOrMeta": "MOQ 250 Kg",
+      "category": "Grains"
+    },
+    {
+      "title": "Private Label Packaging",
+      "subtitle": "Custom OEM pouch & tin co-packing line",
+      "priceOrMeta": "Custom Contract",
+      "category": "OEM"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/food-manufacturers-distributors--b.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"20200417-FNS-LSC-0003\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/food-manufacturers-distributors--b.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The Mouse Invasion of 1926- Taft Oil Museum display - Taft California\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/food-manufacturers-distributors--b.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20200417-FNS-LSC-0001\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/food-manufacturers-distributors--b.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20200417-FNS-LSC-0001A\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/food-manufacturers-distributors--b.webp",
+      "alt": "Food manufacturers and distributors - Food manufacturers and distributors (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20200417-FNS-LSC-0079\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

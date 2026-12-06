@@ -1,0 +1,129 @@
+{
+  "presetId": "111-a",
+  "presetName": "Farms and agricultural businesses — Signature Editorial",
+  "categoryId": "111",
+  "categoryName": "Farms and agricultural businesses",
+  "categorySlug": "farms-agricultural-businesses",
+  "groupName": "Agriculture & Aquaculture",
+  "industryFamily": "agriculture",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#365314",
+    "secondary": "#1A2E05",
+    "accent": "#CA8A04",
+    "surface": "#FCFDF8",
+    "surfaceAlt": "#F7FEE7",
+    "ink": "#1A2E05",
+    "inkMuted": "#4D5E3A",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "GreenValley Agro Estates",
+  "tagline": "GreenValley Agro Estates — Signature Farms & Curated Craft",
+  "description": "GreenValley Agro Estates delivers trusted farms and agricultural businesses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GreenValley Agro Estates",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@farms.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Wholesale Enquiry",
+  "secondaryCtaLabel": "View Produce",
+  "features": [
+    "Produce & Inventory Catalog",
+    "Seasonal Availability",
+    "Wholesale Enquiry",
+    "Farm Practices Gallery",
+    "Delivery Coverage",
+    "Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Produce & Catalog",
+    "Seasonal Guide",
+    "Wholesale",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Certified Organic Vegetables",
+      "subtitle": "Daily morning harvest for supermarkets & chefs",
+      "priceOrMeta": "Year-Round",
+      "category": "Produce"
+    },
+    {
+      "title": "Estate Pepper & Cardamom",
+      "subtitle": "Sun-dried single-origin spices in 25kg lots",
+      "priceOrMeta": "Nov–Mar Peak",
+      "category": "Spices"
+    },
+    {
+      "title": "Hydroponic Leafy Greens",
+      "subtitle": "Pesticide-free lettuce, basil & microgreens",
+      "priceOrMeta": "Weekly Supply",
+      "category": "Hydroponics"
+    },
+    {
+      "title": "Farm-Gate Bulk Supply",
+      "subtitle": "Direct B2B wholesale crates with cold dispatch",
+      "priceOrMeta": "MOQ 50 Kg",
+      "category": "Wholesale"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/farms-agricultural-businesses-he-a.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Giftshop at Green Tea plantation\" by dlisbona is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/farms-agricultural-businesses-ab-a.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Race track road and green tea plantation nature landscape.\" by GregS1972 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/farms-agricultural-businesses-sh-a.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Terraced green tea plantations with a winding road on the right, a white van driving through. Tall trees and misty mountains in the background convey tranquility.\" by Jackson Monichan is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/farms-agricultural-businesses-it-a.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A lush, green tea plantation rolls across a hillside during the late afternoon, with scattered trees rising above the neat rows of tea shrubs under a soft, slightly hazy sky.\" by Swetha B Chandran is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/farms-agricultural-businesses-it-a.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Green tea plantation on a foggy winter morning with young trees scattered across the landscape.\" by Saifullah Nakih is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

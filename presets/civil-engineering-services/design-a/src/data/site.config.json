@@ -1,0 +1,129 @@
+{
+  "presetId": "057-a",
+  "presetName": "Civil engineering services — Signature Editorial",
+  "categoryId": "057",
+  "categoryName": "Civil engineering services",
+  "categorySlug": "civil-engineering-services",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#292524",
+    "secondary": "#1C1917",
+    "accent": "#A16207",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#F1EFEA",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "TerraStruct Civil Engineers",
+  "tagline": "TerraStruct Civil Engineers — Signature Civil engineering services & Curated Craft",
+  "description": "TerraStruct Civil Engineers delivers trusted civil engineering services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TerraStruct Civil Engineers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@civil.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Structural Analysis & Design",
+      "subtitle": "STAAD.Pro / ETABS seismic-compliant detailing",
+      "priceOrMeta": "IS Code Compliant",
+      "category": "Structural"
+    },
+    {
+      "title": "Geotechnical Soil Testing",
+      "subtitle": "Borehole SPT logs & foundation recommendations",
+      "priceOrMeta": "5-Day Report",
+      "category": "Geotech"
+    },
+    {
+      "title": "Topographic Land Survey",
+      "subtitle": "DGPS & drone photogrammetry contour mapping",
+      "priceOrMeta": "Per Acre",
+      "category": "Surveying"
+    },
+    {
+      "title": "Structural Stability Audit",
+      "subtitle": "NDT rebound hammer & ultrasonic pulse testing",
+      "priceOrMeta": "Certified Report",
+      "category": "Audits"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/civil-engineering-services-hero-a.webp",
+      "alt": "Civil engineering services - Civil engineering services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"2011.07 - 'Photo of modern bridge architecture - a narrow long bridge with floating construction, built for pedestrians and cyclists over the canal Amsterdam/Rijnkanaal; geotagged photo in the public domain\" by Amsterdam free photos & pictures of the Dutch city is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/civil-engineering-services-about-a.webp",
+      "alt": "Civil engineering services - Civil engineering services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Gateway Arch - St. Louis - Missouri\" by Arch_Sam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/civil-engineering-services-showc-a.webp",
+      "alt": "Civil engineering services - Civil engineering services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Empire State - NY - Aerial View\" by Arch_Sam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/civil-engineering-services-item--a.webp",
+      "alt": "Civil engineering services - Civil engineering services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Eton Bridge, Jubilee River\" by afaloon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/civil-engineering-services-item--a.webp",
+      "alt": "Civil engineering services - Civil engineering services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Chicago River\" by Bert Kaufmann is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

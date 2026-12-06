@@ -1,0 +1,129 @@
+{
+  "presetId": "067-a",
+  "presetName": "Tailoring and alteration shops — Signature Editorial",
+  "categoryId": "067",
+  "categoryName": "Tailoring and alteration shops",
+  "categorySlug": "tailoring-alteration-shops",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#6B2D3E",
+    "secondary": "#3E1924",
+    "accent": "#C89B6E",
+    "surface": "#FFFDFB",
+    "surfaceAlt": "#F9F1F0",
+    "ink": "#261419",
+    "inkMuted": "#6B555B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Savile Stitch Bespoke",
+  "tagline": "Savile Stitch Bespoke — Signature Tailoring & Curated Craft",
+  "description": "Savile Stitch Bespoke delivers trusted tailoring and alteration shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Savile Stitch Bespoke",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tailoring.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Bespoke 2-Piece Suit",
+      "subtitle": "Half-canvas Italian wool construction, 2 fittings",
+      "priceOrMeta": "₹12,500",
+      "category": "Bespoke"
+    },
+    {
+      "title": "Custom Designer Blouses",
+      "subtitle": "Precision pattern drafting, embroidery & lining",
+      "priceOrMeta": "From ₹1,200",
+      "category": "Womenswear"
+    },
+    {
+      "title": "Express Same-Day Alterations",
+      "subtitle": "Trouser hemming, waist taper & zip replacement",
+      "priceOrMeta": "From ₹180",
+      "category": "Alterations"
+    },
+    {
+      "title": "Made-to-Measure Shirts",
+      "subtitle": "100% Egyptian Giza cotton with monogramming",
+      "priceOrMeta": "₹2,400",
+      "category": "Shirts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tailoring-alteration-shops-hero-a.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern Tailor / Ettemadis fit comparison\" by GuySie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/tailoring-alteration-shops-about-a.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Modern Tailor\" by GuySie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/tailoring-alteration-shops-showc-a.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Summer Dress In Double-Gauze: Samples\" by kellyhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/tailoring-alteration-shops-item--a.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Summer Dress In Double-Gauze: Finishing\" by kellyhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/tailoring-alteration-shops-item--a.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Summer Dress In Double-Gauze: The Bodice\" by kellyhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

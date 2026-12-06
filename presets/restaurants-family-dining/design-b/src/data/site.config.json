@@ -1,0 +1,130 @@
+{
+  "presetId": "001-b",
+  "presetName": "Restaurants and family dining — Modern Studio",
+  "categoryId": "001",
+  "categoryName": "Restaurants and family dining",
+  "categorySlug": "restaurants-family-dining",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#18181B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Saffron & Salt Kitchen",
+  "tagline": "Modern Restaurants Built for Speed, Clarity & Trust",
+  "description": "Saffron & Salt Kitchen delivers trusted restaurants and family dining backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Saffron & Salt Kitchen",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@restaurants.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Malabar Pepper Roast",
+      "subtitle": "Slow-braised coastal specialty served with flaky parotta",
+      "priceOrMeta": "₹420",
+      "category": "Mains"
+    },
+    {
+      "title": "Wood-Fired Herb Chicken",
+      "subtitle": "Charred rosemary chicken with roasted root vegetables",
+      "priceOrMeta": "₹480",
+      "category": "Mains"
+    },
+    {
+      "title": "Mango Panna Cotta",
+      "subtitle": "Silky cream dessert with Alphonso reduction",
+      "priceOrMeta": "₹240",
+      "category": "Desserts"
+    },
+    {
+      "title": "Smoked Tamarind Cooler",
+      "subtitle": "House botanical infusion with sparkling citrus",
+      "priceOrMeta": "₹160",
+      "category": "Beverages"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/restaurants-family-dining-hero-b.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"File:HK 上環 Sheung Wan 差館上街 Upper Station Street Nov-2014 LG2 Upper Modern Bistro restaurant food menu.jpg\" by Sysnaloom is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "src": "/images/supporting/restaurants-family-dining-about-b.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"DSC09395, Shiki Bistro, San Carlos, CA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/restaurants-family-dining-showca-b.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"DSC09397, Shiki Bistro, San Carlos, CA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/restaurants-family-dining-item-1-b.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"DSC09403, Shiki Bistro, San Carlos, CA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/restaurants-family-dining-item-2-b.webp",
+      "alt": "Restaurants and family dining - Restaurants and family dining (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Riversdale Estate and bridal path as seen from expansive lawns\" by RiversdaleEstateMedia, Tasmania is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

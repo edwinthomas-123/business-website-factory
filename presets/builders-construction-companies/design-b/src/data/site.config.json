@@ -1,0 +1,130 @@
+{
+  "presetId": "054-b",
+  "presetName": "Builders and construction companies — Modern Studio",
+  "categoryId": "054",
+  "categoryName": "Builders and construction companies",
+  "categorySlug": "builders-construction-companies",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#111827",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Structura BuildTech",
+  "tagline": "Modern Builders Built for Speed, Clarity & Trust",
+  "description": "Structura BuildTech delivers trusted builders and construction companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Structura BuildTech",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@builders.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Turnkey Residential Villas",
+      "subtitle": "RCC framed structure with 10-year structural warranty",
+      "priceOrMeta": "From ₹2,150 / sq.ft",
+      "category": "Residential"
+    },
+    {
+      "title": "Commercial Complexes",
+      "subtitle": "Pre-engineered steel & glass corporate towers",
+      "priceOrMeta": "Turnkey Contract",
+      "category": "Commercial"
+    },
+    {
+      "title": "Eco-Smart Green Homes",
+      "subtitle": "Rainwater harvesting, solar & AAC thermal blocks",
+      "priceOrMeta": "IGBC Aligned",
+      "category": "Sustainable"
+    },
+    {
+      "title": "Transparent Milestone App",
+      "subtitle": "Weekly site photos & itemized BOQ billing",
+      "priceOrMeta": "Included",
+      "category": "Tracking"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/builders-construction-companies--b.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Straw Bale House Construction\" by Rubber Dragon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/builders-construction-companies--b.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"house\" by Gustavo Devito is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/builders-construction-companies--b.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"House with a tower\" by dok1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/builders-construction-companies--b.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Concrete Housing Construction in Chile\" by Concrete Forms is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/builders-construction-companies--b.webp",
+      "alt": "Builders and construction companies - Builders and construction companies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"West Coast Contemporary House\" by pnwra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

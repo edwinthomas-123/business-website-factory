@@ -1,0 +1,130 @@
+{
+  "presetId": "068-b",
+  "presetName": "Personal styling and image consultants — Modern Studio",
+  "categoryId": "068",
+  "categoryName": "Personal styling and image consultants",
+  "categorySlug": "personal-styling-image-consultants",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#09090B",
+    "secondary": "#18181B",
+    "accent": "#E11D48",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F4F4F5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Curated Wardrobe Lab",
+  "tagline": "Modern Personal styling Built for Speed, Clarity & Trust",
+  "description": "Curated Wardrobe Lab delivers trusted personal styling and image consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Curated Wardrobe Lab",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@personal.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Seasonal Color & Body Analysis",
+      "subtitle": "Personal 36-shade swatch palette & fit guide",
+      "priceOrMeta": "₹4,500",
+      "category": "Discovery"
+    },
+    {
+      "title": "Wardrobe Detox & Capsule",
+      "subtitle": "3-hour closet audit & 30-outfit lookbook",
+      "priceOrMeta": "₹8,500",
+      "category": "Wardrobe"
+    },
+    {
+      "title": "Executive Personal Shopping",
+      "subtitle": "Guided boutique sourcing for work or events",
+      "priceOrMeta": "₹10,000 / day",
+      "category": "Shopping"
+    },
+    {
+      "title": "Corporate Presence Workshop",
+      "subtitle": "Team dress-code & communication coaching",
+      "priceOrMeta": "Custom Quote",
+      "category": "Corporate"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/personal-styling-image-consultan-b.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"china - buddhism figure\" by Xuan Che is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/personal-styling-image-consultan-b.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Gospel Book, Original treasure binding, Walters Manuscript W.540, Upper board outside\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/personal-styling-image-consultan-b.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hobo chic\" by colinlogan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/personal-styling-image-consultan-b.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Com Truise Silhouette\" by Incase. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/personal-styling-image-consultan-b.webp",
+      "alt": "Personal styling and image consultants - Personal styling and image consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Gospel Book, Floral motif in the shape of a Star of David and inhabited initial of a bird, Walters Manuscript W.540, fol. 205r\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

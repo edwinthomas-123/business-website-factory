@@ -1,0 +1,131 @@
+{
+  "presetId": "042-a",
+  "presetName": "Physiotherapy and rehabilitation — Signature Editorial",
+  "categoryId": "042",
+  "categoryName": "Physiotherapy and rehabilitation",
+  "categorySlug": "physiotherapy-rehabilitation",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#155E75",
+    "secondary": "#083344",
+    "accent": "#059669",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFEFF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Kinesis Rehab & Physio",
+  "tagline": "Kinesis Rehab & Physio — Signature Physiotherapy & Curated Craft",
+  "description": "Kinesis Rehab & Physio delivers trusted physiotherapy and rehabilitation backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kinesis Rehab & Physio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@physiotherapy.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Spine & Posture Rehab",
+      "subtitle": "Manual mobilization, core stabilization & ergonomics",
+      "priceOrMeta": "45 Mins",
+      "category": "Orthopedic"
+    },
+    {
+      "title": "Sports Injury Recovery",
+      "subtitle": "ACL, rotator cuff & ankle return-to-sport protocols",
+      "priceOrMeta": "60 Mins",
+      "category": "Sports Physio"
+    },
+    {
+      "title": "Post-Surgical Rehabilitation",
+      "subtitle": "Joint replacement & fracture mobility recovery",
+      "priceOrMeta": "Clinic / Home",
+      "category": "Post-Op"
+    },
+    {
+      "title": "Neuro & Geriatric Mobility",
+      "subtitle": "Balance training, gait therapy & fall prevention",
+      "priceOrMeta": "Tailored Plan",
+      "category": "Neuro Rehab"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/physiotherapy-rehabilitation-her-a.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Open House & Ribbon Cutting for Eastern Missouri Health Services & Pike County Physical Therapy Clinic\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/physiotherapy-rehabilitation-abo-a.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Open House & Ribbon Cutting for Eastern Missouri Health Services & Pike County Physical Therapy Clinic\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/physiotherapy-rehabilitation-sho-a.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Open House & Ribbon Cutting for Eastern Missouri Health Services & Pike County Physical Therapy Clinic\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/physiotherapy-rehabilitation-ite-a.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Open House & Ribbon Cutting for Eastern Missouri Health Services & Pike County Physical Therapy Clinic\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/physiotherapy-rehabilitation-ite-a.webp",
+      "alt": "Physiotherapy and rehabilitation - Physiotherapy and rehabilitation (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Open House & Ribbon Cutting for Eastern Missouri Health Services & Pike County Physical Therapy Clinic\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

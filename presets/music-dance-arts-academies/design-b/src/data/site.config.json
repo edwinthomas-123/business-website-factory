@@ -1,0 +1,130 @@
+{
+  "presetId": "052-b",
+  "presetName": "Music, dance and arts academies — Modern Studio",
+  "categoryId": "052",
+  "categoryName": "Music, dance and arts academies",
+  "categorySlug": "music-dance-arts-academies",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Rhythm & Canvas Studio",
+  "tagline": "Modern Music, dance Built for Speed, Clarity & Trust",
+  "description": "Rhythm & Canvas Studio delivers trusted music, dance and arts academies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Rhythm & Canvas Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@music.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Classical & Contemporary Dance",
+      "subtitle": "Bharatanatyam, Kathak & modern choreography",
+      "priceOrMeta": "Tue/Thu/Sat",
+      "category": "Dance"
+    },
+    {
+      "title": "Piano, Guitar & Vocals",
+      "subtitle": "Trinity-graded music theory & ensemble recitals",
+      "priceOrMeta": "Mon–Sat",
+      "category": "Music"
+    },
+    {
+      "title": "Fine Arts & Watercolor",
+      "subtitle": "Sketching, portraiture & acrylic composition",
+      "priceOrMeta": "Weekend Batches",
+      "category": "Visual Arts"
+    },
+    {
+      "title": "Annual Stage Showcase",
+      "subtitle": "Professional theater performance for all students",
+      "priceOrMeta": "Every December",
+      "category": "Events"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/music-dance-arts-academies-hero-b.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Georgia Douglas Johnson\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-dance-arts-academies-about-b.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sonology Concert 8\" by celesteh is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-dance-arts-academies-showc-b.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Jordi Mestres\" by arteunporro is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-dance-arts-academies-item--b.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ole Olsen\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-dance-arts-academies-item--b.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"87th of 4th 365: Practising in the day is so much easier!\" by dumbledad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

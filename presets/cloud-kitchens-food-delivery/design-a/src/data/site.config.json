@@ -1,0 +1,129 @@
+{
+  "presetId": "005-a",
+  "presetName": "Cloud kitchens and food delivery — Signature Editorial",
+  "categoryId": "005",
+  "categoryName": "Cloud kitchens and food delivery",
+  "categorySlug": "cloud-kitchens-food-delivery",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Crate & Kettle Kitchens",
+  "tagline": "Crate & Kettle Kitchens — Signature Cloud kitchens & Curated Craft",
+  "description": "Crate & Kettle Kitchens delivers trusted cloud kitchens and food delivery backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Crate & Kettle Kitchens",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cloud.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Protein Teriyaki Bowl",
+      "subtitle": "Jasmine rice, charred greens, sesame glaze",
+      "priceOrMeta": "₹290",
+      "category": "Bowls"
+    },
+    {
+      "title": "Classic Butter Chicken Box",
+      "subtitle": "Includes jeera rice, 2 naans & mint chutney",
+      "priceOrMeta": "₹340",
+      "category": "Combo Boxes"
+    },
+    {
+      "title": "Mediterranean Falafel Salad",
+      "subtitle": "Hummus, roasted chickpeas, tahini dressing",
+      "priceOrMeta": "₹270",
+      "category": "Healthy"
+    },
+    {
+      "title": "Midnight Biryani Pack",
+      "subtitle": "Slow-dum aromatic basmati with raita",
+      "priceOrMeta": "₹310",
+      "category": "Specials"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cloud-kitchens-food-delivery-her-a.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"healthy breakfast aftermath\" by Etwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cloud-kitchens-food-delivery-abo-a.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"La soupe de légumes aux graines germées et flocons d'avoine\" by fred_v is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cloud-kitchens-food-delivery-sho-a.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Ingredients for chermoula\" by Ruth and Dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/cloud-kitchens-food-delivery-ite-a.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Bento #287: Ugly breakfast sandwich\" by goblinbox_(queen_of_ad_hoc_bento) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/cloud-kitchens-food-delivery-ite-a.webp",
+      "alt": "Cloud kitchens and food delivery - Cloud kitchens and food delivery (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Multi Grain Hoops\" by Christian Cable is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

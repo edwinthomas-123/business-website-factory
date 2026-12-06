@@ -1,0 +1,132 @@
+{
+  "presetId": "041-b",
+  "presetName": "Eye clinics and optical shops — Modern Studio",
+  "categoryId": "041",
+  "categoryName": "Eye clinics and optical shops",
+  "categorySlug": "eye-clinics-optical-shops",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#14B8A6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "FrameCraft Optometry",
+  "tagline": "Modern Eye clinics Built for Speed, Clarity & Trust",
+  "description": "FrameCraft Optometry delivers trusted eye clinics and optical shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FrameCraft Optometry",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@eye.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Computerized Vision Exam",
+      "subtitle": "Autorefractor screening, retinal check & IOP test",
+      "priceOrMeta": "30 Mins",
+      "category": "Optometry"
+    },
+    {
+      "title": "Blue-Cut & Progressive Lenses",
+      "subtitle": "German anti-reflective & photochromic optics",
+      "priceOrMeta": "From ₹1,800",
+      "category": "Lenses"
+    },
+    {
+      "title": "Designer Titanium Frames",
+      "subtitle": "Featherlight hypoallergenic frames with 1-yr care",
+      "priceOrMeta": "From ₹2,900",
+      "category": "Eyewear"
+    },
+    {
+      "title": "Contact Lens Fitting",
+      "subtitle": "Daily, monthly & toric trial fitting sessions",
+      "priceOrMeta": "Consultation",
+      "category": "Contacts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/eye-clinics-optical-shops-hero-b.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"eye exam (no. 2)\" by noir imp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/eye-clinics-optical-shops-about-b.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"NASA's Webb Telescope Components Meet ’Big Red’\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/eye-clinics-optical-shops-showca-b.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"HMS Diamond\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/eye-clinics-optical-shops-item-1-b.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Thanks for the Memories\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/eye-clinics-optical-shops-item-2-b.webp",
+      "alt": "Eye clinics and optical shops - Eye clinics and optical shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lockheed A-11 w/ DS-21 drone, Boeing 737-300 #1\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

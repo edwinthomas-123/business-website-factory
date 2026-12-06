@@ -1,0 +1,129 @@
+{
+  "presetId": "077-a",
+  "presetName": "Food processing units — Signature Editorial",
+  "categoryId": "077",
+  "categoryName": "Food processing units",
+  "categorySlug": "food-processing-units",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "FreshLock Food Processing",
+  "tagline": "FreshLock Food Processing — Signature Food processing units & Curated Craft",
+  "description": "FreshLock Food Processing delivers trusted food processing units backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FreshLock Food Processing",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@food.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Retort & Ready-to-Eat Line",
+      "subtitle": "18-month ambient shelf-life without preservatives",
+      "priceOrMeta": "HACCP & ISO 22000",
+      "category": "Retort"
+    },
+    {
+      "title": "IQF Frozen Fruits & Veg",
+      "subtitle": "Individual quick freezing preserving natural nutrients",
+      "priceOrMeta": "Cold Storage",
+      "category": "Frozen"
+    },
+    {
+      "title": "Beverage Bottling & Canning",
+      "subtitle": "Automated aseptic PET & aluminum can lines",
+      "priceOrMeta": "10,000 BPH",
+      "category": "Beverages"
+    },
+    {
+      "title": "Dehydration & Spray Drying",
+      "subtitle": "Fruit powders, spices & instant mixes",
+      "priceOrMeta": "Bulk / Retail",
+      "category": "Ingredients"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/food-processing-units-hero-a.webp",
+      "alt": "Food processing units - Food processing units (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Plaque from American Society for Metals awarded to James A. Parsons Jr.\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/food-processing-units-about-a.webp",
+      "alt": "Food processing units - Food processing units (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Certificate of Engineering from State of Tennessee awarded to James A. Parsons\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/food-processing-units-showcase-a.webp",
+      "alt": "Food processing units - Food processing units (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Diploma from Rensselaer Polytechnic Institute awarded to James A. Parsons Jr.\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/food-processing-units-item-1-a.webp",
+      "alt": "Food processing units - Food processing units (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Photograph of James A. Parsons Jr. at age 8\" by Unidentified is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/food-processing-units-item-2-a.webp",
+      "alt": "Food processing units - Food processing units (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Honorary Degree from Wilberforce University awarded to James A. Parsons Jr.\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

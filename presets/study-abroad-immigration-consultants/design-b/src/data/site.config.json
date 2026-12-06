@@ -1,0 +1,130 @@
+{
+  "presetId": "050-b",
+  "presetName": "Study abroad and immigration consultants — Modern Studio",
+  "categoryId": "050",
+  "categoryName": "Study abroad and immigration consultants",
+  "categorySlug": "study-abroad-immigration-consultants",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Meridian Study Advisors",
+  "tagline": "Modern Study abroad Built for Speed, Clarity & Trust",
+  "description": "Meridian Study Advisors delivers trusted study abroad and immigration consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Meridian Study Advisors",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@study.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "University Shortlisting",
+      "subtitle": "Profile evaluation for UK, Germany, Canada & Australia",
+      "priceOrMeta": "Free Initial Call",
+      "category": "Admissions"
+    },
+    {
+      "title": "SOP & Scholarship Guidance",
+      "subtitle": "Editorial review for statements & funding grants",
+      "priceOrMeta": "Included",
+      "category": "Applications"
+    },
+    {
+      "title": "Visa Documentation Audit",
+      "subtitle": "Financial checklist & mock embassy interviews",
+      "priceOrMeta": "End-to-End",
+      "category": "Visa Desk"
+    },
+    {
+      "title": "Pre-Departure Briefing",
+      "subtitle": "Accommodation, forex & health cover orientation",
+      "priceOrMeta": "Student Support",
+      "category": "Onboarding"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/study-abroad-immigration-consult-b.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"London University Library\" by lukask is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/study-abroad-immigration-consult-b.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"SIR JAMES KNOTT ROOM\" by summonedbyfells is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/study-abroad-immigration-consult-b.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Library, Middlesex University\" by stevecadman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/study-abroad-immigration-consult-b.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"n187_w1150\" by BioDivLibrary is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/study-abroad-immigration-consult-b.webp",
+      "alt": "Study abroad and immigration consultants - Study abroad and immigration consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"n71_w1150\" by BioDivLibrary is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

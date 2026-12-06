@@ -1,0 +1,130 @@
+{
+  "presetId": "096-b",
+  "presetName": "Swimming pools and clubs — Modern Studio",
+  "categoryId": "096",
+  "categoryName": "Swimming pools and clubs",
+  "categorySlug": "swimming-pools-clubs",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "LapLane Swim Academy",
+  "tagline": "Modern Swimming pools Built for Speed, Clarity & Trust",
+  "description": "LapLane Swim Academy delivers trusted swimming pools and clubs backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LapLane Swim Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@swimming.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "25m Temperature-Controlled Pool",
+      "subtitle": "Ozone-filtered lanes with lifeguards on duty",
+      "priceOrMeta": "₹2,200 / mo",
+      "category": "Lap Swim"
+    },
+    {
+      "title": "Learn-to-Swim (Kids & Adults)",
+      "subtitle": "15-day water confidence & stroke mastery",
+      "priceOrMeta": "₹3,500",
+      "category": "Coaching"
+    },
+    {
+      "title": "Competitive Swim Squad",
+      "subtitle": "Video stroke analysis & endurance sets",
+      "priceOrMeta": "Morning / Eve",
+      "category": "Squad"
+    },
+    {
+      "title": "Aqua Aerobics",
+      "subtitle": "Low-impact joint-friendly water fitness",
+      "priceOrMeta": "Tue / Thu / Sat",
+      "category": "Fitness"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/swimming-pools-clubs-hero-b.webp",
+      "alt": "Swimming pools and clubs - Swimming pools and clubs (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"CN-Peking-Swimming Center 2008-457-26.09.06\" by angus_mac_123 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/swimming-pools-clubs-about-b.webp",
+      "alt": "Swimming pools and clubs - Swimming pools and clubs (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"CN-Peking-Swimming Center 2008-442-26.09.06\" by angus_mac_123 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/swimming-pools-clubs-showcase-b.webp",
+      "alt": "Swimming pools and clubs - Swimming pools and clubs (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Athens, Greece\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/swimming-pools-clubs-item-1-b.webp",
+      "alt": "Swimming pools and clubs - Swimming pools and clubs (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The Beijing National Aquatics Center (Water Cube)\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/swimming-pools-clubs-item-2-b.webp",
+      "alt": "Swimming pools and clubs - Swimming pools and clubs (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"DSC31075, Darioush Winery, Napa Valley, California, USA\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

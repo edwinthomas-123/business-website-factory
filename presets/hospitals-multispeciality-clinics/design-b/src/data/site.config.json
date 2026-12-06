@@ -1,0 +1,132 @@
+{
+  "presetId": "037-b",
+  "presetName": "Hospitals and multispeciality clinics — Modern Studio",
+  "categoryId": "037",
+  "categoryName": "Hospitals and multispeciality clinics",
+  "categorySlug": "hospitals-multispeciality-clinics",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#14B8A6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0F9FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "NovaMed Health Centre",
+  "tagline": "Modern Hospitals Built for Speed, Clarity & Trust",
+  "description": "NovaMed Health Centre delivers trusted hospitals and multispeciality clinics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "NovaMed Health Centre",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@hospitals.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "24/7 Emergency & Trauma",
+      "subtitle": "Rapid triage unit with ambulance & ICU support",
+      "priceOrMeta": "24 Hours Open",
+      "category": "Emergency"
+    },
+    {
+      "title": "General Medicine & Pediatrics",
+      "subtitle": "Outpatient consultations & preventive screenings",
+      "priceOrMeta": "Mon–Sat 8am–8pm",
+      "category": "Outpatient"
+    },
+    {
+      "title": "Cardiology & Orthopedics",
+      "subtitle": "Specialist outpatient clinics & diagnostic support",
+      "priceOrMeta": "By Appointment",
+      "category": "Specialities"
+    },
+    {
+      "title": "Preventive Health Checkups",
+      "subtitle": "Comprehensive annual wellness & blood panels",
+      "priceOrMeta": "Morning Fasting",
+      "category": "Diagnostics"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/hospitals-multispeciality-clinic-b.webp",
+      "alt": "Hospitals and multispeciality clinics - Hospitals and multispeciality clinics (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Charing Cross Gender Identity Clinic 31026 - Surgical Consultation Room\" by tedeytan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/hospitals-multispeciality-clinic-b.webp",
+      "alt": "Hospitals and multispeciality clinics - Hospitals and multispeciality clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Waiting Room by Shieko Reto\" by Jnzl's Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hospitals-multispeciality-clinic-b.webp",
+      "alt": "Hospitals and multispeciality clinics - Hospitals and multispeciality clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Riverside County search and rescue command unit\" by bossco is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/hospitals-multispeciality-clinic-b.webp",
+      "alt": "Hospitals and multispeciality clinics - Hospitals and multispeciality clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Waiting Room by Shieko Reto\" by Jnzl's Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hospitals-multispeciality-clinic-b.webp",
+      "alt": "Hospitals and multispeciality clinics - Hospitals and multispeciality clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Waiting Room by Shieko Reto\" by Jnzl's Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

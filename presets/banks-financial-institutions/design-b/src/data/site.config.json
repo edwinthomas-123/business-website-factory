@@ -1,0 +1,132 @@
+{
+  "presetId": "108-b",
+  "presetName": "Banks and financial institutions — Modern Studio",
+  "categoryId": "108",
+  "categoryName": "Banks and financial institutions",
+  "categorySlug": "banks-financial-institutions",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Meridian Trust Banking",
+  "tagline": "Modern Banks Built for Speed, Clarity & Trust",
+  "description": "Meridian Trust Banking delivers trusted banks and financial institutions backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Meridian Trust Banking",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@banks.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Term & Recurring Deposits",
+      "subtitle": "Informational overview of fixed-tenure savings products",
+      "priceOrMeta": "Regulated Disclosures",
+      "category": "Savings"
+    },
+    {
+      "title": "MSME Working Capital Info",
+      "subtitle": "Overview of collateral & cashflow credit lines",
+      "priceOrMeta": "Branch Enquiry",
+      "category": "Business"
+    },
+    {
+      "title": "Locker & Safe Custody",
+      "subtitle": "Branch availability & KYC onboarding requirements",
+      "priceOrMeta": "In-Branch Only",
+      "category": "Services"
+    },
+    {
+      "title": "Authorized Portal Links",
+      "subtitle": "Direct official links for internet banking (no login here)",
+      "priceOrMeta": "External Portal",
+      "category": "Digital"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/banks-financial-institutions-her-b.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Businesswoman using tablet\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/banks-financial-institutions-abo-b.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Businesswoman using tablet\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/banks-financial-institutions-sho-b.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Businesswoman using tablet\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/banks-financial-institutions-ite-b.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Blockchain application with dollars\" by rkztcxab30 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/banks-financial-institutions-ite-b.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Businesswoman using tablet\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

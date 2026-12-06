@@ -1,0 +1,130 @@
+{
+  "presetId": "103-b",
+  "presetName": "Childcare and daycare centres — Modern Studio",
+  "categoryId": "103",
+  "categoryName": "Childcare and daycare centres",
+  "categorySlug": "childcare-daycare-centres",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "BrightSprout Daycare",
+  "tagline": "Modern Childcare Built for Speed, Clarity & Trust",
+  "description": "BrightSprout Daycare delivers trusted childcare and daycare centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BrightSprout Daycare",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@childcare.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Infant & Toddler Care (6m–2y)",
+      "subtitle": "1:3 caregiver ratio, nap room & freshly cooked meals",
+      "priceOrMeta": "8am–7pm",
+      "category": "Daycare"
+    },
+    {
+      "title": "Montessori Preschool (2–5y)",
+      "subtitle": "Sensory phonics, numeracy & nature garden play",
+      "priceOrMeta": "Morning / Full",
+      "category": "Preschool"
+    },
+    {
+      "title": "After-School Homework Club",
+      "subtitle": "Safe pickup, warm snacks & creative STEM crafts",
+      "priceOrMeta": "3pm–7pm",
+      "category": "After-School"
+    },
+    {
+      "title": "Live Parent Check-In Updates",
+      "subtitle": "CCTV-secured campus & daily meal/nap reports",
+      "priceOrMeta": "Included",
+      "category": "Safety"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/childcare-daycare-centres-hero-b.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Kate reads to the children for the Big Steps Childcare Campaign\" by Senator Kate Lundy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/childcare-daycare-centres-about-b.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tzu Chi Foundation Facade, Hualien\" by williamcho is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/childcare-daycare-centres-showca-b.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tzu Chi Foundation in Hualien\" by williamcho is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/childcare-daycare-centres-item-1-b.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Clark Howard, SDF and community partners help Georgia's foster children\" by Georgia National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/childcare-daycare-centres-item-2-b.webp",
+      "alt": "Childcare and daycare centres - Childcare and daycare centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"From Seeds to Shrubs: Missoula Employees Plant the Future\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

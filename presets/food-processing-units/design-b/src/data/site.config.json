@@ -1,0 +1,130 @@
+{
+  "presetId": "077-b",
+  "presetName": "Food processing units — Modern Studio",
+  "categoryId": "077",
+  "categoryName": "Food processing units",
+  "categorySlug": "food-processing-units",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#D97706",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFBEB",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "NutriLine Co-Packers",
+  "tagline": "Modern Food processing units Built for Speed, Clarity & Trust",
+  "description": "NutriLine Co-Packers delivers trusted food processing units backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "NutriLine Co-Packers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@food.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Retort & Ready-to-Eat Line",
+      "subtitle": "18-month ambient shelf-life without preservatives",
+      "priceOrMeta": "HACCP & ISO 22000",
+      "category": "Retort"
+    },
+    {
+      "title": "IQF Frozen Fruits & Veg",
+      "subtitle": "Individual quick freezing preserving natural nutrients",
+      "priceOrMeta": "Cold Storage",
+      "category": "Frozen"
+    },
+    {
+      "title": "Beverage Bottling & Canning",
+      "subtitle": "Automated aseptic PET & aluminum can lines",
+      "priceOrMeta": "10,000 BPH",
+      "category": "Beverages"
+    },
+    {
+      "title": "Dehydration & Spray Drying",
+      "subtitle": "Fruit powders, spices & instant mixes",
+      "priceOrMeta": "Bulk / Retail",
+      "category": "Ingredients"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/food-processing-units-hero-b.webp",
+      "alt": "Food processing units - Food processing units (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Manufacturing (1960)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/food-processing-units-about-b.webp",
+      "alt": "Food processing units - Food processing units (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Nepean Co op Dairy\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/food-processing-units-showcase-b.webp",
+      "alt": "Food processing units - Food processing units (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Livestock (1960)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/food-processing-units-item-1-b.webp",
+      "alt": "Food processing units - Food processing units (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mahoning Commons, Youngstown, Ohio -- 'Welcome'\" by Jack W. Pearce is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/food-processing-units-item-2-b.webp",
+      "alt": "Food processing units - Food processing units (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"“Ain’t that America, home of the free, yeah 🇺🇸 Little pink houses for you and me” ⛪️ ❄️ ⛅️ 💀 🔫 👰 🌅 🚗 💃\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

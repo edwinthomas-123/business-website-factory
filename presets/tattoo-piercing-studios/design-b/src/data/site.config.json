@@ -1,0 +1,130 @@
+{
+  "presetId": "065-b",
+  "presetName": "Tattoo and piercing studios — Modern Studio",
+  "categoryId": "065",
+  "categoryName": "Tattoo and piercing studios",
+  "categorySlug": "tattoo-piercing-studios",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#DB2777",
+    "secondary": "#1F2937",
+    "accent": "#8B5CF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Obsidian Needle Studio",
+  "tagline": "Modern Tattoo Built for Speed, Clarity & Trust",
+  "description": "Obsidian Needle Studio delivers trusted tattoo and piercing studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Obsidian Needle Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tattoo.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Fine-Line & Realism",
+      "subtitle": "Single-use sterile cartridges & vegan EU inks",
+      "priceOrMeta": "From ₹2,500",
+      "category": "Tattoos"
+    },
+    {
+      "title": "Full / Half Sleeve Concepts",
+      "subtitle": "1-on-1 digital stencil design & multi-session plan",
+      "priceOrMeta": "Hourly / Session",
+      "category": "Custom"
+    },
+    {
+      "title": "Titanium Ear & Body Piercing",
+      "subtitle": "Implant-grade ASTM F-136 needle piercing",
+      "priceOrMeta": "From ₹900",
+      "category": "Piercing"
+    },
+    {
+      "title": "Cover-Up & Scar Camouflage",
+      "subtitle": "Bespoke re-design consultation",
+      "priceOrMeta": "Consultation",
+      "category": "Specialty"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tattoo-piercing-studios-hero-b.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Hotel Reno @Spiderhouse Cafe\" by cpgmattr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tattoo-piercing-studios-about-b.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"My studio\" by Mauro Cateb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tattoo-piercing-studios-showcase-b.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Stockings foot tattoo Beautiful feet\" by sisiwa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/tattoo-piercing-studios-item-1-b.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Stockings foot tattoo Beautiful feet\" by sisiwa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/tattoo-piercing-studios-item-2-b.webp",
+      "alt": "Tattoo and piercing studios - Tattoo and piercing studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Stockings foot tattoo Beautiful feet\" by sisiwa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

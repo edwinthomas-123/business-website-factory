@@ -1,0 +1,132 @@
+{
+  "presetId": "044-b",
+  "presetName": "Ayurveda and wellness centres — Modern Studio",
+  "categoryId": "044",
+  "categoryName": "Ayurveda and wellness centres",
+  "categorySlug": "ayurveda-wellness-centres",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#10B981",
+    "secondary": "#064E3B",
+    "accent": "#0EA5E9",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Kottakkal Wellness House",
+  "tagline": "Modern Ayurveda Built for Speed, Clarity & Trust",
+  "description": "Kottakkal Wellness House delivers trusted ayurveda and wellness centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kottakkal Wellness House",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@ayurveda.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Abhyanga & Swedana",
+      "subtitle": "Warm medicated herbal oil synchronization therapy",
+      "priceOrMeta": "60 Mins",
+      "category": "Therapies"
+    },
+    {
+      "title": "Shirodhara Stress Relief",
+      "subtitle": "Continuous warm oil stream for deep calm & sleep",
+      "priceOrMeta": "45 Mins",
+      "category": "Relaxation"
+    },
+    {
+      "title": "Panchakarma Detox (7–14D)",
+      "subtitle": "Physician-guided traditional cleansing regimen",
+      "priceOrMeta": "Residential / OPD",
+      "category": "Programs"
+    },
+    {
+      "title": "Prakriti Lifestyle Consult",
+      "subtitle": "Dosha evaluation with seasonal diet guidance",
+      "priceOrMeta": "40 Mins",
+      "category": "Consultation"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/ayurveda-wellness-centres-hero-b.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The statue of Aristotle near the entrance, The School of Aristotle (The Lyceum)\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/ayurveda-wellness-centres-about-b.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The statue of Aristotle near the entrance, The School of Aristotle (The Lyceum)\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/ayurveda-wellness-centres-showca-b.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The School of Aristotle (The Lyceum)\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/ayurveda-wellness-centres-item-1-b.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The School of Aristotle (The Lyceum)\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/ayurveda-wellness-centres-item-2-b.webp",
+      "alt": "Ayurveda and wellness centres - Ayurveda and wellness centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Abbey of Loreto #6\" by Chiara Marra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

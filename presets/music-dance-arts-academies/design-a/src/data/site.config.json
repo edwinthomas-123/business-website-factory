@@ -1,0 +1,129 @@
+{
+  "presetId": "052-a",
+  "presetName": "Music, dance and arts academies — Signature Editorial",
+  "categoryId": "052",
+  "categoryName": "Music, dance and arts academies",
+  "categorySlug": "music-dance-arts-academies",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#312E81",
+    "secondary": "#1E1B4B",
+    "accent": "#D97706",
+    "surface": "#FCFBF7",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Kalakshetra Arts Conservatory",
+  "tagline": "Kalakshetra Arts Conservatory — Signature Music, dance & Curated Craft",
+  "description": "Kalakshetra Arts Conservatory delivers trusted music, dance and arts academies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kalakshetra Arts Conservatory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@music.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Classical & Contemporary Dance",
+      "subtitle": "Bharatanatyam, Kathak & modern choreography",
+      "priceOrMeta": "Tue/Thu/Sat",
+      "category": "Dance"
+    },
+    {
+      "title": "Piano, Guitar & Vocals",
+      "subtitle": "Trinity-graded music theory & ensemble recitals",
+      "priceOrMeta": "Mon–Sat",
+      "category": "Music"
+    },
+    {
+      "title": "Fine Arts & Watercolor",
+      "subtitle": "Sketching, portraiture & acrylic composition",
+      "priceOrMeta": "Weekend Batches",
+      "category": "Visual Arts"
+    },
+    {
+      "title": "Annual Stage Showcase",
+      "subtitle": "Professional theater performance for all students",
+      "priceOrMeta": "Every December",
+      "category": "Events"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/music-dance-arts-academies-hero-a.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"bass guitar\" by jadepalmer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-dance-arts-academies-about-a.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"disposition\" by Francesca Dioni *Aemaeth* is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/music-dance-arts-academies-showc-a.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"{5-365} everything has rhythm. everything dances.\" by Dee'lite is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-dance-arts-academies-item--a.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Guitar pickup P100\" by keith ellwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/music-dance-arts-academies-item--a.webp",
+      "alt": "Music, dance and arts academies - Music, dance and arts academies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Ibanez shark tooth\" by wstryder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

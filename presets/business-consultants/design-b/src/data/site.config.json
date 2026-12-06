@@ -1,0 +1,130 @@
+{
+  "presetId": "030-b",
+  "presetName": "Business consultants — Modern Studio",
+  "categoryId": "030",
+  "categoryName": "Business consultants",
+  "categorySlug": "business-consultants",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0EA5E9",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Catalyst Ops Advisory",
+  "tagline": "Modern Business consultants Built for Speed, Clarity & Trust",
+  "description": "Catalyst Ops Advisory delivers trusted business consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Catalyst Ops Advisory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@business.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Go-To-Market Blueprint",
+      "subtitle": "Market sizing, pricing strategy & channel roadmap",
+      "priceOrMeta": "6-Week Sprint",
+      "category": "Strategy"
+    },
+    {
+      "title": "Operations & SOP Excellence",
+      "subtitle": "Lean process mapping & KPI governance",
+      "priceOrMeta": "8-Week Engagement",
+      "category": "Operations"
+    },
+    {
+      "title": "Franchise Expansion Advisory",
+      "subtitle": "Unit economics, legal kit & partner onboarding",
+      "priceOrMeta": "Custom Scope",
+      "category": "Growth"
+    },
+    {
+      "title": "Investor Pitch & Valuation",
+      "subtitle": "Financial model, deck narrative & data room",
+      "priceOrMeta": "4-Week Sprint",
+      "category": "Fundraising"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/business-consultants-hero-b.webp",
+      "alt": "Business consultants - Business consultants (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Group of diverse people having a business meeting\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/business-consultants-about-b.webp",
+      "alt": "Business consultants - Business consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Diverse people working at an office\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/business-consultants-showcase-b.webp",
+      "alt": "Business consultants - Business consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Japanese woman in a business meeting\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/business-consultants-item-1-b.webp",
+      "alt": "Business consultants - Business consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Group of diverse people having a business meeting\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/business-consultants-item-2-b.webp",
+      "alt": "Business consultants - Business consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Startup Business People Working on Laptop\" by Rawpixel Ltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

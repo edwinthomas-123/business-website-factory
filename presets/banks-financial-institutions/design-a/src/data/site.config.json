@@ -1,0 +1,131 @@
+{
+  "presetId": "108-a",
+  "presetName": "Banks and financial institutions — Signature Editorial",
+  "categoryId": "108",
+  "categoryName": "Banks and financial institutions",
+  "categorySlug": "banks-financial-institutions",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#0369A1",
+    "surface": "#FAFBF9",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Apex Cooperative Financial",
+  "tagline": "Apex Cooperative Financial — Signature Banks & Curated Craft",
+  "description": "Apex Cooperative Financial delivers trusted banks and financial institutions backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Apex Cooperative Financial",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@banks.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Term & Recurring Deposits",
+      "subtitle": "Informational overview of fixed-tenure savings products",
+      "priceOrMeta": "Regulated Disclosures",
+      "category": "Savings"
+    },
+    {
+      "title": "MSME Working Capital Info",
+      "subtitle": "Overview of collateral & cashflow credit lines",
+      "priceOrMeta": "Branch Enquiry",
+      "category": "Business"
+    },
+    {
+      "title": "Locker & Safe Custody",
+      "subtitle": "Branch availability & KYC onboarding requirements",
+      "priceOrMeta": "In-Branch Only",
+      "category": "Services"
+    },
+    {
+      "title": "Authorized Portal Links",
+      "subtitle": "Direct official links for internet banking (no login here)",
+      "priceOrMeta": "External Portal",
+      "category": "Digital"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/banks-financial-institutions-her-a.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Midland Bank, City of London\" by stevecadman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/banks-financial-institutions-abo-a.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Yenching Palace\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/banks-financial-institutions-sho-a.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"arne jacobsen, national bank, copenhagen, 1961-1978.\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/banks-financial-institutions-ite-a.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Financial District Classical Building Reflection Distortion, San Francisco, California, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/banks-financial-institutions-ite-a.webp",
+      "alt": "Banks and financial institutions - Banks and financial institutions (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"New York Architecture\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "066-a",
+  "presetName": "Laundry and dry cleaning — Signature Editorial",
+  "categoryId": "066",
+  "categoryName": "Laundry and dry cleaning",
+  "categorySlug": "laundry-dry-cleaning",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#3B2F2F",
+    "secondary": "#241B1B",
+    "accent": "#D4A373",
+    "surface": "#FAF7F5",
+    "surfaceAlt": "#F1EAE4",
+    "ink": "#1E1616",
+    "inkMuted": "#5C4E4E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "CrispPress Garment Care",
+  "tagline": "CrispPress Garment Care — Signature Laundry & Curated Craft",
+  "description": "CrispPress Garment Care delivers trusted laundry and dry cleaning backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CrispPress Garment Care",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@laundry.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Wash & Steam Fold (Per Kg)",
+      "subtitle": "Hypoallergenic detergent & soft-water rinse",
+      "priceOrMeta": "₹79 / kg",
+      "category": "Daily Laundry"
+    },
+    {
+      "title": "Hydrocarbon Silk Dry Clean",
+      "subtitle": "Zero-shrinkage solvent care for sarees & suits",
+      "priceOrMeta": "From ₹220 / pc",
+      "category": "Dry Clean"
+    },
+    {
+      "title": "Sneaker & Leather Spa",
+      "subtitle": "Deep suede/mesh restoration & odor shield",
+      "priceOrMeta": "₹399 / pair",
+      "category": "Footwear Care"
+    },
+    {
+      "title": "24-Hr Doorstep Pickup",
+      "subtitle": "Free pickup & delivery within 5 km radius",
+      "priceOrMeta": "Free > ₹300",
+      "category": "Delivery"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/laundry-dry-cleaning-hero-a.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"How to fold a towel\" by Kim Siever is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/laundry-dry-cleaning-about-a.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"How to fold a towel\" by Kim Siever is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/laundry-dry-cleaning-showcase-a.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"How to fold a towel\" by Kim Siever is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/laundry-dry-cleaning-item-1-a.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"How to fold a towel\" by Kim Siever is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/laundry-dry-cleaning-item-2-a.webp",
+      "alt": "Laundry and dry cleaning - Laundry and dry cleaning (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"How to fold a towel\" by Kim Siever is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

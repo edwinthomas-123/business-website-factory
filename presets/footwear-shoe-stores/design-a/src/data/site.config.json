@@ -1,0 +1,129 @@
+{
+  "presetId": "014-a",
+  "presetName": "Footwear and shoe stores — Signature Editorial",
+  "categoryId": "014",
+  "categoryName": "Footwear and shoe stores",
+  "categorySlug": "footwear-shoe-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#4A2C2A",
+    "secondary": "#2E1A19",
+    "accent": "#C28E5C",
+    "surface": "#FDFBF9",
+    "surfaceAlt": "#F4ECE6",
+    "ink": "#1E1514",
+    "inkMuted": "#635351",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Cordwainer Heritage Shoes",
+  "tagline": "Cordwainer Heritage Shoes — Signature Footwear & Curated Craft",
+  "description": "Cordwainer Heritage Shoes delivers trusted footwear and shoe stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Cordwainer Heritage Shoes",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@footwear.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Goodyear Welted Oxford",
+      "subtitle": "Full-grain Italian calfskin with leather sole",
+      "priceOrMeta": "₹6,900",
+      "category": "Formal"
+    },
+    {
+      "title": "AeroMesh Marathon Runner",
+      "subtitle": "Dual-density nitrogen midsole, 210g weight",
+      "priceOrMeta": "₹4,490",
+      "category": "Sports"
+    },
+    {
+      "title": "Suede Penny Loafer",
+      "subtitle": "Hand-stitched moccasin construction in tan",
+      "priceOrMeta": "₹5,200",
+      "category": "Casual"
+    },
+    {
+      "title": "All-Weather Chelsea Boot",
+      "subtitle": "Water-resistant nubuck with Vibram lug sole",
+      "priceOrMeta": "₹7,400",
+      "category": "Boots"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/footwear-shoe-stores-hero-a.webp",
+      "alt": "Footwear and shoe stores - Footwear and shoe stores (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Romano Martegani Shoes\" by Menswear Market is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/footwear-shoe-stores-about-a.webp",
+      "alt": "Footwear and shoe stores - Footwear and shoe stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Anna #271\" by The Urban Scot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/footwear-shoe-stores-showcase-a.webp",
+      "alt": "Footwear and shoe stores - Footwear and shoe stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Oxford ..High Street entrance to the covered market ...\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/footwear-shoe-stores-item-1-a.webp",
+      "alt": "Footwear and shoe stores - Footwear and shoe stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Magnanni\" by Menswear Market is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/footwear-shoe-stores-item-2-a.webp",
+      "alt": "Footwear and shoe stores - Footwear and shoe stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Brogues!\" by pretendtious is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

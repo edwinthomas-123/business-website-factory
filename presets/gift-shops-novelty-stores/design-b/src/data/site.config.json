@@ -1,0 +1,130 @@
+{
+  "presetId": "024-b",
+  "presetName": "Gift shops and novelty stores — Modern Studio",
+  "categoryId": "024",
+  "categoryName": "Gift shops and novelty stores",
+  "categorySlug": "gift-shops-novelty-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#059669",
+    "secondary": "#09090B",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Whimsy Wonder Gifts",
+  "tagline": "Modern Gift shops Built for Speed, Clarity & Trust",
+  "description": "Whimsy Wonder Gifts delivers trusted gift shops and novelty stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Whimsy Wonder Gifts",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@gift.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Botanical Soy Candle Trio",
+      "subtitle": "Lavender, cedarwood & bergamot hand-poured jars",
+      "priceOrMeta": "₹1,290",
+      "category": "Home Fragrance"
+    },
+    {
+      "title": "Custom Engraved Brass Compass",
+      "subtitle": "Presented in velvet-lined rosewood box",
+      "priceOrMeta": "₹1,650",
+      "category": "Keepsakes"
+    },
+    {
+      "title": "Festive Corporate Gift Box",
+      "subtitle": "Insulated tumbler, gourmet nuts & diary",
+      "priceOrMeta": "₹1,950",
+      "category": "Corporate Gifts"
+    },
+    {
+      "title": "Hand-Painted Ceramic Planter",
+      "subtitle": "Indoor succulent with artisanal glazed pot",
+      "priceOrMeta": "₹750",
+      "category": "Decor"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/gift-shops-novelty-stores-hero-b.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Gift Shop: Harry Potter Tour Warner Bros Studios Leavesden London\" by Tips For Travellers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gift-shops-novelty-stores-about-b.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Runway of Love Patrick Kelly Philadelphia Museum of Art ( 162)\" by rverc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gift-shops-novelty-stores-showca-b.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Arlington Resort Hotel & Spa, as Seen from Hot Springs Mountain Tower, Hot Springs National Park, Arkansas.\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/gift-shops-novelty-stores-item-1-b.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"📮 Windows... Letting the light shine through... HFF\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/gift-shops-novelty-stores-item-2-b.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Florida Tour, August 2006\" by If you didn't film it, it didn't happen! is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

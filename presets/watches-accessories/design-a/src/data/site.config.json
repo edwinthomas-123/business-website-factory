@@ -1,0 +1,129 @@
+{
+  "presetId": "016-a",
+  "presetName": "Watches and accessories — Signature Editorial",
+  "categoryId": "016",
+  "categoryName": "Watches and accessories",
+  "categorySlug": "watches-accessories",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#4A2C2A",
+    "secondary": "#2E1A19",
+    "accent": "#C28E5C",
+    "surface": "#FDFBF9",
+    "surfaceAlt": "#F4ECE6",
+    "ink": "#1E1514",
+    "inkMuted": "#635351",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Chronos Horology House",
+  "tagline": "Chronos Horology House — Signature Watches & Curated Craft",
+  "description": "Chronos Horology House delivers trusted watches and accessories backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Chronos Horology House",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@watches.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Automatic Sapphire Diver",
+      "subtitle": "200m water resistance, Japanese NH35 movement",
+      "priceOrMeta": "₹28,500",
+      "category": "Automatic"
+    },
+    {
+      "title": "Slim Dress Chronograph",
+      "subtitle": "39mm brushed steel case with Italian leather strap",
+      "priceOrMeta": "₹16,900",
+      "category": "Chronograph"
+    },
+    {
+      "title": "Full-Grain Card Wallet",
+      "subtitle": "RFID-shielded vegetable-tanned leather",
+      "priceOrMeta": "₹2,400",
+      "category": "Leather"
+    },
+    {
+      "title": "Polarized Acetate Shades",
+      "subtitle": "UV400 CR-39 lenses with spring hinges",
+      "priceOrMeta": "₹3,800",
+      "category": "Eyewear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/watches-accessories-hero-a.webp",
+      "alt": "Watches and accessories - Watches and accessories (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Pocket watch\" by vidalia_11 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/watches-accessories-about-a.webp",
+      "alt": "Watches and accessories - Watches and accessories (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Seiko 5 Automatic Mechanical Watch SNZE30 Face\" by Calgary Reviews is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/watches-accessories-showcase-a.webp",
+      "alt": "Watches and accessories - Watches and accessories (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Wishing Fish Clock, Regent Arcade Shopping Centre, Cheltenham\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/watches-accessories-item-1-a.webp",
+      "alt": "Watches and accessories - Watches and accessories (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Clock Sign Vacheron Constantin,the company that makes the most complicated wristwatches in the world, in Salamanca Madrid, Spain\" by Arjan Richter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/watches-accessories-item-2-a.webp",
+      "alt": "Watches and accessories - Watches and accessories (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Vintage style wrist watch\" by Free Public Domain Illustrations by rawpixel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

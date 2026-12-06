@@ -1,0 +1,130 @@
+{
+  "presetId": "006-b",
+  "presetName": "Catering services — Modern Studio",
+  "categoryId": "006",
+  "categoryName": "Catering services",
+  "categorySlug": "catering-services",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#EA580C",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Platter & Co. Events",
+  "tagline": "Modern Catering services Built for Speed, Clarity & Trust",
+  "description": "Platter & Co. Events delivers trusted catering services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Platter & Co. Events",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@catering.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Executive Corporate Lunch",
+      "subtitle": "3-course buffet with live pasta & grill counter",
+      "priceOrMeta": "₹650 / guest",
+      "category": "Corporate"
+    },
+    {
+      "title": "Royal Wedding Feast",
+      "subtitle": "24-item traditional & fusion banquet service",
+      "priceOrMeta": "₹1,150 / guest",
+      "category": "Weddings"
+    },
+    {
+      "title": "Artisan Cocktail Canapes",
+      "subtitle": "12 passed hors d’oeuvres with mocktail bar",
+      "priceOrMeta": "₹520 / guest",
+      "category": "Social"
+    },
+    {
+      "title": "Live Chaat & Dessert Bar",
+      "subtitle": "Dedicated chefs & custom porcelain service",
+      "priceOrMeta": "₹380 / guest",
+      "category": "Live Stations"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/catering-services-hero-b.webp",
+      "alt": "Catering services - Catering services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "Fungenix (CC BY-SA 3.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/catering-services-about-b.webp",
+      "alt": "Catering services - Catering services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "Eva Rinaldi (CC BY-SA 2.0) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/catering-services-showcase-b.webp",
+      "alt": "Catering services - Catering services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"IMG_1588\" by SodexoUSA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/catering-services-item-1-b.webp",
+      "alt": "Catering services - Catering services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_1720\" by SodexoUSA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/catering-services-item-2-b.webp",
+      "alt": "Catering services - Catering services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_1467\" by SodexoUSA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

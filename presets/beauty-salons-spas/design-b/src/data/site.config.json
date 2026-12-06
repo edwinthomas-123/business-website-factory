@@ -1,0 +1,130 @@
+{
+  "presetId": "062-b",
+  "presetName": "Beauty salons and spas — Modern Studio",
+  "categoryId": "062",
+  "categoryName": "Beauty salons and spas",
+  "categorySlug": "beauty-salons-spas",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#09090B",
+    "secondary": "#18181B",
+    "accent": "#E11D48",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F4F4F5",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "GlowHaus Beauty Bar",
+  "tagline": "Modern Beauty salons Built for Speed, Clarity & Trust",
+  "description": "GlowHaus Beauty Bar delivers trusted beauty salons and spas backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GlowHaus Beauty Bar",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@beauty.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Keratin & Silk Hair Ritual",
+      "subtitle": "Formaldehyde-free smoothing & bond repair treatment",
+      "priceOrMeta": "₹3,900",
+      "category": "Hair Care"
+    },
+    {
+      "title": "HydraGlow Botanical Facial",
+      "subtitle": "Ultrasonic exfoliation & hyaluronic infusion",
+      "priceOrMeta": "₹2,200",
+      "category": "Skin"
+    },
+    {
+      "title": "Aromatherapy Deep Massage",
+      "subtitle": "75-minute Swedish/Balinese full-body relaxation",
+      "priceOrMeta": "₹2,600",
+      "category": "Spa"
+    },
+    {
+      "title": "Gel Nail Extensions & Spa",
+      "subtitle": "Cuticle care, builder gel & hand paraffin",
+      "priceOrMeta": "₹1,450",
+      "category": "Nails"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/beauty-salons-spas-hero-b.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Postcard: Royal Anne Hotel, Kelowna, BC, c.1963\" by blizzy63 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/beauty-salons-spas-about-b.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Verre Parisien\" by Renégat is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/beauty-salons-spas-showcase-b.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"El Expreso de la Robla - seascape\" by Luxury Train Club is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/beauty-salons-spas-item-1-b.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"El Expreso de la Robla - at a station\" by Luxury Train Club is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/beauty-salons-spas-item-2-b.webp",
+      "alt": "Beauty salons and spas - Beauty salons and spas (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"El Expreso de la Robla\" by Luxury Train Club is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

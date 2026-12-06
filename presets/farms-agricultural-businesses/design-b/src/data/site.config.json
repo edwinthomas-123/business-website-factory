@@ -1,0 +1,130 @@
+{
+  "presetId": "111-b",
+  "presetName": "Farms and agricultural businesses — Modern Studio",
+  "categoryId": "111",
+  "categoryName": "Farms and agricultural businesses",
+  "categorySlug": "farms-agricultural-businesses",
+  "groupName": "Agriculture & Aquaculture",
+  "industryFamily": "agriculture",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#15803D",
+    "secondary": "#052E16",
+    "accent": "#EA580C",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "TerraPure Farms",
+  "tagline": "Modern Farms Built for Speed, Clarity & Trust",
+  "description": "TerraPure Farms delivers trusted farms and agricultural businesses backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TerraPure Farms",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@farms.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Wholesale Enquiry",
+  "secondaryCtaLabel": "View Produce",
+  "features": [
+    "Produce & Inventory Catalog",
+    "Seasonal Availability",
+    "Wholesale Enquiry",
+    "Farm Practices Gallery",
+    "Delivery Coverage",
+    "Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Produce & Catalog",
+    "Seasonal Guide",
+    "Wholesale",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Certified Organic Vegetables",
+      "subtitle": "Daily morning harvest for supermarkets & chefs",
+      "priceOrMeta": "Year-Round",
+      "category": "Produce"
+    },
+    {
+      "title": "Estate Pepper & Cardamom",
+      "subtitle": "Sun-dried single-origin spices in 25kg lots",
+      "priceOrMeta": "Nov–Mar Peak",
+      "category": "Spices"
+    },
+    {
+      "title": "Hydroponic Leafy Greens",
+      "subtitle": "Pesticide-free lettuce, basil & microgreens",
+      "priceOrMeta": "Weekly Supply",
+      "category": "Hydroponics"
+    },
+    {
+      "title": "Farm-Gate Bulk Supply",
+      "subtitle": "Direct B2B wholesale crates with cold dispatch",
+      "priceOrMeta": "MOQ 50 Kg",
+      "category": "Wholesale"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/farms-agricultural-businesses-he-b.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Biodome\" by Bob Owen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/farms-agricultural-businesses-ab-b.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"aquaponics\" by nicolas.boullosa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/farms-agricultural-businesses-sh-b.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hydroponic Vegetable\" by aqua.mech is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/farms-agricultural-businesses-it-b.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20130403-OSEC-RBN-5015\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/farms-agricultural-businesses-it-b.webp",
+      "alt": "Farms and agricultural businesses - Farms and agricultural businesses (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Somers Middle School Planting Native Garden\" by Forest Service - Northern Region is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

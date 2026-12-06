@@ -1,0 +1,129 @@
+{
+  "presetId": "002-a",
+  "presetName": "Cafes and coffee shops — Signature Editorial",
+  "categoryId": "002",
+  "categoryName": "Cafes and coffee shops",
+  "categorySlug": "cafes-coffee-shops",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A2F",
+    "secondary": "#14241D",
+    "accent": "#C59B43",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#EFECE4",
+    "ink": "#171C19",
+    "inkMuted": "#525B56",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Roast & Reed Coffee House",
+  "tagline": "Roast & Reed Coffee House — Signature Cafes & Curated Craft",
+  "description": "Roast & Reed Coffee House delivers trusted cafes and coffee shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Roast & Reed Coffee House",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cafes.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Single Origin Pour Over",
+      "subtitle": "Chikmagalur estate medium roast, floral notes",
+      "priceOrMeta": "₹210",
+      "category": "Brew Bar"
+    },
+    {
+      "title": "Velvet Flat White",
+      "subtitle": "Double ristretto with micro-foamed milk",
+      "priceOrMeta": "₹190",
+      "category": "Espresso"
+    },
+    {
+      "title": "Pistachio Croissant",
+      "subtitle": "Twice-baked laminated French butter pastry",
+      "priceOrMeta": "₹220",
+      "category": "Bakery"
+    },
+    {
+      "title": "Yuzu Cold Brew Tonic",
+      "subtitle": "18-hour cold steep over botanical tonic",
+      "priceOrMeta": "₹240",
+      "category": "Cold Brew"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cafes-coffee-shops-hero-a.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"ninja 12-cup programmable coffee maker - Credit to https://coffee-rank.com\" by coffee-rank is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cafes-coffee-shops-about-a.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A cozy cafe interior with pink walls features three vibrant paintings. Each painting depicts a woman with colorful attire and accessories. Below the paintings, there are white tables, metal chairs, small floral centerpieces, and dimly lit candles, creating a warm ambiance. Modern chandeliers with multiple exposed bulbs hang from the ceiling.\" by Dan Knauss is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/cafes-coffee-shops-showcase-a.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A cozy cafe interior with wooden chairs and tables arranged neatly on a patterned tile floor. Large windows allow natural light to illuminate the space. The decor features rustic elements, creating a warm and inviting atmosphere.\" by Nilo Velez is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/cafes-coffee-shops-item-1-a.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A cozy cafe interior with an olive-green wall reading “COFFEE FROM THE HIMALAYAS • EST. 1999 NEPAL.” A light bench with a mountain design lines the wall, with wooden tables and brown chairs in front.\" by Alina Kakshapati is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/cafes-coffee-shops-item-2-a.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Cozy corner at Vinaka Cafe\" by jeffrey tucker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

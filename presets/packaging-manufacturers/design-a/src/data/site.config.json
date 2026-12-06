@@ -1,0 +1,129 @@
+{
+  "presetId": "078-a",
+  "presetName": "Packaging manufacturers — Signature Editorial",
+  "categoryId": "078",
+  "categoryName": "Packaging manufacturers",
+  "categorySlug": "packaging-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#14532D",
+    "secondary": "#052E16",
+    "accent": "#CA8A04",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDF4",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "BoxCraft Industrial Packaging",
+  "tagline": "BoxCraft Industrial Packaging — Signature Packaging manufacturers & Curated Craft",
+  "description": "BoxCraft Industrial Packaging delivers trusted packaging manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "BoxCraft Industrial Packaging",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@packaging.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "5-Ply Corrugated Master Cartons",
+      "subtitle": "High ECT burst strength with 4-color flexo print",
+      "priceOrMeta": "MOQ 500 Boxes",
+      "category": "Corrugated"
+    },
+    {
+      "title": "Stand-Up Barrier Pouches",
+      "subtitle": "Matte BOPP/foil zip-lock food-grade pouches",
+      "priceOrMeta": "MOQ 2,500 Pcs",
+      "category": "Flexible"
+    },
+    {
+      "title": "Luxury Rigid Magnetic Boxes",
+      "subtitle": "Custom EVA foam inserts for electronics & gifts",
+      "priceOrMeta": "MOQ 250 Pcs",
+      "category": "Rigid"
+    },
+    {
+      "title": "Compostable Mailers & Tape",
+      "subtitle": "FSC-certified kraft & plant-starch polybags",
+      "priceOrMeta": "Eco Line",
+      "category": "Sustainable"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/packaging-manufacturers-hero-a.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Corrugated Cardboard Box Design and its Functions\" by capriceredd is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/packaging-manufacturers-about-a.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tomoko Fuse's Six Sided Box with Star Decoration\" by georigami is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/packaging-manufacturers-showcase-a.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Books from amazon\" by Aurelijus Valeiša is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/packaging-manufacturers-item-1-a.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"07_cardboard_top_edge_rough\" by SixRevisions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/packaging-manufacturers-item-2-a.webp",
+      "alt": "Packaging manufacturers - Packaging manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"17_cardboard_object_layered_02\" by SixRevisions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

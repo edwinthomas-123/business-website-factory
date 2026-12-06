@@ -1,0 +1,130 @@
+{
+  "presetId": "081-b",
+  "presetName": "Metal fabrication and engineering — Modern Studio",
+  "categoryId": "081",
+  "categoryName": "Metal fabrication and engineering",
+  "categorySlug": "metal-fabrication-engineering",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#D97706",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFBEB",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "LaserEdge Metalworks",
+  "tagline": "Modern Metal fabrication Built for Speed, Clarity & Trust",
+  "description": "LaserEdge Metalworks delivers trusted metal fabrication and engineering backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LaserEdge Metalworks",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@metal.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Fiber Laser Sheet Cutting",
+      "subtitle": "Up to 25mm MS & 12mm SS304 (+/- 0.1mm)",
+      "priceOrMeta": "CAD / DXF",
+      "category": "Cutting"
+    },
+    {
+      "title": "5-Axis CNC Machining",
+      "subtitle": "Aluminum, brass & alloy steel precision components",
+      "priceOrMeta": "Batch / Proto",
+      "category": "Machining"
+    },
+    {
+      "title": "SS316 Pharma & Food Tanks",
+      "subtitle": "Sanitary orbital TIG welding & mirror polish",
+      "priceOrMeta": "Custom Vessel",
+      "category": "Process"
+    },
+    {
+      "title": "Heavy Structural Trusses",
+      "subtitle": "PEB warehouse sheds, mezzanines & powder coat",
+      "priceOrMeta": "Per Ton",
+      "category": "Structural"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/metal-fabrication-engineering-he-b.webp",
+      "alt": "Metal fabrication and engineering - Metal fabrication and engineering (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"2' dairy or brewery stainless steel pipe tee\" by jasonwoodhead23 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/metal-fabrication-engineering-ab-b.webp",
+      "alt": "Metal fabrication and engineering - Metal fabrication and engineering (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"22. Truth Coffee Interior by Haldane Martin, Photo Micky Hoyle\" by HALDANE MARTIN is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/metal-fabrication-engineering-sh-b.webp",
+      "alt": "Metal fabrication and engineering - Metal fabrication and engineering (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"IBM Photostore\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/metal-fabrication-engineering-it-b.webp",
+      "alt": "Metal fabrication and engineering - Metal fabrication and engineering (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"08. Inside Pump Train\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/metal-fabrication-engineering-it-b.webp",
+      "alt": "Metal fabrication and engineering - Metal fabrication and engineering (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Google Street View - Panevezys\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

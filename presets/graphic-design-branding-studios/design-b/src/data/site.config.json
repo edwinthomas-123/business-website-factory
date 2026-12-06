@@ -1,0 +1,130 @@
+{
+  "presetId": "027-b",
+  "presetName": "Graphic design and branding studios — Modern Studio",
+  "categoryId": "027",
+  "categoryName": "Graphic design and branding studios",
+  "categorySlug": "graphic-design-branding-studios",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#09090B",
+    "accent": "#7C3AED",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Form & Hue Collective",
+  "tagline": "Modern Graphic design Built for Speed, Clarity & Trust",
+  "description": "Form & Hue Collective delivers trusted graphic design and branding studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Form & Hue Collective",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@graphic.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Complete Brand Identity",
+      "subtitle": "Logo suite, typography, color tokens & brand book",
+      "priceOrMeta": "₹65,000",
+      "category": "Identity"
+    },
+    {
+      "title": "Retail Packaging System",
+      "subtitle": "Dielines, 3D renders & print-ready press files",
+      "priceOrMeta": "₹45,000",
+      "category": "Packaging"
+    },
+    {
+      "title": "UI/UX Product Design",
+      "subtitle": "Figma component system & interactive prototypes",
+      "priceOrMeta": "₹80,000",
+      "category": "Digital"
+    },
+    {
+      "title": "Editorial & Print Collateral",
+      "subtitle": "Catalogues, lookbooks & exhibition graphics",
+      "priceOrMeta": "Custom Quote",
+      "category": "Print"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/graphic-design-branding-studios--b.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Typography & Design\" by !!!! scogle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/graphic-design-branding-studios--b.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Eighth Secession Exhibition\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/graphic-design-branding-studios--b.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"A Trip to Chinatown\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/graphic-design-branding-studios--b.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"PiG002\" by Danny PiG is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/graphic-design-branding-studios--b.webp",
+      "alt": "Graphic design and branding studios - Graphic design and branding studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"1re Exposition Dada\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

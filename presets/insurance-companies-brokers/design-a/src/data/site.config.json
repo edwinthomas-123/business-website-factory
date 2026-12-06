@@ -1,0 +1,131 @@
+{
+  "presetId": "109-a",
+  "presetName": "Insurance companies and insurance brokers — Signature Editorial",
+  "categoryId": "109",
+  "categoryName": "Insurance companies and insurance brokers",
+  "categorySlug": "insurance-companies-brokers",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F2942",
+    "secondary": "#091A2B",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "CoverShield Insurance Advisors",
+  "tagline": "CoverShield Insurance Advisors — Signature Insurance companies & Curated Craft",
+  "description": "CoverShield Insurance Advisors delivers trusted insurance companies and insurance brokers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CoverShield Insurance Advisors",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@insurance.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Health & Family Floater Info",
+      "subtitle": "Hospitalization cover comparison & network clinics",
+      "priceOrMeta": "Estimator Available",
+      "category": "Health"
+    },
+    {
+      "title": "Term Life Protection",
+      "subtitle": "Coverage calculator & claim settlement disclosures",
+      "priceOrMeta": "Advisory Call",
+      "category": "Life"
+    },
+    {
+      "title": "Motor & Fleet Policies",
+      "subtitle": "Zero-depreciation & commercial transit comparisons",
+      "priceOrMeta": "Quote Request",
+      "category": "Motor"
+    },
+    {
+      "title": "Commercial Fire & Marine",
+      "subtitle": "Warehouse stock & transit risk coverage guides",
+      "priceOrMeta": "Corporate Desk",
+      "category": "Commercial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/insurance-companies-brokers-hero-a.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Shield Bug on Sea Holly\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/insurance-companies-brokers-abou-a.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pritchardia martii\" by D.Eickhoff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/insurance-companies-brokers-show-a.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pritchardia munroi\" by D.Eickhoff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/insurance-companies-brokers-item-a.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Family protected\" by nSeika is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/insurance-companies-brokers-item-a.webp",
+      "alt": "Insurance companies and insurance brokers - Insurance companies and insurance brokers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"RHS Chelsea Flower Show 2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

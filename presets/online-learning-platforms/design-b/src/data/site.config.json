@@ -1,0 +1,130 @@
+{
+  "presetId": "048-b",
+  "presetName": "Online learning platforms — Modern Studio",
+  "categoryId": "048",
+  "categoryName": "Online learning platforms",
+  "categorySlug": "online-learning-platforms",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "CohortFlow Learning",
+  "tagline": "Modern Online learning platforms Built for Speed, Clarity & Trust",
+  "description": "CohortFlow Learning delivers trusted online learning platforms backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "CohortFlow Learning",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@online.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Self-Paced Video Library",
+      "subtitle": "120+ HD modules with downloadable workbooks",
+      "priceOrMeta": "₹2,999 / year",
+      "category": "All-Access"
+    },
+    {
+      "title": "Live Weekend Cohorts",
+      "subtitle": "Interactive mentor sessions & peer code reviews",
+      "priceOrMeta": "8 Weeks",
+      "category": "Live"
+    },
+    {
+      "title": "Verified Digital Certificates",
+      "subtitle": "Shareable credential links & graded assessments",
+      "priceOrMeta": "Included",
+      "category": "Certification"
+    },
+    {
+      "title": "Team Enterprise Seats",
+      "subtitle": "Skill tracking dashboard for 10–500 learners",
+      "priceOrMeta": "Custom Plan",
+      "category": "Teams"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/online-learning-platforms-hero-b.webp",
+      "alt": "Online learning platforms - Online learning platforms (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Proudly holding the digital learning tablets\" by ICT Authority is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/online-learning-platforms-about-b.webp",
+      "alt": "Online learning platforms - Online learning platforms (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Laptop or Book\" by dejankrsmanovic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/online-learning-platforms-showca-b.webp",
+      "alt": "Online learning platforms - Online learning platforms (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Designing Learning in the Digital Age - Sydney\" by Vanguard Visions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/online-learning-platforms-item-1-b.webp",
+      "alt": "Online learning platforms - Online learning platforms (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Designing Learning in the Digital Age - Sydney\" by Vanguard Visions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/online-learning-platforms-item-2-b.webp",
+      "alt": "Online learning platforms - Online learning platforms (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Designing Learning in the Digital Age - Sydney\" by Vanguard Visions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "032-a",
+  "presetName": "Printing and advertising companies — Signature Editorial",
+  "categoryId": "032",
+  "categoryName": "Printing and advertising companies",
+  "categorySlug": "printing-advertising-companies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "ChromaPress Print & Sign",
+  "tagline": "ChromaPress Print & Sign — Signature Printing & Curated Craft",
+  "description": "ChromaPress Print & Sign delivers trusted printing and advertising companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ChromaPress Print & Sign",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@printing.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Offset Brochures & Catalogues",
+      "subtitle": "300gsm art paper, matte lamination, saddle-stitch",
+      "priceOrMeta": "From ₹4,200 / 500",
+      "category": "Offset"
+    },
+    {
+      "title": "UV Flatbed & Acrylic Signs",
+      "subtitle": "3D LED backlit shopfront boards & standees",
+      "priceOrMeta": "₹450 / sq.ft",
+      "category": "Signage"
+    },
+    {
+      "title": "Luxury Foil Business Cards",
+      "subtitle": "400gsm cotton stock with gold spot UV",
+      "priceOrMeta": "₹1,400 / 500",
+      "category": "Stationery"
+    },
+    {
+      "title": "Vehicle & Fleet Wraps",
+      "subtitle": "3M cast vinyl full branding installation",
+      "priceOrMeta": "Custom Quote",
+      "category": "Outdoor"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/printing-advertising-companies-h-a.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Offset Printing Press\" by martinhoward is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/printing-advertising-companies-a-a.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Offset Printing Press\" by martinhoward is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/printing-advertising-companies-s-a.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"SlidePad - ControlConsole Commercial\" by manroland Goss web systems is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/printing-advertising-companies-i-a.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Original artwork for McEwan's Scotch Ale\" by edinburghcityofprint is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/printing-advertising-companies-i-a.webp",
+      "alt": "Printing and advertising companies - Printing and advertising companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Dueber-Hampden Watch Works, Canton, Ohio. (1915)\" by Sent from the Past is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

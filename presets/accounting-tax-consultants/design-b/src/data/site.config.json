@@ -1,0 +1,130 @@
+{
+  "presetId": "028-b",
+  "presetName": "Accounting and tax consultants — Modern Studio",
+  "categoryId": "028",
+  "categoryName": "Accounting and tax consultants",
+  "categorySlug": "accounting-tax-consultants",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0EA5E9",
+    "secondary": "#0F172A",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "LedgerWise Advisory",
+  "tagline": "Modern Accounting Built for Speed, Clarity & Trust",
+  "description": "LedgerWise Advisory delivers trusted accounting and tax consultants backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LedgerWise Advisory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@accounting.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "GST & Tax Compliance",
+      "subtitle": "Monthly return filings, reconciliations & audits",
+      "priceOrMeta": "From ₹4,500/mo",
+      "category": "Taxation"
+    },
+    {
+      "title": "Virtual CFO & Bookkeeping",
+      "subtitle": "MIS dashboards, payroll & cashflow forecasting",
+      "priceOrMeta": "From ₹18,000/mo",
+      "category": "Advisory"
+    },
+    {
+      "title": "Company Incorporation",
+      "subtitle": "Private Limited, LLP registration & PAN/TAN",
+      "priceOrMeta": "₹12,500",
+      "category": "Incorporation"
+    },
+    {
+      "title": "Statutory & Internal Audit",
+      "subtitle": "Annual compliance reporting & risk review",
+      "priceOrMeta": "Custom Quote",
+      "category": "Audit"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/accounting-tax-consultants-hero-b.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The airport, Benito Juarez\" by Tatiana12 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/accounting-tax-consultants-about-b.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Good shoes cost\" by Henry Söderlund is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/accounting-tax-consultants-showc-b.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"iRiver Story eBook Reader Review\" by Andrew Mason is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/accounting-tax-consultants-item--b.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Putin is dead\" by ˙Cаvin 〄 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/accounting-tax-consultants-item--b.webp",
+      "alt": "Accounting and tax consultants - Accounting and tax consultants (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Tickets\" by basykes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

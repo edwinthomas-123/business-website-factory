@@ -1,0 +1,130 @@
+{
+  "presetId": "099-b",
+  "presetName": "Pet shops and veterinary clinics — Modern Studio",
+  "categoryId": "099",
+  "categoryName": "Pet shops and veterinary clinics",
+  "categorySlug": "pet-shops-veterinary-clinics",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "TailWag Wellness Hub",
+  "tagline": "Modern Pet shops Built for Speed, Clarity & Trust",
+  "description": "TailWag Wellness Hub delivers trusted pet shops and veterinary clinics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "TailWag Wellness Hub",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pet.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vet Checkup & Vaccinations",
+      "subtitle": "Preventive health, deworming & microchipping",
+      "priceOrMeta": "₹500 Consult",
+      "category": "Veterinary"
+    },
+    {
+      "title": "Breed-Specific Grooming",
+      "subtitle": "Oatmeal bath, nail trim & sanitary clip",
+      "priceOrMeta": "From ₹999",
+      "category": "Grooming"
+    },
+    {
+      "title": "Grain-Free Nutrition & Toys",
+      "subtitle": "Royal Canin, Farmina & enrichment chews",
+      "priceOrMeta": "In Store",
+      "category": "Pet Shop"
+    },
+    {
+      "title": "Cage-Free Pet Boarding",
+      "subtitle": "Climate-controlled suites with daily photo updates",
+      "priceOrMeta": "₹750 / night",
+      "category": "Boarding"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pet-shops-veterinary-clinics-her-b.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Pet Fest - U.S. Army Garrison Humphreys, South Korea - 5 May 2012\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pet-shops-veterinary-clinics-abo-b.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pet Fest - U.S. Army Garrison Humphreys, South Korea - 5 May 2012\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/pet-shops-veterinary-clinics-sho-b.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pet Fest - U.S. Army Garrison Humphreys, South Korea - 5 May 2012\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pet-shops-veterinary-clinics-ite-b.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pet Fest - U.S. Army Garrison Humphreys, South Korea - 5 May 2012\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pet-shops-veterinary-clinics-ite-b.webp",
+      "alt": "Pet shops and veterinary clinics - Pet shops and veterinary clinics (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pet Fest - U.S. Army Garrison Humphreys, South Korea - 5 May 2012\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

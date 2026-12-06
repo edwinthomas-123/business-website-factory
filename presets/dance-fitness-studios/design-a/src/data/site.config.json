@@ -1,0 +1,129 @@
+{
+  "presetId": "098-a",
+  "presetName": "Dance and fitness studios — Signature Editorial",
+  "categoryId": "098",
+  "categoryName": "Dance and fitness studios",
+  "categorySlug": "dance-fitness-studios",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "GrooveLab Dance Fitness",
+  "tagline": "GrooveLab Dance Fitness — Signature Dance & Curated Craft",
+  "description": "GrooveLab Dance Fitness delivers trusted dance and fitness studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GrooveLab Dance Fitness",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@dance.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Zumba & Bollywood Cardio",
+      "subtitle": "High-burn 55-minute rhythm workouts",
+      "priceOrMeta": "₹1,900 / mo",
+      "category": "Cardio"
+    },
+    {
+      "title": "Hip-Hop & Contemporary",
+      "subtitle": "Beginner to intermediate choreography batches",
+      "priceOrMeta": "₹2,200 / mo",
+      "category": "Dance"
+    },
+    {
+      "title": "Mat Pilates & Core",
+      "subtitle": "Posture, flexibility & low-impact toning",
+      "priceOrMeta": "₹2,400 / mo",
+      "category": "Pilates"
+    },
+    {
+      "title": "Couple Sangeet Choreography",
+      "subtitle": "Custom wedding medley in 6 private sessions",
+      "priceOrMeta": "₹7,500",
+      "category": "Private"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/dance-fitness-studios-hero-a.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Sophie / Dance Studio Mirror\" by kellyhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/dance-fitness-studios-about-a.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Dance little sister\" by drbob97 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/dance-fitness-studios-showcase-a.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"just fine!!\" by Matteo De Stefano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/dance-fitness-studios-item-1-a.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Trans Sport Show 2007\" by thepeculiartraveler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/dance-fitness-studios-item-2-a.webp",
+      "alt": "Dance and fitness studios - Dance and fitness studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Trans Sport Show 2007\" by thepeculiartraveler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

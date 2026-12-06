@@ -1,0 +1,129 @@
+{
+  "presetId": "024-a",
+  "presetName": "Gift shops and novelty stores — Signature Editorial",
+  "categoryId": "024",
+  "categoryName": "Gift shops and novelty stores",
+  "categorySlug": "gift-shops-novelty-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#4A2C2A",
+    "secondary": "#2E1A19",
+    "accent": "#C28E5C",
+    "surface": "#FDFBF9",
+    "surfaceAlt": "#F4ECE6",
+    "ink": "#1E1514",
+    "inkMuted": "#635351",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Keepsake & Ribbon",
+  "tagline": "Keepsake & Ribbon — Signature Gift shops & Curated Craft",
+  "description": "Keepsake & Ribbon delivers trusted gift shops and novelty stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Keepsake & Ribbon",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@gift.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Botanical Soy Candle Trio",
+      "subtitle": "Lavender, cedarwood & bergamot hand-poured jars",
+      "priceOrMeta": "₹1,290",
+      "category": "Home Fragrance"
+    },
+    {
+      "title": "Custom Engraved Brass Compass",
+      "subtitle": "Presented in velvet-lined rosewood box",
+      "priceOrMeta": "₹1,650",
+      "category": "Keepsakes"
+    },
+    {
+      "title": "Festive Corporate Gift Box",
+      "subtitle": "Insulated tumbler, gourmet nuts & diary",
+      "priceOrMeta": "₹1,950",
+      "category": "Corporate Gifts"
+    },
+    {
+      "title": "Hand-Painted Ceramic Planter",
+      "subtitle": "Indoor succulent with artisanal glazed pot",
+      "priceOrMeta": "₹750",
+      "category": "Decor"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/gift-shops-novelty-stores-hero-a.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Pile colorful wrapped gift boxes\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/gift-shops-novelty-stores-about-a.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pile colorful wrapped gift boxes\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/gift-shops-novelty-stores-showca-a.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Pile colorful wrapped gift boxes\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/gift-shops-novelty-stores-item-1-a.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pile colorful wrapped gift boxes\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/gift-shops-novelty-stores-item-2-a.webp",
+      "alt": "Gift shops and novelty stores - Gift shops and novelty stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pile colorful wrapped gift boxes\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

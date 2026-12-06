@@ -1,0 +1,130 @@
+{
+  "presetId": "051-b",
+  "presetName": "Driving schools — Modern Studio",
+  "categoryId": "051",
+  "categoryName": "Driving schools",
+  "categorySlug": "driving-schools",
+  "groupName": "Education & Learning",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#1E1B4B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "DriveRight Motor School",
+  "tagline": "Modern Driving schools Built for Speed, Clarity & Trust",
+  "description": "DriveRight Motor School delivers trusted driving schools backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "DriveRight Motor School",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@driving.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "4-Wheeler Beginner Course",
+      "subtitle": "20 dual-control practical sessions + road signs",
+      "priceOrMeta": "₹5,500",
+      "category": "Car Training"
+    },
+    {
+      "title": "Automatic & EV Mastery",
+      "subtitle": "City traffic, hill hold & parallel parking drills",
+      "priceOrMeta": "₹4,200",
+      "category": "Automatic"
+    },
+    {
+      "title": "Two-Wheeler Balance & Gear",
+      "subtitle": "Closed-track confidence & road safety training",
+      "priceOrMeta": "₹2,200",
+      "category": "Two-Wheeler"
+    },
+    {
+      "title": "RTO Test & Licence Assist",
+      "subtitle": "Track practice & documentation scheduling",
+      "priceOrMeta": "Included",
+      "category": "Licensing"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/driving-schools-hero-b.webp",
+      "alt": "Driving schools - Driving schools (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"My new car- 2014 Vauxhall Corsa 1.2 Excite\" by charles cars is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-schools-about-b.webp",
+      "alt": "Driving schools - Driving schools (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"2007 Toyota Yaris\" by idalingi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/driving-schools-showcase-b.webp",
+      "alt": "Driving schools - Driving schools (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"2007 Toyota Yaris interior\" by idalingi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-schools-item-1-b.webp",
+      "alt": "Driving schools - Driving schools (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"1979 Ford Mustang Cobra Pace Car\" by Sicnag is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/driving-schools-item-2-b.webp",
+      "alt": "Driving schools - Driving schools (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"1981 Ford Mustang Cobra Hatchback\" by Sicnag is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "presetId": "004-a",
+  "repoName": "website-fast-food-street-food-design-a",
+  "buildPassed": true,
+  "testsPassed": false,
+  "statusLabel": "build-ok-qc-partial",
+  "checkedAt": "2026-12-06T13:20:44.827Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": false,
+    "mobileOverflowOk": false,
+    "imagesLoadedOk": false,
+    "seoMetadataOk": false,
+    "innerRoutesOk": false,
+    "consoleErrors": []
+  },
+  "screenshots": {
+    "desktopHome": "presets/fast-food-street-food/design-a/screenshots/desktop-home.png",
+    "mobileHome": "presets/fast-food-street-food/design-a/screenshots/mobile-home.png",
+    "innerPage": "presets/fast-food-street-food/design-a/screenshots/inner-page.png"
+  }
+}

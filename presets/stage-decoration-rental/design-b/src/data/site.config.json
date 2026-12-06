@@ -1,0 +1,130 @@
+{
+  "presetId": "089-b",
+  "presetName": "Stage decoration and rental — Modern Studio",
+  "categoryId": "089",
+  "categoryName": "Stage decoration and rental",
+  "categorySlug": "stage-decoration-rental",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#09090B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "StageCraft Truss & Decor",
+  "tagline": "Modern Stage decoration Built for Speed, Clarity & Trust",
+  "description": "StageCraft Truss & Decor delivers trusted stage decoration and rental backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "StageCraft Truss & Decor",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@stage.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Floral & Drape Stage Sets",
+      "subtitle": "Custom 30ft backdrops with warm Edison lighting",
+      "priceOrMeta": "From ₹35,000",
+      "category": "Decor"
+    },
+    {
+      "title": "German Hanger & Waterproof Tents",
+      "subtitle": "Clear-span AC pavilions for 200–2,000 guests",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Structures"
+    },
+    {
+      "title": "P3 LED Wall & Sound Truss",
+      "subtitle": "High-brightness modular screens & line-array audio",
+      "priceOrMeta": "Per Day",
+      "category": "AV Rental"
+    },
+    {
+      "title": "Chiavari Chairs & Lounge Sets",
+      "subtitle": "Velvet sofas, cocktail tables & linen tableware",
+      "priceOrMeta": "Catalog Rental",
+      "category": "Furniture"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/stage-decoration-rental-hero-b.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Microphone\" by Photo Cindy is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/stage-decoration-rental-about-b.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Stage lights 3\" by DanBrady is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/stage-decoration-rental-showcase-b.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"katya-0004_2048\" by Ivan Malafeyev is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/stage-decoration-rental-item-1-b.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Stage lighting : Side Spot Light\" by zaimoku_woodpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/stage-decoration-rental-item-2-b.webp",
+      "alt": "Stage decoration and rental - Stage decoration and rental (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Green Day Concert Stage (Montreal) - Green Day is Ever Green\" by Anirudh Koul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

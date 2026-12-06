@@ -1,0 +1,132 @@
+{
+  "presetId": "110-b",
+  "presetName": "Loan agencies and financial advisory services — Modern Studio",
+  "categoryId": "110",
+  "categoryName": "Loan agencies and financial advisory services",
+  "categorySlug": "loan-agencies-financial-advisory",
+  "groupName": "Financial Services",
+  "industryFamily": "financial",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "ClarityFin Advisory",
+  "tagline": "Modern Loan agencies Built for Speed, Clarity & Trust",
+  "description": "ClarityFin Advisory delivers trusted loan agencies and financial advisory services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ClarityFin Advisory",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@loan.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Advisory Call",
+  "secondaryCtaLabel": "Explore Solutions",
+  "features": [
+    "Advisory & Product Explanations",
+    "Coverage / EMI Estimator",
+    "Consultation Enquiry",
+    "Compliance Disclosures",
+    "FAQs",
+    "Office Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Solutions",
+    "Estimator",
+    "Disclosures",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "financial",
+  "complianceDisclaimer": "Informational and marketing template only. Never enter bank passwords, card PINs, OTPs, or sensitive account credentials. Regulated financial services must be operated by licensed institutions.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Home & Mortgage Advisory",
+      "subtitle": "EMI estimator & multi-bank eligibility guidance",
+      "priceOrMeta": "Informational",
+      "category": "Housing"
+    },
+    {
+      "title": "Business & Machinery Credit",
+      "subtitle": "Document checklist for MSME term loans",
+      "priceOrMeta": "Consultation",
+      "category": "Business"
+    },
+    {
+      "title": "Mutual Fund & Goal Planning",
+      "subtitle": "SIP goal calculator & risk-profile education",
+      "priceOrMeta": "SEBI/AMFI Norms",
+      "category": "Wealth"
+    },
+    {
+      "title": "Credit Score Health Check",
+      "subtitle": "Guidance on improving bureau hygiene (no OTPs)",
+      "priceOrMeta": "Advisory",
+      "category": "Education"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/loan-agencies-financial-advisory-b.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Calculating Savings\" by 401(K) 2013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/loan-agencies-financial-advisory-b.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Balancing The Account\" by kenteegardin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/loan-agencies-financial-advisory-b.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Numbers And Finance\" by kenteegardin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/loan-agencies-financial-advisory-b.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"SNV_prosympac_jambi_field visit-150820-012\" by everyoneisgone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/loan-agencies-financial-advisory-b.webp",
+      "alt": "Loan agencies and financial advisory services - Loan agencies and financial advisory services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Writing and exploring....\" by juliejordanscott is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

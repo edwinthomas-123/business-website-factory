@@ -1,0 +1,129 @@
+{
+  "presetId": "048-a",
+  "presetName": "Online learning platforms — Signature Editorial",
+  "categoryId": "048",
+  "categoryName": "Online learning platforms",
+  "categorySlug": "online-learning-platforms",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#312E81",
+    "secondary": "#1E1B4B",
+    "accent": "#D97706",
+    "surface": "#FCFBF7",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Luminary Academy Online",
+  "tagline": "Luminary Academy Online — Signature Online learning platforms & Curated Craft",
+  "description": "Luminary Academy Online delivers trusted online learning platforms backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Luminary Academy Online",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@online.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Self-Paced Video Library",
+      "subtitle": "120+ HD modules with downloadable workbooks",
+      "priceOrMeta": "₹2,999 / year",
+      "category": "All-Access"
+    },
+    {
+      "title": "Live Weekend Cohorts",
+      "subtitle": "Interactive mentor sessions & peer code reviews",
+      "priceOrMeta": "8 Weeks",
+      "category": "Live"
+    },
+    {
+      "title": "Verified Digital Certificates",
+      "subtitle": "Shareable credential links & graded assessments",
+      "priceOrMeta": "Included",
+      "category": "Certification"
+    },
+    {
+      "title": "Team Enterprise Seats",
+      "subtitle": "Skill tracking dashboard for 10–500 learners",
+      "priceOrMeta": "Custom Plan",
+      "category": "Teams"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/online-learning-platforms-hero-a.webp",
+      "alt": "Online learning platforms - Online learning platforms (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Salford Business School launches unique open access online course\" by University of Salford is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/online-learning-platforms-about-a.webp",
+      "alt": "Online learning platforms - Online learning platforms (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"CTBT Intensive Policy Course Executive Council Simulation\" by The Official CTBTO Photostream is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/online-learning-platforms-showca-a.webp",
+      "alt": "Online learning platforms - Online learning platforms (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Online Community Enthusiasts Meeting\" by cogdogblog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/online-learning-platforms-item-1-a.webp",
+      "alt": "Online learning platforms - Online learning platforms (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"EdTech platform on a tablet\" by rkztcxab30 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/online-learning-platforms-item-2-a.webp",
+      "alt": "Online learning platforms - Online learning platforms (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Підтримка дистанційної освіти\" by EU-Ukraine cooperation is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

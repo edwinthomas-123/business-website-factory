@@ -1,0 +1,130 @@
+{
+  "presetId": "055-b",
+  "presetName": "Architectural firms — Modern Studio",
+  "categoryId": "055",
+  "categoryName": "Architectural firms",
+  "categorySlug": "architectural-firms",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Monolith Architects",
+  "tagline": "Modern Architectural firms Built for Speed, Clarity & Trust",
+  "description": "Monolith Architects delivers trusted architectural firms backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Monolith Architects",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@architectural.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Bespoke Residence Design",
+      "subtitle": "Site climate study, 3D BIM & GFC working drawings",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Architecture"
+    },
+    {
+      "title": "Commercial & Hospitality",
+      "subtitle": "Master planning, facade engineering & lighting",
+      "priceOrMeta": "Full Scope",
+      "category": "Commercial"
+    },
+    {
+      "title": "Heritage Restoration",
+      "subtitle": "Adaptive reuse of traditional timber & laterite homes",
+      "priceOrMeta": "Consultation",
+      "category": "Conservation"
+    },
+    {
+      "title": "3D Photorealistic Walkthrough",
+      "subtitle": "VR-ready daylight & material visualization",
+      "priceOrMeta": "2 Weeks",
+      "category": "Visualization"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/architectural-firms-hero-b.webp",
+      "alt": "Architectural firms - Architectural firms (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"walt disney concert hall\" by paologmb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/architectural-firms-about-b.webp",
+      "alt": "Architectural firms - Architectural firms (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"walt disney concert hall\" by paologmb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/architectural-firms-showcase-b.webp",
+      "alt": "Architectural firms - Architectural firms (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Rough Sketches\" by juhansonin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/architectural-firms-item-1-b.webp",
+      "alt": "Architectural firms - Architectural firms (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Panoramic view of Los Angeles from the Athletic building, on the corner of Olive Street and 7th Street, ca.1913 (CHS-5811)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/architectural-firms-item-2-b.webp",
+      "alt": "Architectural firms - Architectural firms (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The Drawing Workshop\" by juhansonin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

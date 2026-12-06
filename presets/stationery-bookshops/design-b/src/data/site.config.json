@@ -1,0 +1,130 @@
+{
+  "presetId": "023-b",
+  "presetName": "Stationery and bookshops — Modern Studio",
+  "categoryId": "023",
+  "categoryName": "Stationery and bookshops",
+  "categorySlug": "stationery-bookshops",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bold-asymmetric",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "PaperCraft Studio",
+  "tagline": "Modern Stationery Built for Speed, Clarity & Trust",
+  "description": "PaperCraft Studio delivers trusted stationery and bookshops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PaperCraft Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@stationery.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Fountain Pen & Leather Journal",
+      "subtitle": "120gsm acid-free dotted notebook + brass pen",
+      "priceOrMeta": "₹1,490",
+      "category": "Stationery"
+    },
+    {
+      "title": "Curated Fiction Collector Set",
+      "subtitle": "5 award-winning contemporary hardcover editions",
+      "priceOrMeta": "₹2,850",
+      "category": "Books"
+    },
+    {
+      "title": "Architect Watercolor Kit",
+      "subtitle": "24 half-pan artist pigments & sable brushes",
+      "priceOrMeta": "₹2,100",
+      "category": "Art Supplies"
+    },
+    {
+      "title": "Desk Organizer Tray Set",
+      "subtitle": "Walnut wood & recycled felt modular deskware",
+      "priceOrMeta": "₹1,750",
+      "category": "Office"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/stationery-bookshops-hero-b.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Morning workspace with laptop, pastries, and beverages on a cozy desk in a bright room\" by nenadstojkovicart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/stationery-bookshops-about-b.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Workspace with pink roses and organized notes in a bright, cozy atmosphere\" by nenadstojkovicart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/stationery-bookshops-showcase-b.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Several thick hardcover books stacked on top of each other\" by Horia Varlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/stationery-bookshops-item-1-b.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Thick encyclopedias with colorful hardcovers\" by Horia Varlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/stationery-bookshops-item-2-b.webp",
+      "alt": "Stationery and bookshops - Stationery and bookshops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"open book pages\" by Jo Naylor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

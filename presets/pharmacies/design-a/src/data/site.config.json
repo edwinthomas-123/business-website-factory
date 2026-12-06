@@ -1,0 +1,131 @@
+{
+  "presetId": "040-a",
+  "presetName": "Pharmacies — Signature Editorial",
+  "categoryId": "040",
+  "categoryName": "Pharmacies",
+  "categorySlug": "pharmacies",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#155E75",
+    "secondary": "#083344",
+    "accent": "#059669",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFEFF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "MedTrust Community Pharmacy",
+  "tagline": "MedTrust Community Pharmacy — Signature Pharmacies & Curated Craft",
+  "description": "MedTrust Community Pharmacy delivers trusted pharmacies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "MedTrust Community Pharmacy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@pharmacies.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Licensed Prescription Dispensing",
+      "subtitle": "Verified genuine medicines with pharmacist counseling",
+      "priceOrMeta": "8am–11pm Daily",
+      "category": "Prescriptions"
+    },
+    {
+      "title": "Cold-Chain Biologics & Insulin",
+      "subtitle": "Temperature-monitored storage for specialty meds",
+      "priceOrMeta": "In Stock",
+      "category": "Specialty"
+    },
+    {
+      "title": "Home Healthcare Devices",
+      "subtitle": "BP monitors, glucometers, nebulizers & braces",
+      "priceOrMeta": "Warranty Backed",
+      "category": "Devices"
+    },
+    {
+      "title": "Chronic Refill Reminders",
+      "subtitle": "Monthly doorstep refill coordination",
+      "priceOrMeta": "Free Local Delivery",
+      "category": "Refills"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/pharmacies-hero-a.webp",
+      "alt": "Pharmacies - Pharmacies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Traditional and Modern Medicine\" by spotreporting is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/pharmacies-about-a.webp",
+      "alt": "Pharmacies - Pharmacies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "Wilhelm Biscan (CC BY-SA 3.0 de) via Wikimedia Commons"
+    },
+    {
+      "src": "/images/supporting/pharmacies-showcase-a.webp",
+      "alt": "Pharmacies - Pharmacies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Curious\" by Seth Capitulo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/pharmacies-item-1-a.webp",
+      "alt": "Pharmacies - Pharmacies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Apothecary Hall - National Botanic Garden of Wales - typewriter\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/pharmacies-item-2-a.webp",
+      "alt": "Pharmacies - Pharmacies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Apothecary Hall - National Botanic Garden of Wales - skeleton in lab coat\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

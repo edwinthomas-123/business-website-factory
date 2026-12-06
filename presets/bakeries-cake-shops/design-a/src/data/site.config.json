@@ -1,0 +1,129 @@
+{
+  "presetId": "003-a",
+  "presetName": "Bakeries and cake shops — Signature Editorial",
+  "categoryId": "003",
+  "categoryName": "Bakeries and cake shops",
+  "categorySlug": "bakeries-cake-shops",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#7C2D12",
+    "secondary": "#292524",
+    "accent": "#D97706",
+    "surface": "#FFFBF7",
+    "surfaceAlt": "#F5EFE6",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Maison Crumb Patisserie",
+  "tagline": "Maison Crumb Patisserie — Signature Bakeries & Curated Craft",
+  "description": "Maison Crumb Patisserie delivers trusted bakeries and cake shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Maison Crumb Patisserie",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@bakeries.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Belgian Dark Truffle Cake",
+      "subtitle": "70% couverture ganache layered sponge (1 kg)",
+      "priceOrMeta": "₹1,250",
+      "category": "Cakes"
+    },
+    {
+      "title": "Country Sourdough Loaf",
+      "subtitle": "36-hour naturally leavened crusty boule",
+      "priceOrMeta": "₹260",
+      "category": "Breads"
+    },
+    {
+      "title": "Salted Caramel Tart",
+      "subtitle": "Crisp pate sucree with fleur de sel caramel",
+      "priceOrMeta": "₹195",
+      "category": "Pastries"
+    },
+    {
+      "title": "Custom Celebration Tier",
+      "subtitle": "Bespoke floral buttercream wedding & event cakes",
+      "priceOrMeta": "From ₹3,500",
+      "category": "Custom"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/bakeries-cake-shops-hero-a.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Real Bread\" by Angel Ganev is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bakeries-cake-shops-about-a.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Baguette, Menard Sourdough - Caiafa Bread, Queen Victoria Market\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/bakeries-cake-shops-showcase-a.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sourdough\" by Fields of View is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bakeries-cake-shops-item-1-a.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Gail's Artisan Bakery Mixed Olive Sourdough\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bakeries-cake-shops-item-2-a.webp",
+      "alt": "Bakeries and cake shops - Bakeries and cake shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Gail's Artisan Bakery Mixed Olive Sourdough\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "090-a",
+  "presetName": "Influencers and personal brands — Signature Editorial",
+  "categoryId": "090",
+  "categoryName": "Influencers and personal brands",
+  "categorySlug": "influencers-personal-brands",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#831843",
+    "secondary": "#500724",
+    "accent": "#E11D48",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#1F2937",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Aria Nair — Creator & Speaker",
+  "tagline": "Aria Nair — Creator & Speaker — Signature Influencers & Curated Craft",
+  "description": "Aria Nair — Creator & Speaker delivers trusted influencers and personal brands backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Aria Nair — Creator & Speaker",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@influencers.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Brand Collaborations & Media Kit",
+      "subtitle": "Sponsored reels, product integrations & reach metrics",
+      "priceOrMeta": "480K+ Reach",
+      "category": "Partnerships"
+    },
+    {
+      "title": "Keynote Speaking & Panels",
+      "subtitle": "Tech, design & creator economy talks",
+      "priceOrMeta": "Book Date",
+      "category": "Speaking"
+    },
+    {
+      "title": "1:1 Creator Strategy Calls",
+      "subtitle": "45-minute channel audit & monetization roadmap",
+      "priceOrMeta": "₹3,500",
+      "category": "Mentoring"
+    },
+    {
+      "title": "Digital Presets & Playbooks",
+      "subtitle": "LUT packs, Notion templates & newsletters",
+      "priceOrMeta": "Instant Download",
+      "category": "Digital"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/influencers-personal-brands-hero-a.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Public Domain: President Nixon Candid Photographs by Oliver F. Atkins, 1972 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/influencers-personal-brands-abou-a.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Eddie Bauer factory interior, Seattle, 1945\" by IMLS DCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/influencers-personal-brands-show-a.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Grand jury seated in courtroom, Seattle, January 6, 1947\" by IMLS DCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/influencers-personal-brands-item-a.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"T.T. Minor School students eating lunch, Seattle, 1937\" by IMLS DCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/influencers-personal-brands-item-a.webp",
+      "alt": "Influencers and personal brands - Influencers and personal brands (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Northern Pacific Railway depot employees on V-E Day, Auburn, May 8, 1945\" by IMLS DCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

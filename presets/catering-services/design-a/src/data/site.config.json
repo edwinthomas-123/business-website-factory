@@ -1,0 +1,129 @@
+{
+  "presetId": "006-a",
+  "presetName": "Catering services — Signature Editorial",
+  "categoryId": "006",
+  "categoryName": "Catering services",
+  "categorySlug": "catering-services",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E3A2F",
+    "secondary": "#14241D",
+    "accent": "#C59B43",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#EFECE4",
+    "ink": "#171C19",
+    "inkMuted": "#525B56",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Aurelia Grand Catering",
+  "tagline": "Aurelia Grand Catering — Signature Catering services & Curated Craft",
+  "description": "Aurelia Grand Catering delivers trusted catering services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Aurelia Grand Catering",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@catering.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Executive Corporate Lunch",
+      "subtitle": "3-course buffet with live pasta & grill counter",
+      "priceOrMeta": "₹650 / guest",
+      "category": "Corporate"
+    },
+    {
+      "title": "Royal Wedding Feast",
+      "subtitle": "24-item traditional & fusion banquet service",
+      "priceOrMeta": "₹1,150 / guest",
+      "category": "Weddings"
+    },
+    {
+      "title": "Artisan Cocktail Canapes",
+      "subtitle": "12 passed hors d’oeuvres with mocktail bar",
+      "priceOrMeta": "₹520 / guest",
+      "category": "Social"
+    },
+    {
+      "title": "Live Chaat & Dessert Bar",
+      "subtitle": "Dedicated chefs & custom porcelain service",
+      "priceOrMeta": "₹380 / guest",
+      "category": "Live Stations"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/catering-services-hero-a.webp",
+      "alt": "Catering services - Catering services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Place Settings\" by Tracy Hunter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/catering-services-about-a.webp",
+      "alt": "Catering services - Catering services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Wedding table setting\" by andrewmalone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/catering-services-showcase-a.webp",
+      "alt": "Catering services - Catering services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Table Setting\" by Tracy Hunter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/catering-services-item-1-a.webp",
+      "alt": "Catering services - Catering services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Setting 31\" by Didriks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/catering-services-item-2-a.webp",
+      "alt": "Catering services - Catering services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Bodas en Casa Rosalia\" by Hotel Gastronomico Casa Rosalia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "063-a",
+  "presetName": "Makeup artists — Signature Editorial",
+  "categoryId": "063",
+  "categoryName": "Makeup artists",
+  "categorySlug": "makeup-artists",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#6B2D3E",
+    "secondary": "#3E1924",
+    "accent": "#C89B6E",
+    "surface": "#FFFDFB",
+    "surfaceAlt": "#F9F1F0",
+    "ink": "#261419",
+    "inkMuted": "#6B555B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Ananya Bridal Artistry",
+  "tagline": "Ananya Bridal Artistry — Signature Makeup artists & Curated Craft",
+  "description": "Ananya Bridal Artistry delivers trusted makeup artists backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Ananya Bridal Artistry",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@makeup.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "HD & Airbrush Bridal Look",
+      "subtitle": "Includes hair styling, saree/dupatta draping & trial",
+      "priceOrMeta": "₹18,500",
+      "category": "Bridal"
+    },
+    {
+      "title": "Party & Reception Glam",
+      "subtitle": "Soft matte or dewy editorial finish (MAC/NARS)",
+      "priceOrMeta": "₹5,500",
+      "category": "Events"
+    },
+    {
+      "title": "Commercial & Editorial Shoot",
+      "subtitle": "Full-day on-set hair & makeup artist",
+      "priceOrMeta": "₹12,000 / day",
+      "category": "Editorial"
+    },
+    {
+      "title": "Self-Makeup Masterclass",
+      "subtitle": "3-hour personal skincare & everyday kit workshop",
+      "priceOrMeta": "₹4,000",
+      "category": "Workshops"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/makeup-artists-hero-a.webp",
+      "alt": "Makeup artists - Makeup artists (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Makeup Classes Parramatta\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/makeup-artists-about-a.webp",
+      "alt": "Makeup artists - Makeup artists (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Makeup Classes Parramatta\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/makeup-artists-showcase-a.webp",
+      "alt": "Makeup artists - Makeup artists (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Makeup Classes Parramatta\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/makeup-artists-item-1-a.webp",
+      "alt": "Makeup artists - Makeup artists (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Makeup Classes Parramatta\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/makeup-artists-item-2-a.webp",
+      "alt": "Makeup artists - Makeup artists (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Makeup Classes Parramatta\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

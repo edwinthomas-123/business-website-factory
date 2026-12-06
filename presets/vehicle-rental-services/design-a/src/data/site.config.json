@@ -1,0 +1,129 @@
+{
+  "presetId": "073-a",
+  "presetName": "Vehicle rental services — Signature Editorial",
+  "categoryId": "073",
+  "categoryName": "Vehicle rental services",
+  "categorySlug": "vehicle-rental-services",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#DC2626",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "DriveFree Rentals & Fleet",
+  "tagline": "DriveFree Rentals & Fleet — Signature Vehicle rental services & Curated Craft",
+  "description": "DriveFree Rentals & Fleet delivers trusted vehicle rental services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "DriveFree Rentals & Fleet",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@vehicle.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Self-Drive SUVs (Unlimited Km)",
+      "subtitle": "7-seater automatics with Fastag & roadside assist",
+      "priceOrMeta": "₹2,800 / day",
+      "category": "SUVs"
+    },
+    {
+      "title": "Chauffeur Executive Sedans",
+      "subtitle": "Airport transfers & full-day corporate packages",
+      "priceOrMeta": "₹2,200 / 8hr",
+      "category": "Chauffeur"
+    },
+    {
+      "title": "Monthly Car Subscriptions",
+      "subtitle": "Zero down payment, insurance & maintenance included",
+      "priceOrMeta": "From ₹24,000/mo",
+      "category": "Subscriptions"
+    },
+    {
+      "title": "17-Seater Luxury Tempo",
+      "subtitle": "Reclining seats for group & family tours",
+      "priceOrMeta": "₹28 / km",
+      "category": "Group Travel"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/vehicle-rental-services-hero-a.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Green Sand Beach (Papakolea Beach)\" by Pushkr. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/vehicle-rental-services-about-a.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Papakolea Beach [side]\" by Pushkr. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/vehicle-rental-services-showcase-a.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"It's all a bit of a blur\" by Unhindered by Talent is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/vehicle-rental-services-item-1-a.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"NS-01118 - Trail Signs\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/vehicle-rental-services-item-2-a.webp",
+      "alt": "Vehicle rental services - Vehicle rental services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"@ Ramgarh Villa\" by VikramDeep is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

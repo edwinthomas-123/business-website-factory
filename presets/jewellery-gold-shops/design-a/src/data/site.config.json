@@ -1,0 +1,129 @@
+{
+  "presetId": "015-a",
+  "presetName": "Jewellery and gold shops — Signature Editorial",
+  "categoryId": "015",
+  "categoryName": "Jewellery and gold shops",
+  "categorySlug": "jewellery-gold-shops",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "Malabar Heritage Jewellers",
+  "tagline": "Malabar Heritage Jewellers — Signature Jewellery & Curated Craft",
+  "description": "Malabar Heritage Jewellers delivers trusted jewellery and gold shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Malabar Heritage Jewellers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@jewellery.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "22K Temple Choker",
+      "subtitle": "BIS Hallmarked antique filigree craftsmanship (32g)",
+      "priceOrMeta": "₹2,48,000",
+      "category": "Bridal Gold"
+    },
+    {
+      "title": "Solitaire Halo Ring",
+      "subtitle": "IGI Certified 0.75ct VVS1 diamond in 18K rose gold",
+      "priceOrMeta": "₹1,15,000",
+      "category": "Diamonds"
+    },
+    {
+      "title": "Kundan Polki Jhumkas",
+      "subtitle": "Uncut stones set in 22K yellow gold",
+      "priceOrMeta": "₹78,500",
+      "category": "Earrings"
+    },
+    {
+      "title": "Minimalist Everyday Chain",
+      "subtitle": "18K solid gold box chain with bezel charm",
+      "priceOrMeta": "₹24,900",
+      "category": "Daily Wear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/jewellery-gold-shops-hero-a.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Romanesque\" by Somma is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/jewellery-gold-shops-about-a.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The Hope Diamond\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/jewellery-gold-shops-showcase-a.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Gold plated brass 3d printed sun sprocket grip rings\" by Euphy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/jewellery-gold-shops-item-1-a.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"mycenae - eagle necklace\" by Xuan Che is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/jewellery-gold-shops-item-2-a.webp",
+      "alt": "Jewellery and gold shops - Jewellery and gold shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"funky bracelet\" by Joanna Bourne is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

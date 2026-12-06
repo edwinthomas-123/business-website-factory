@@ -1,0 +1,129 @@
+{
+  "presetId": "074-a",
+  "presetName": "Auto spare parts shops — Signature Editorial",
+  "categoryId": "074",
+  "categoryName": "Auto spare parts shops",
+  "categorySlug": "auto-spare-parts-shops",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E2E8F0",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "GenuineSpares Auto Mart",
+  "tagline": "GenuineSpares Auto Mart — Signature Auto spare parts shops & Curated Craft",
+  "description": "GenuineSpares Auto Mart delivers trusted auto spare parts shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GenuineSpares Auto Mart",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@auto.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "OEM Brake Pads & Rotors",
+      "subtitle": "Bosch & Brembo fitments for hatchbacks & SUVs",
+      "priceOrMeta": "From ₹1,450",
+      "category": "Brakes"
+    },
+    {
+      "title": "AGM & EFB Car Batteries",
+      "subtitle": "48-month warranty with free installation",
+      "priceOrMeta": "From ₹4,800",
+      "category": "Electrical"
+    },
+    {
+      "title": "Full Synthetic Lubricants",
+      "subtitle": "5W-30 / 0W-20 API SP engine & gear oils",
+      "priceOrMeta": "₹680 / L",
+      "category": "Fluids"
+    },
+    {
+      "title": "LED Headlight & Wiper Kits",
+      "subtitle": "Plug-and-play H4/H7 6000K projector bulbs",
+      "priceOrMeta": "From ₹1,950",
+      "category": "Lighting"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/auto-spare-parts-shops-hero-a.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Car engine part\" by Rathinagiri is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/auto-spare-parts-shops-about-a.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Engine\" by Accretion Disc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/auto-spare-parts-shops-showcase-a.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"1973 Toyota Celica - V8 engine\" by dave_7 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/auto-spare-parts-shops-item-1-a.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"DIY in car entertainment system\" by Gavin Tapp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/auto-spare-parts-shops-item-2-a.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"1956 International S-160 Fire truck\" by dave_7 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "082-b",
+  "presetName": "Plastic and rubber products — Modern Studio",
+  "categoryId": "082",
+  "categoryName": "Plastic and rubber products",
+  "categorySlug": "plastic-rubber-products",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0284C7",
+    "secondary": "#09090B",
+    "accent": "#10B981",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E0F2FE",
+    "ink": "#09090B",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "ElastoTech Polymers",
+  "tagline": "Modern Plastic Built for Speed, Clarity & Trust",
+  "description": "ElastoTech Polymers delivers trusted plastic and rubber products backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ElastoTech Polymers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@plastic.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Custom Injection Molding",
+      "subtitle": "Multi-cavity toolroom & 80T–650T moulding presses",
+      "priceOrMeta": "OEM Parts",
+      "category": "Molding"
+    },
+    {
+      "title": "HDPE & PET Blow Containers",
+      "subtitle": "Chemical-resistant jerrycans & pharma bottles",
+      "priceOrMeta": "MOQ 2,000",
+      "category": "Containers"
+    },
+    {
+      "title": "EPDM & Silicone Gaskets",
+      "subtitle": "Heat & oil-resistant custom extruded seals",
+      "priceOrMeta": "Custom Die",
+      "category": "Rubber"
+    },
+    {
+      "title": "Recycled PCR Crates",
+      "subtitle": "Heavy-duty stackable logistics & agri crates",
+      "priceOrMeta": "Wholesale",
+      "category": "Crates"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/plastic-rubber-products-hero-b.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"plastic manufactured soles embroidered blue\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/plastic-rubber-products-about-b.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Main Street #7 - Zero production\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/plastic-rubber-products-showcase-b.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"365 x26 The Infamous Coffee Machine\" by David Masters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plastic-rubber-products-item-1-b.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Patience.\" by Erik Charlton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/plastic-rubber-products-item-2-b.webp",
+      "alt": "Plastic and rubber products - Plastic and rubber products (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"232-365 200811 Rainbow Sock Monkey\" by Nico Nelson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

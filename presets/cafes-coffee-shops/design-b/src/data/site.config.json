@@ -1,0 +1,130 @@
+{
+  "presetId": "002-b",
+  "presetName": "Cafes and coffee shops — Modern Studio",
+  "categoryId": "002",
+  "categoryName": "Cafes and coffee shops",
+  "categorySlug": "cafes-coffee-shops",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#EA580C",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Kopi Lab Espresso Bar",
+  "tagline": "Modern Cafes Built for Speed, Clarity & Trust",
+  "description": "Kopi Lab Espresso Bar delivers trusted cafes and coffee shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Kopi Lab Espresso Bar",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cafes.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Single Origin Pour Over",
+      "subtitle": "Chikmagalur estate medium roast, floral notes",
+      "priceOrMeta": "₹210",
+      "category": "Brew Bar"
+    },
+    {
+      "title": "Velvet Flat White",
+      "subtitle": "Double ristretto with micro-foamed milk",
+      "priceOrMeta": "₹190",
+      "category": "Espresso"
+    },
+    {
+      "title": "Pistachio Croissant",
+      "subtitle": "Twice-baked laminated French butter pastry",
+      "priceOrMeta": "₹220",
+      "category": "Bakery"
+    },
+    {
+      "title": "Yuzu Cold Brew Tonic",
+      "subtitle": "18-hour cold steep over botanical tonic",
+      "priceOrMeta": "₹240",
+      "category": "Cold Brew"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cafes-coffee-shops-hero-b.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"A Quick Snack! Fast Bar Clock in the Principe Pío Station in Madrid Spain\" by Arjan Richter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cafes-coffee-shops-about-b.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Starbucks Coffee - 31 High Street, Winchester\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/cafes-coffee-shops-showcase-b.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Long Winter Nights Pub Window\" by pavlinajane is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/cafes-coffee-shops-item-1-b.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"China Town London Chrismas Window\" by pavlinajane is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/cafes-coffee-shops-item-2-b.webp",
+      "alt": "Cafes and coffee shops - Cafes and coffee shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Chemex - IMG_1279\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

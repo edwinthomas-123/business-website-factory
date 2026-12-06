@@ -1,0 +1,130 @@
+{
+  "presetId": "033-b",
+  "presetName": "Security and facility services — Modern Studio",
+  "categoryId": "033",
+  "categoryName": "Security and facility services",
+  "categorySlug": "security-facility-services",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#09090B",
+    "accent": "#7C3AED",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "ShieldOps Management",
+  "tagline": "Modern Security Built for Speed, Clarity & Trust",
+  "description": "ShieldOps Management delivers trusted security and facility services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ShieldOps Management",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@security.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "24/7 Trained Guarding",
+      "subtitle": "Verified uniformed personnel for offices & retail",
+      "priceOrMeta": "Monthly Contract",
+      "category": "Manned Guarding"
+    },
+    {
+      "title": "CCTV & Access Control",
+      "subtitle": "AI perimeter alerts, biometric turnstiles & monitoring",
+      "priceOrMeta": "Turnkey Setup",
+      "category": "Electronic"
+    },
+    {
+      "title": "Corporate Housekeeping",
+      "subtitle": "Hospital-grade sanitization & pantry staffing",
+      "priceOrMeta": "Monthly Contract",
+      "category": "Facility"
+    },
+    {
+      "title": "Event Crowd & VIP Security",
+      "subtitle": "Licensed bouncers & access management",
+      "priceOrMeta": "Per Event",
+      "category": "Events"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/security-facility-services-hero-b.webp",
+      "alt": "Security and facility services - Security and facility services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Bank Security, Ethiopia\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/security-facility-services-about-b.webp",
+      "alt": "Security and facility services - Security and facility services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Borinqueneers open doors to peace and security\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/security-facility-services-showc-b.webp",
+      "alt": "Security and facility services - Security and facility services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Beijing Security Guard exercise\" by Beijing Patrol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/security-facility-services-item--b.webp",
+      "alt": "Security and facility services - Security and facility services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Soldiers continue work in Deh Yak [Image 1 of 47]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/security-facility-services-item--b.webp",
+      "alt": "Security and facility services - Security and facility services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Beijing Security Guard\" by Beijing Patrol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

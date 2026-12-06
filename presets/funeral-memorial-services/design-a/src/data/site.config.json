@@ -1,0 +1,129 @@
+{
+  "presetId": "102-a",
+  "presetName": "Funeral and memorial services — Signature Editorial",
+  "categoryId": "102",
+  "categoryName": "Funeral and memorial services",
+  "categorySlug": "funeral-memorial-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1D4ED8",
+    "secondary": "#1E3A8A",
+    "accent": "#0D9488",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Solace Dignified Memorials",
+  "tagline": "Solace Dignified Memorials — Signature Funeral & Curated Craft",
+  "description": "Solace Dignified Memorials delivers trusted funeral and memorial services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Solace Dignified Memorials",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@funeral.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "24/7 Compassionate Care",
+      "subtitle": "Immediate hearse transport & freezer preservation",
+      "priceOrMeta": "24 Hours",
+      "category": "Emergency"
+    },
+    {
+      "title": "Traditional & Custom Rites",
+      "subtitle": "Respectful arrangements across all faiths",
+      "priceOrMeta": "Full Support",
+      "category": "Ceremonies"
+    },
+    {
+      "title": "Documentation & Repatriation",
+      "subtitle": "Death certificate, NOC & domestic/air transit",
+      "priceOrMeta": "End-to-End",
+      "category": "Formalities"
+    },
+    {
+      "title": "Memorial Tributes & Florals",
+      "subtitle": "Printed keepsakes, floral tributes & live stream",
+      "priceOrMeta": "Included",
+      "category": "Memorial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/funeral-memorial-services-hero-a.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"lily pond, fountain, Central Park, New York City, autumn, fall, color,\" by David McSpadden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/funeral-memorial-services-about-a.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"reading in the garden,\" by David McSpadden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/funeral-memorial-services-showca-a.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"napping in the garden sunlight\" by David McSpadden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/funeral-memorial-services-item-1-a.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"strolling the Central Park Conservancy gardens\" by David McSpadden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/funeral-memorial-services-item-2-a.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Three Dancing Maidens\" by David McSpadden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

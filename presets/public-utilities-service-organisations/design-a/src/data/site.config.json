@@ -1,0 +1,131 @@
+{
+  "presetId": "116-a",
+  "presetName": "Public utilities and public service organisations — Signature Editorial",
+  "categoryId": "116",
+  "categoryName": "Public utilities and public service organisations",
+  "categorySlug": "public-utilities-service-organisations",
+  "groupName": "Government & Public Services",
+  "industryFamily": "government",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "civic-structured",
+  "navStyle": "centered-serif",
+  "heroStyle": "civic-banner",
+  "palette": {
+    "primary": "#0F4C81",
+    "secondary": "#092D4D",
+    "accent": "#047857",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E2E8F0",
+    "ink": "#0F172A",
+    "inkMuted": "#334155",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "GridWater Public Utility Template",
+  "tagline": "GridWater Public Utility Template — Signature Public utilities & Curated Craft",
+  "description": "GridWater Public Utility Template delivers trusted public utilities and public service organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GridWater Public Utility Template",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@public.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Public Services",
+  "secondaryCtaLabel": "View Notices",
+  "features": [
+    "Department Directory",
+    "Public Notices & Bulletins",
+    "Service Information",
+    "Office Timings & Locations",
+    "Accessible Navigation",
+    "Official Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Departments",
+    "Public Notices",
+    "Locations",
+    "Contact"
+  ],
+  "complianceMode": "government",
+  "complianceDisclaimer": "Official public-service design template. Do not impersonate government agencies or collect sensitive citizen identity documents without authorized government infrastructure.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Planned Outage Bulletins",
+      "subtitle": "Scheduled feeder & water pipeline maintenance alerts",
+      "priceOrMeta": "Zone-Wise",
+      "category": "Alerts"
+    },
+    {
+      "title": "24/7 Emergency Helplines",
+      "subtitle": "Toll-free fault reporting numbers (no login/data stored)",
+      "priceOrMeta": "Toll-Free",
+      "category": "Helpline"
+    },
+    {
+      "title": "New Connection Guidelines",
+      "subtitle": "Tariff slabs, safety norms & official portal links",
+      "priceOrMeta": "Public Guide",
+      "category": "Tariffs"
+    },
+    {
+      "title": "Conservation & Safety Tips",
+      "subtitle": "Solar net-metering & monsoon electrical safety",
+      "priceOrMeta": "Resources",
+      "category": "Awareness"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/public-utilities-service-organis-a.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"In Awerial settlement, a man charges a small fee to charge mobile phones on his solar-powered grid.\" by Oxfam East Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/public-utilities-service-organis-a.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Panels Grid\" by mikecogh is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/public-utilities-service-organis-a.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Array\" by CarbonNYC [in SF!] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/public-utilities-service-organis-a.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Port of San Diego's Green Port Program\" by Port of San Diego is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/public-utilities-service-organis-a.webp",
+      "alt": "Public utilities and public service organisations - Public utilities and public service organisations (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20110419-RD-LSC-0693\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

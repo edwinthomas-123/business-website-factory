@@ -1,0 +1,130 @@
+{
+  "presetId": "074-b",
+  "presetName": "Auto spare parts shops — Modern Studio",
+  "categoryId": "074",
+  "categoryName": "Auto spare parts shops",
+  "categorySlug": "auto-spare-parts-shops",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "modular-cards",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#0F172A",
+    "accent": "#F97316",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "GearBox Parts Supply",
+  "tagline": "Modern Auto spare parts shops Built for Speed, Clarity & Trust",
+  "description": "GearBox Parts Supply delivers trusted auto spare parts shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GearBox Parts Supply",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@auto.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "OEM Brake Pads & Rotors",
+      "subtitle": "Bosch & Brembo fitments for hatchbacks & SUVs",
+      "priceOrMeta": "From ₹1,450",
+      "category": "Brakes"
+    },
+    {
+      "title": "AGM & EFB Car Batteries",
+      "subtitle": "48-month warranty with free installation",
+      "priceOrMeta": "From ₹4,800",
+      "category": "Electrical"
+    },
+    {
+      "title": "Full Synthetic Lubricants",
+      "subtitle": "5W-30 / 0W-20 API SP engine & gear oils",
+      "priceOrMeta": "₹680 / L",
+      "category": "Fluids"
+    },
+    {
+      "title": "LED Headlight & Wiper Kits",
+      "subtitle": "Plug-and-play H4/H7 6000K projector bulbs",
+      "priceOrMeta": "From ₹1,950",
+      "category": "Lighting"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/auto-spare-parts-shops-hero-b.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Got a lesson in morotcyle repair for C's step-dad -- cleaning carburaror, chain/brake adjustment, spark plug, battery etc. Thx Terry!\" by dpstyles™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/auto-spare-parts-shops-about-b.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"95 Camaro Engine\" by BenjaminStraw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/auto-spare-parts-shops-showcase-b.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Motor Car - Citroen Cars Ltd, Light Fifteen Saloon, Slough, England, 1951\" by Photographer: Museums Victoria is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "src": "/images/catalog/auto-spare-parts-shops-item-1-b.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mercedes E Class W211 Full Body kit, Front Bumper, E55 E63\" by Prior Design NA (priordesignusa.com) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/auto-spare-parts-shops-item-2-b.webp",
+      "alt": "Auto spare parts shops - Auto spare parts shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"A hippo will fit into a Smart Car. Day 1\" by Thomas Tolkien is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

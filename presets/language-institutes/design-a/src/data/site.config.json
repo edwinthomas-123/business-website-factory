@@ -1,0 +1,129 @@
+{
+  "presetId": "049-a",
+  "presetName": "Language institutes — Signature Editorial",
+  "categoryId": "049",
+  "categoryName": "Language institutes",
+  "categorySlug": "language-institutes",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E3A8A",
+    "secondary": "#172554",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "LinguaSphere Academy",
+  "tagline": "LinguaSphere Academy — Signature Language institutes & Curated Craft",
+  "description": "LinguaSphere Academy delivers trusted language institutes backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LinguaSphere Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@language.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "IELTS & OET Band Prep",
+      "subtitle": "Speaking mock interviews & writing task feedback",
+      "priceOrMeta": "6 Weeks",
+      "category": "Test Prep"
+    },
+    {
+      "title": "German A1–B2 Intensive",
+      "subtitle": "Goethe-aligned grammar & native audio drills",
+      "priceOrMeta": "8 Weeks / Level",
+      "category": "European"
+    },
+    {
+      "title": "Spoken English Fluency",
+      "subtitle": "Confidence, pronunciation & business communication",
+      "priceOrMeta": "10 Weeks",
+      "category": "Fluency"
+    },
+    {
+      "title": "Corporate Business Japanese",
+      "subtitle": "JLPT N5–N3 with workplace etiquette training",
+      "priceOrMeta": "12 Weeks",
+      "category": "Asian"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/language-institutes-hero-a.webp",
+      "alt": "Language institutes - Language institutes (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"VersuS: love vs turin, visualizing the realtime lives of cities\" by xdxd_vs_xdxd is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/language-institutes-about-a.webp",
+      "alt": "Language institutes - Language institutes (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Army NCO inspires Ugandan teens - Natural Fire 10 - US Army Africa - 091012\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/language-institutes-showcase-a.webp",
+      "alt": "Language institutes - Language institutes (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Army NCO inspires Ugandan teens - Natural Fire 10 - U.S. Army Africa - October 2009\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/language-institutes-item-1-a.webp",
+      "alt": "Language institutes - Language institutes (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Army NCO inspires Ugandan teens - Natural Fire 10 - U.S. Army Africa - October 2009\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/language-institutes-item-2-a.webp",
+      "alt": "Language institutes - Language institutes (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"VersuS: love vs turin, visualizing the realtime lives of cities\" by xdxd_vs_xdxd is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

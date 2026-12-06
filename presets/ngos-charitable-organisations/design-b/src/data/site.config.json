@@ -1,0 +1,130 @@
+{
+  "presetId": "100-b",
+  "presetName": "NGOs and charitable organisations — Modern Studio",
+  "categoryId": "100",
+  "categoryName": "NGOs and charitable organisations",
+  "categorySlug": "ngos-charitable-organisations",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#6366F1",
+    "secondary": "#1E1B4B",
+    "accent": "#10B981",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "GreenRoots Civic Trust",
+  "tagline": "Modern NGOs Built for Speed, Clarity & Trust",
+  "description": "GreenRoots Civic Trust delivers trusted ngos and charitable organisations backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GreenRoots Civic Trust",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@ngos.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Digital Classrooms Initiative",
+      "subtitle": "Equipping 45 rural schools with solar tablets",
+      "priceOrMeta": "12,000 Students",
+      "category": "Education"
+    },
+    {
+      "title": "Zero-Hunger Community Kitchen",
+      "subtitle": "Nutritious midday meals across 8 districts",
+      "priceOrMeta": "3,500 Meals/Day",
+      "category": "Nutrition"
+    },
+    {
+      "title": "Volunteer Weekend Drives",
+      "subtitle": "Join mentoring, clean-up & medical camps",
+      "priceOrMeta": "Open Sign-Up",
+      "category": "Volunteer"
+    },
+    {
+      "title": "80G Transparent Annual Reports",
+      "subtitle": "Audited impact ledger & CSR partnership briefs",
+      "priceOrMeta": "Verified Trust",
+      "category": "Governance"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/ngos-charitable-organisations-he-b.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"191115-N-UG979-0251\" by United States Naval Academy Photo Archive is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/ngos-charitable-organisations-ab-b.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20111031-FNS-LSC-0348\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/ngos-charitable-organisations-sh-b.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"MTA Delivers Employee Donations to Food Banks Throughout Service Region\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/ngos-charitable-organisations-it-b.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"10th CAB Food Drive Ruck\" by Fort Drum & 10th Mountain Division (LI) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/ngos-charitable-organisations-it-b.webp",
+      "alt": "NGOs and charitable organisations - NGOs and charitable organisations (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Feds Feed Families\" by Fort George G. Meade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "046-a",
+  "presetName": "Tuition and coaching centres — Signature Editorial",
+  "categoryId": "046",
+  "categoryName": "Tuition and coaching centres",
+  "categorySlug": "tuition-coaching-centres",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#312E81",
+    "secondary": "#1E1B4B",
+    "accent": "#D97706",
+    "surface": "#FCFBF7",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "ScholarsEdge Academy",
+  "tagline": "ScholarsEdge Academy — Signature Tuition & Curated Craft",
+  "description": "ScholarsEdge Academy delivers trusted tuition and coaching centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "ScholarsEdge Academy",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tuition.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Board Exam Foundation (8–10)",
+      "subtitle": "Concept mastery in Math & Science with weekly tests",
+      "priceOrMeta": "Small Batch (20)",
+      "category": "Foundation"
+    },
+    {
+      "title": "NEET & JEE Intensive",
+      "subtitle": "Daily doubt clinics, OMR mocks & rank analytics",
+      "priceOrMeta": "1 & 2 Year Batches",
+      "category": "Entrance"
+    },
+    {
+      "title": "1-on-1 Remedial Mentoring",
+      "subtitle": "Personalized pace recovery & parent progress reports",
+      "priceOrMeta": "Flexible Slots",
+      "category": "Personal"
+    },
+    {
+      "title": "Summer Crash Workshops",
+      "subtitle": "6-week formula & problem-solving bootcamps",
+      "priceOrMeta": "Seasonal",
+      "category": "Workshops"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tuition-coaching-centres-hero-a.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Principal Mortimer C. Ritter addresses an academic class at the Needle Trades High School, New York, in April 6, 1944. Students include Fergel Levine, Jean Cultrera, and Ellen Perino.\" by Kheel Center, Cornell University Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/tuition-coaching-centres-about-a.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Study hard\" by bartosz.maciejewski is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/tuition-coaching-centres-showcas-a.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"IMG_4131-205\" by Kars4Kids is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tuition-coaching-centres-item-1-a.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"007, THE FAT MAN AND THE THIN MAN ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tuition-coaching-centres-item-2-a.webp",
+      "alt": "Tuition and coaching centres - Tuition and coaching centres (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"anonima_armonisti_gruppo_001[1]\" by www.audio-luci-store.it is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "093-a",
+  "presetName": "Yoga and meditation studios — Signature Editorial",
+  "categoryId": "093",
+  "categoryName": "Yoga and meditation studios",
+  "categorySlug": "yoga-meditation-studios",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#064E3B",
+    "secondary": "#022C22",
+    "accent": "#10B981",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#ECFDF5",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Sattva Yoga Shala",
+  "tagline": "Sattva Yoga Shala — Signature Yoga & Curated Craft",
+  "description": "Sattva Yoga Shala delivers trusted yoga and meditation studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Sattva Yoga Shala",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@yoga.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Hatha & Vinyasa Flow",
+      "subtitle": "Morning & evening breath-led alignment classes",
+      "priceOrMeta": "₹1,800 / mo",
+      "category": "Daily Practice"
+    },
+    {
+      "title": "Yin & Sound Bath Meditation",
+      "subtitle": "Deep fascia release & Tibetan singing bowls",
+      "priceOrMeta": "Wed / Sun",
+      "category": "Mindfulness"
+    },
+    {
+      "title": "Prenatal & Restorative Yoga",
+      "subtitle": "Gentle pelvic & back support with props",
+      "priceOrMeta": "Small Batch",
+      "category": "Specialty"
+    },
+    {
+      "title": "200-Hr Teacher Training",
+      "subtitle": "Yoga Alliance certified 4-week immersion",
+      "priceOrMeta": "Next Cohort",
+      "category": "Certification"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/yoga-meditation-studios-hero-a.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Lama Pema Wangyal Rinpoche, Dilgo Khyentse, Tour of HH Dilgo Khyentse Rinpoche at Sakya Ward St Dharma Center Seattle Washington USA 1976\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/yoga-meditation-studios-about-a.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Thoughtful moment\" by The Sean & Lauren Spectacular is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/yoga-meditation-studios-showcase-a.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"HH Jigdal Dagchen Rinpoche lead lama Sakya Ward St Dharma Center Seattle Washington USA 1976\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/yoga-meditation-studios-item-1-a.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"HH Jigdal Dagchen Rinpoche, Cy Stearns, Tour of HH Dilgo Khyentse Rinpoche at Sakya Ward St Dharma Center Seattle Washington USA 1976\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/yoga-meditation-studios-item-2-a.webp",
+      "alt": "Yoga and meditation studios - Yoga and meditation studios (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"HH Dilgo Khyentse Rinpoche at Sakya Dharma Center Ward St. Initiation Seattle Washington USA 1976\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

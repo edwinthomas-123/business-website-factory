@@ -1,0 +1,130 @@
+{
+  "presetId": "056-b",
+  "presetName": "Interior design studios — Modern Studio",
+  "categoryId": "056",
+  "categoryName": "Interior design studios",
+  "categorySlug": "interior-design-studios",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#0F766E",
+    "secondary": "#111827",
+    "accent": "#F59E0B",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "SpaceCraft Design Studio",
+  "tagline": "Modern Interior design studios Built for Speed, Clarity & Trust",
+  "description": "SpaceCraft Design Studio delivers trusted interior design studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SpaceCraft Design Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@interior.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Home Turnkey Interiors",
+      "subtitle": "Modular kitchen, wardrobes, false ceiling & decor",
+      "priceOrMeta": "45-Day Delivery",
+      "category": "Residential"
+    },
+    {
+      "title": "Modular Kitchen Systems",
+      "subtitle": "BWP marine ply, Hettich hardware & quartz counters",
+      "priceOrMeta": "From ₹1.8 Lakhs",
+      "category": "Kitchens"
+    },
+    {
+      "title": "Boutique Retail & Cafes",
+      "subtitle": "Brand-aligned spatial design, lighting & millwork",
+      "priceOrMeta": "Commercial",
+      "category": "Hospitality"
+    },
+    {
+      "title": "3D Moodboards & Styling",
+      "subtitle": "Furniture curation, soft furnishings & art",
+      "priceOrMeta": "Consultation",
+      "category": "Styling"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/interior-design-studios-hero-b.webp",
+      "alt": "Interior design studios - Interior design studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Office, office interior, conference room,office space,meeting room,boardroom,office room,modern office Interior,board room,office lights,armchair,board,business,chair,chairs,Commercial,company,contemporary,\" by www.ilmicrofono.it is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/interior-design-studios-about-b.webp",
+      "alt": "Interior design studios - Interior design studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"modern-office-interior-glass-walls-3072x1729\" by WizGeneratorImages is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/interior-design-studios-showcase-b.webp",
+      "alt": "Interior design studios - Interior design studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Modern office interior\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/interior-design-studios-item-1-b.webp",
+      "alt": "Interior design studios - Interior design studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Indoor close-up shot of lush green palm fronds featuring slender leaflets, with a softly blurred modern office interior in the background.\" by Rashed Hossain is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/interior-design-studios-item-2-b.webp",
+      "alt": "Interior design studios - Interior design studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Modern office interior featuring a unique, geometric wall nook with striped cushions. Glass walls reveal a vibrant green and red decor.\" by Rashed Hossain is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

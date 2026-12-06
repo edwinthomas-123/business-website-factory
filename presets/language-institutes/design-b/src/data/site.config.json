@@ -1,0 +1,130 @@
+{
+  "presetId": "049-b",
+  "presetName": "Language institutes — Modern Studio",
+  "categoryId": "049",
+  "categoryName": "Language institutes",
+  "categorySlug": "language-institutes",
+  "groupName": "Education & Learning",
+  "industryFamily": "education",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#7C3AED",
+    "secondary": "#1E1B4B",
+    "accent": "#F59E0B",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "FluentBridge Institute",
+  "tagline": "Modern Language institutes Built for Speed, Clarity & Trust",
+  "description": "FluentBridge Institute delivers trusted language institutes backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FluentBridge Institute",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@language.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Apply / Enquire",
+  "secondaryCtaLabel": "Explore Programs",
+  "features": [
+    "Courses & Programs",
+    "Curriculum Breakdown",
+    "Faculty Profiles",
+    "Admission Enquiry",
+    "Academic Calendar",
+    "FAQs"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs",
+    "Faculty",
+    "Admissions",
+    "Campus Life",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "IELTS & OET Band Prep",
+      "subtitle": "Speaking mock interviews & writing task feedback",
+      "priceOrMeta": "6 Weeks",
+      "category": "Test Prep"
+    },
+    {
+      "title": "German A1–B2 Intensive",
+      "subtitle": "Goethe-aligned grammar & native audio drills",
+      "priceOrMeta": "8 Weeks / Level",
+      "category": "European"
+    },
+    {
+      "title": "Spoken English Fluency",
+      "subtitle": "Confidence, pronunciation & business communication",
+      "priceOrMeta": "10 Weeks",
+      "category": "Fluency"
+    },
+    {
+      "title": "Corporate Business Japanese",
+      "subtitle": "JLPT N5–N3 with workplace etiquette training",
+      "priceOrMeta": "12 Weeks",
+      "category": "Asian"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/language-institutes-hero-b.webp",
+      "alt": "Language institutes - Language institutes (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Magical Access Spring Camp\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/language-institutes-about-b.webp",
+      "alt": "Language institutes - Language institutes (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Magical Access Spring Camp\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/language-institutes-showcase-b.webp",
+      "alt": "Language institutes - Language institutes (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Magical Access Spring Camp\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/language-institutes-item-1-b.webp",
+      "alt": "Language institutes - Language institutes (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Magical Access Spring Camp\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/language-institutes-item-2-b.webp",
+      "alt": "Language institutes - Language institutes (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Magical Access Spring Camp\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

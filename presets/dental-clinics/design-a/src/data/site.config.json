@@ -1,0 +1,131 @@
+{
+  "presetId": "038-a",
+  "presetName": "Dental clinics — Signature Editorial",
+  "categoryId": "038",
+  "categoryName": "Dental clinics",
+  "categorySlug": "dental-clinics",
+  "groupName": "Healthcare & Wellness",
+  "industryFamily": "healthcare",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#155E75",
+    "secondary": "#083344",
+    "accent": "#059669",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#ECFEFF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "PearlCraft Dental Studio",
+  "tagline": "PearlCraft Dental Studio — Signature Dental clinics & Curated Craft",
+  "description": "PearlCraft Dental Studio delivers trusted dental clinics backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PearlCraft Dental Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@dental.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sat: 8:30 AM – 8:30 PM",
+  "primaryCtaLabel": "Request Appointment",
+  "secondaryCtaLabel": "Our Departments",
+  "features": [
+    "Department Directory",
+    "Doctor Profiles",
+    "Appointment Request",
+    "Clinic Timings",
+    "Patient Info & FAQs",
+    "Emergency Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Departments",
+    "Doctors",
+    "Appointments",
+    "About",
+    "Contact"
+  ],
+  "complianceMode": "healthcare",
+  "complianceDisclaimer": "Informational template only. Do not submit sensitive medical records through unauthenticated demo forms. Consult a licensed practitioner for medical advice.",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Preventive Scaling & Checkup",
+      "subtitle": "Digital intraoral scan & ultrasonic prophylaxis",
+      "priceOrMeta": "45 Mins",
+      "category": "Preventive"
+    },
+    {
+      "title": "Clear Aligners & Braces",
+      "subtitle": "3D smile simulation & custom orthodontic trays",
+      "priceOrMeta": "Consultation",
+      "category": "Orthodontics"
+    },
+    {
+      "title": "Single-Visit Root Canal",
+      "subtitle": "Microscope-assisted painless endodontic care",
+      "priceOrMeta": "60 Mins",
+      "category": "Restorative"
+    },
+    {
+      "title": "Ceramic Veneers & Implants",
+      "subtitle": "Digital smile design & titanium implant prosthetics",
+      "priceOrMeta": "By Appointment",
+      "category": "Cosmetic"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/dental-clinics-hero-a.webp",
+      "alt": "Dental clinics - Dental clinics (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Modern dental clinic with tools, patient chair and equipment\" by moatazmustapha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/dental-clinics-about-a.webp",
+      "alt": "Dental clinics - Dental clinics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Modern dental clinic with tools, patient chair and equipment\" by moatazmustapha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/dental-clinics-showcase-a.webp",
+      "alt": "Dental clinics - Dental clinics (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Modern dental clinic with tools, patient chair and equipment\" by moatazmustapha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/dental-clinics-item-1-a.webp",
+      "alt": "Dental clinics - Dental clinics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"83006075PS627_India_Plac.JP\" by mahmoud99725 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/dental-clinics-item-2-a.webp",
+      "alt": "Dental clinics - Dental clinics (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Rail Dental Clinic, 1946\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    }
+  ]
+}

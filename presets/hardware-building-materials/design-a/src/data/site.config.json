@@ -1,0 +1,129 @@
+{
+  "presetId": "021-a",
+  "presetName": "Hardware and building materials — Signature Editorial",
+  "categoryId": "021",
+  "categoryName": "Hardware and building materials",
+  "categorySlug": "hardware-building-materials",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "clinical-trust",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Apex BuildMart Supplies",
+  "tagline": "Apex BuildMart Supplies — Signature Hardware & Curated Craft",
+  "description": "Apex BuildMart Supplies delivers trusted hardware and building materials backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Apex BuildMart Supplies",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@hardware.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vitrified Porcelain Tiles",
+      "subtitle": "1200x600mm matte statuario finish (Box of 2)",
+      "priceOrMeta": "₹1,650 / box",
+      "category": "Flooring"
+    },
+    {
+      "title": "Brushless Hammer Drill Kit",
+      "subtitle": "20V Li-Ion dual battery with 40-piece bit case",
+      "priceOrMeta": "₹8,900",
+      "category": "Power Tools"
+    },
+    {
+      "title": "SS304 Mortise Door Handle",
+      "subtitle": "Satin nickel architectural lever lockset",
+      "priceOrMeta": "₹2,450",
+      "category": "Hardware"
+    },
+    {
+      "title": "WeatherShield Exterior Paint",
+      "subtitle": "20L elastomeric anti-fungal emulsion bucket",
+      "priceOrMeta": "₹5,800",
+      "category": "Paints"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/hardware-building-materials-hero-a.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Broadway, north from Sixth Street, Los Angeles, ca.1906 (CHS-5200)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hardware-building-materials-abou-a.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Black Country Living Museum - The Village Centre - Hardware Shop - RITO and PLUVEX - signs\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hardware-building-materials-show-a.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"The Huntington and Hopkins Hardware Store - Old Sacramento, CA\" by Trailmix.Net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hardware-building-materials-item-a.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Hinge Pin with Nosegay\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hardware-building-materials-item-a.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Impressionist Photograph of Interior Hardware, Bet Emmanuel\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

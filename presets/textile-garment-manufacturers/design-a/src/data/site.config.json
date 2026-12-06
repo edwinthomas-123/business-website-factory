@@ -1,0 +1,129 @@
+{
+  "presetId": "079-a",
+  "presetName": "Textile and garment manufacturers — Signature Editorial",
+  "categoryId": "079",
+  "categoryName": "Textile and garment manufacturers",
+  "categorySlug": "textile-garment-manufacturers",
+  "groupName": "Manufacturing & Industrial",
+  "industryFamily": "manufacturing",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "executive-minimal",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "LoomWorks Apparel Mfg.",
+  "tagline": "LoomWorks Apparel Mfg. — Signature Textile & Curated Craft",
+  "description": "LoomWorks Apparel Mfg. delivers trusted textile and garment manufacturers backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "LoomWorks Apparel Mfg.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@textile.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Request Bulk Quote",
+  "secondaryCtaLabel": "Our Capabilities",
+  "features": [
+    "Product & Machinery Catalog",
+    "Manufacturing Capabilities",
+    "ISO & Quality Certifications",
+    "Industries Served",
+    "Bulk RFQ Form",
+    "Distributor Contact"
+  ],
+  "includedPages": [
+    "Home",
+    "Capabilities",
+    "Products",
+    "Quality & Specs",
+    "Bulk Quote",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Organic Cotton Knitwear",
+      "subtitle": "GOTS-certified combed jersey & French terry tees",
+      "priceOrMeta": "MOQ 200 / Style",
+      "category": "Knits"
+    },
+    {
+      "title": "Woven Shirts & Uniforms",
+      "subtitle": "Corporate, hospitality & school bulk tailoring",
+      "priceOrMeta": "MOQ 100 Sets",
+      "category": "Uniforms"
+    },
+    {
+      "title": "Home Linen & Towels",
+      "subtitle": "Hotel-grade 400TC percale sheets & bath terry",
+      "priceOrMeta": "Bulk Export",
+      "category": "Home Textile"
+    },
+    {
+      "title": "Private Label Cut & Sew",
+      "subtitle": "Tech-pack sampling in 10 days + screen/DTF print",
+      "priceOrMeta": "Full Package",
+      "category": "OEM"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/textile-garment-manufacturers-he-a.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Textiles: weaving loom (above), two\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/textile-garment-manufacturers-ab-a.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Textiles: weaving loom (above), two\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/textile-garment-manufacturers-sh-a.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Sacred Valley NGOs 052 - Awamaki weaving tour\" by mckaysavage is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/textile-garment-manufacturers-it-a.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Lowell - Massachusetts - Historic Park - Boott Mill Weave Room\" by Onasill - Bill Badzo - 149 Million Views - Thank Y is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/textile-garment-manufacturers-it-a.webp",
+      "alt": "Textile and garment manufacturers - Textile and garment manufacturers (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"IMG_3197\" by krunkwerke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

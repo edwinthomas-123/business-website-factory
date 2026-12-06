@@ -1,0 +1,130 @@
+{
+  "presetId": "004-b",
+  "presetName": "Fast food and street food — Modern Studio",
+  "categoryId": "004",
+  "categoryName": "Fast food and street food",
+  "categorySlug": "fast-food-street-food",
+  "groupName": "Food & Hospitality",
+  "industryFamily": "food",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#0D9488",
+    "secondary": "#134E4A",
+    "accent": "#EA580C",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#F0FDFA",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Zest Street Kitchen",
+  "tagline": "Modern Fast food Built for Speed, Clarity & Trust",
+  "description": "Zest Street Kitchen delivers trusted fast food and street food backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Zest Street Kitchen",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@fast.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Explore Menu",
+  "secondaryCtaLabel": "Reserve a Table",
+  "features": [
+    "Categorized Menu",
+    "Table Reservations",
+    "Dietary Tags",
+    "Opening Hours",
+    "WhatsApp Order Enquiry",
+    "Google Maps"
+  ],
+  "includedPages": [
+    "Home",
+    "Menu",
+    "Reservations",
+    "About",
+    "Gallery",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Double Smash Cheeseburger",
+      "subtitle": "Aged cheddar, pickled jalapenos, brioche bun",
+      "priceOrMeta": "₹260",
+      "category": "Burgers"
+    },
+    {
+      "title": "Peri-Peri Loaded Fries",
+      "subtitle": "Crisp skin-on fries, smoky garlic aioli",
+      "priceOrMeta": "₹170",
+      "category": "Sides"
+    },
+    {
+      "title": "Crispy Paneer Wrap",
+      "subtitle": "Chargrilled flatbread, mint slaw & spice glaze",
+      "priceOrMeta": "₹190",
+      "category": "Wraps"
+    },
+    {
+      "title": "Spiced Mango Shake",
+      "subtitle": "Thick churned Alphonso shake with chilli rim",
+      "priceOrMeta": "₹150",
+      "category": "Shakes"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/fast-food-street-food-hero-b.webp",
+      "alt": "Fast food and street food - Fast food and street food (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Smash Burger Neon Pig Tupelo Mississippi\" by amanderson2 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/fast-food-street-food-about-b.webp",
+      "alt": "Fast food and street food - Fast food and street food (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Fish and dill for 2 - close-up - Cha Ca La Vong VND120000 each\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/fast-food-street-food-showcase-b.webp",
+      "alt": "Fast food and street food - Fast food and street food (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Fish and dill for 2 - Cha Ca La Vong VND120000 each\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fast-food-street-food-item-1-b.webp",
+      "alt": "Fast food and street food - Fast food and street food (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Dill, Spring Onion, Rice Vermicelli, Coriander, Hot Mint, Peanuts - Cha Ca La Vong\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/fast-food-street-food-item-2-b.webp",
+      "alt": "Fast food and street food - Fast food and street food (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Diners 2 - Cha Ca La Vong\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "presetId": "070-b",
+  "presetName": "Bike and scooter dealerships — Modern Studio",
+  "categoryId": "070",
+  "categoryName": "Bike and scooter dealerships",
+  "categorySlug": "bike-scooter-dealerships",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#2563EB",
+    "secondary": "#0F172A",
+    "accent": "#F97316",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#EFF6FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "VoltRide Moto & Scooters",
+  "tagline": "Modern Bike Built for Speed, Clarity & Trust",
+  "description": "VoltRide Moto & Scooters delivers trusted bike and scooter dealerships backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "VoltRide Moto & Scooters",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@bike.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "350cc Classic Roadster",
+      "subtitle": "Dual-channel ABS, slipper clutch & alloy wheels",
+      "priceOrMeta": "₹2.08 Lakhs",
+      "category": "Motorcycles"
+    },
+    {
+      "title": "Smart Electric Scooter",
+      "subtitle": "145 km IDC range, TFT navigation & reverse assist",
+      "priceOrMeta": "₹1.29 Lakhs",
+      "category": "EV Scooters"
+    },
+    {
+      "title": "125cc Family Commuter",
+      "subtitle": "62 km/l mileage, silent start & USB charging",
+      "priceOrMeta": "₹94,000",
+      "category": "Commuter"
+    },
+    {
+      "title": "Riding Gear & Helmets",
+      "subtitle": "ECE 22.06 certified helmets & armored jackets",
+      "priceOrMeta": "From ₹2,400",
+      "category": "Gear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/bike-scooter-dealerships-hero-b.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Holden HK Monaro GTS trails a Buckle Mini Monaco down through Craven A Corner at Catalina Park Circuit, Katoomba\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/bike-scooter-dealerships-about-b.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hangang Park (한강 공원)\" by Seoul Guide Korea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bike-scooter-dealerships-showcas-b.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Hangang Park (한강 공원)\" by Seoul Guide Korea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bike-scooter-dealerships-item-1-b.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Hangang Park (한강 공원)\" by Seoul Guide Korea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bike-scooter-dealerships-item-2-b.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Honda CL450 (1972)\" by SG2012 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

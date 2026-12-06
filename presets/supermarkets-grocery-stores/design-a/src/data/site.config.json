@@ -1,0 +1,129 @@
+{
+  "presetId": "022-a",
+  "presetName": "Supermarkets and grocery stores — Signature Editorial",
+  "categoryId": "022",
+  "categoryName": "Supermarkets and grocery stores",
+  "categorySlug": "supermarkets-grocery-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#4A2C2A",
+    "secondary": "#2E1A19",
+    "accent": "#C28E5C",
+    "surface": "#FDFBF9",
+    "surfaceAlt": "#F4ECE6",
+    "ink": "#1E1514",
+    "inkMuted": "#635351",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "GreenBasket FreshMart",
+  "tagline": "GreenBasket FreshMart — Signature Supermarkets & Curated Craft",
+  "description": "GreenBasket FreshMart delivers trusted supermarkets and grocery stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "GreenBasket FreshMart",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@supermarkets.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Farm-Fresh Organic Box",
+      "subtitle": "5 kg seasonal vegetables, greens & herbs",
+      "priceOrMeta": "₹499",
+      "category": "Produce"
+    },
+    {
+      "title": "A2 Cultured Cow Ghee",
+      "subtitle": "Bilona-churned pure clarified butter (500ml)",
+      "priceOrMeta": "₹680",
+      "category": "Dairy"
+    },
+    {
+      "title": "Aged Basmati Rice 10kg",
+      "subtitle": "Extra-long aromatic grain, 24-month aged",
+      "priceOrMeta": "₹1,320",
+      "category": "Staples"
+    },
+    {
+      "title": "Artisanal Pantry Bundle",
+      "subtitle": "Cold-pressed oils, pulses, jaggery & spices",
+      "priceOrMeta": "₹1,150",
+      "category": "Bundles"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/supermarkets-grocery-stores-hero-a.webp",
+      "alt": "Supermarkets and grocery stores - Supermarkets and grocery stores (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"080409 Boston Organics box\" by Dan4th is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/supermarkets-grocery-stores-abou-a.webp",
+      "alt": "Supermarkets and grocery stores - Supermarkets and grocery stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"$100 of vegan groceries\" by Lisa Brewster is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/supermarkets-grocery-stores-show-a.webp",
+      "alt": "Supermarkets and grocery stores - Supermarkets and grocery stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"20111031-FNS-LSC-0139\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/supermarkets-grocery-stores-item-a.webp",
+      "alt": "Supermarkets and grocery stores - Supermarkets and grocery stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20111031-FNS-LSC-0204\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/supermarkets-grocery-stores-item-a.webp",
+      "alt": "Supermarkets and grocery stores - Supermarkets and grocery stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"20111031-FNS-LSC-0110\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

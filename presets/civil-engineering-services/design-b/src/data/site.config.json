@@ -1,0 +1,130 @@
+{
+  "presetId": "057-b",
+  "presetName": "Civil engineering services — Modern Studio",
+  "categoryId": "057",
+  "categoryName": "Civil engineering services",
+  "categorySlug": "civil-engineering-services",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "dark-spotlight",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "SpanLine Engineering",
+  "tagline": "Modern Civil engineering services Built for Speed, Clarity & Trust",
+  "description": "SpanLine Engineering delivers trusted civil engineering services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SpanLine Engineering",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@civil.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Structural Analysis & Design",
+      "subtitle": "STAAD.Pro / ETABS seismic-compliant detailing",
+      "priceOrMeta": "IS Code Compliant",
+      "category": "Structural"
+    },
+    {
+      "title": "Geotechnical Soil Testing",
+      "subtitle": "Borehole SPT logs & foundation recommendations",
+      "priceOrMeta": "5-Day Report",
+      "category": "Geotech"
+    },
+    {
+      "title": "Topographic Land Survey",
+      "subtitle": "DGPS & drone photogrammetry contour mapping",
+      "priceOrMeta": "Per Acre",
+      "category": "Surveying"
+    },
+    {
+      "title": "Structural Stability Audit",
+      "subtitle": "NDT rebound hammer & ultrasonic pulse testing",
+      "priceOrMeta": "Certified Report",
+      "category": "Audits"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/civil-engineering-services-hero-b.webp",
+      "alt": "Civil engineering services - Civil engineering services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Madeira Motorway\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/civil-engineering-services-about-b.webp",
+      "alt": "Civil engineering services - Civil engineering services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bicycle Detector Pavement Marking for traffic signals, MUTCD Fig. 9C-7\" by joshua_putnam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/civil-engineering-services-showc-b.webp",
+      "alt": "Civil engineering services - Civil engineering services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Interstate 10 - Papago Freeway Tunnel / Deck Park Tunnel at Night (2)\" by squeaks2569 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/civil-engineering-services-item--b.webp",
+      "alt": "Civil engineering services - Civil engineering services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"CN Tower footings, Toronto\" by Bobolink is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/civil-engineering-services-item--b.webp",
+      "alt": "Civil engineering services - Civil engineering services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Interstate 10 - Papago Freeway Tunnel / Deck Park Tunnel (1)\" by squeaks2569 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

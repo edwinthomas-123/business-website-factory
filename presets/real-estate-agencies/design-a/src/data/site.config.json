@@ -1,0 +1,129 @@
+{
+  "presetId": "053-a",
+  "presetName": "Real estate agencies — Signature Editorial",
+  "categoryId": "053",
+  "categoryName": "Real estate agencies",
+  "categorySlug": "real-estate-agencies",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#292524",
+    "secondary": "#1C1917",
+    "accent": "#A16207",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#F1EFEA",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Sovereign Estates Realty",
+  "tagline": "Sovereign Estates Realty — Signature Real estate agencies & Curated Craft",
+  "description": "Sovereign Estates Realty delivers trusted real estate agencies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Sovereign Estates Realty",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@real.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Skyline 3BHK Residences",
+      "subtitle": "1,850 sq.ft, clubhouse, river-facing balconies",
+      "priceOrMeta": "₹1.25 Cr",
+      "category": "Apartments"
+    },
+    {
+      "title": "Botanica Villa Plots",
+      "subtitle": "Gated 2,400 sq.ft DTCP/RERA approved plots",
+      "priceOrMeta": "₹68 Lakhs",
+      "category": "Plots"
+    },
+    {
+      "title": "Grade-A Commercial Floors",
+      "subtitle": "Main road frontage retail & IT office spaces",
+      "priceOrMeta": "₹110 / sq.ft",
+      "category": "Commercial"
+    },
+    {
+      "title": "Zero-Hassle Resale Desk",
+      "subtitle": "Verified legal title check & home loan assist",
+      "priceOrMeta": "1% Advisory",
+      "category": "Services"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/real-estate-agencies-hero-a.webp",
+      "alt": "Real estate agencies - Real estate agencies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"1957 American Home\" by SportSuburban is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/real-estate-agencies-about-a.webp",
+      "alt": "Real estate agencies - Real estate agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Delhi Properties - Real Estate India - Unitech Grande\" by nancyarora2020 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/real-estate-agencies-showcase-a.webp",
+      "alt": "Real estate agencies - Real estate agencies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Chandigarh Properties - Real Estate India - Uppal's Marble Arch Interior\" by nancyarora2020 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/real-estate-agencies-item-1-a.webp",
+      "alt": "Real estate agencies - Real estate agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Kolkata Properties - Real Estate India - Sunny Fort\" by nancyarora2020 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/real-estate-agencies-item-2-a.webp",
+      "alt": "Real estate agencies - Real estate agencies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Pool\" by andrewarchy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

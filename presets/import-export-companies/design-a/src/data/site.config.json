@@ -1,0 +1,129 @@
+{
+  "presetId": "036-a",
+  "presetName": "Import and export companies — Signature Editorial",
+  "categoryId": "036",
+  "categoryName": "Import and export companies",
+  "categorySlug": "import-export-companies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "warm-heritage",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "Oceanic Exim Corporation",
+  "tagline": "Oceanic Exim Corporation — Signature Import & Curated Craft",
+  "description": "Oceanic Exim Corporation delivers trusted import and export companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Oceanic Exim Corporation",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@import.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Sea & Air Freight Forwarding",
+      "subtitle": "FCL, LCL & priority air cargo across 45 ports",
+      "priceOrMeta": "CIF / FOB",
+      "category": "Freight"
+    },
+    {
+      "title": "Customs & DGFT Clearance",
+      "subtitle": "IEC, RoDTEP, COO & phytosanitary documentation",
+      "priceOrMeta": "Per Shipment",
+      "category": "Compliance"
+    },
+    {
+      "title": "Agri & Textile Sourcing",
+      "subtitle": "Factory QA inspection & container stuffing",
+      "priceOrMeta": "Commission / FOB",
+      "category": "Sourcing"
+    },
+    {
+      "title": "Letter of Credit Advisory",
+      "subtitle": "Incoterms structuring & marine cargo insurance",
+      "priceOrMeta": "Trade Desk",
+      "category": "Trade Finance"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/import-export-companies-hero-a.webp",
+      "alt": "Import and export companies - Import and export companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Bow View\" by Bill Ward's Brickpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/import-export-companies-about-a.webp",
+      "alt": "Import and export companies - Import and export companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Port of Oakland Crane Horses\" by Wilson Hui is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/import-export-companies-showcase-a.webp",
+      "alt": "Import and export companies - Import and export companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"RMS Olympic at White Star Piers 1911\" by Images of History is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/import-export-companies-item-1-a.webp",
+      "alt": "Import and export companies - Import and export companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"FINNSUN\" by Wolfgang.W.  is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/import-export-companies-item-2-a.webp",
+      "alt": "Import and export companies - Import and export companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"High and Dry\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

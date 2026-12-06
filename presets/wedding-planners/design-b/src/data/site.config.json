@@ -1,0 +1,130 @@
+{
+  "presetId": "084-b",
+  "presetName": "Wedding planners — Modern Studio",
+  "categoryId": "084",
+  "categoryName": "Wedding planners",
+  "categorySlug": "wedding-planners",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#6366F1",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "Aureole Celebrations",
+  "tagline": "Modern Wedding planners Built for Speed, Clarity & Trust",
+  "description": "Aureole Celebrations delivers trusted wedding planners backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Aureole Celebrations",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@wedding.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Full Destination Planning",
+      "subtitle": "Venue scouting, hospitality, logistics & RSVP desk",
+      "priceOrMeta": "End-to-End",
+      "category": "Full Service"
+    },
+    {
+      "title": "Bespoke Floral & Mandap Design",
+      "subtitle": "Custom architectural sets & fresh blooms",
+      "priceOrMeta": "Custom Theme",
+      "category": "Design"
+    },
+    {
+      "title": "Day-Of Production & Runsheet",
+      "subtitle": "Multi-coordinator execution & vendor management",
+      "priceOrMeta": "3-Day Coverage",
+      "category": "Coordination"
+    },
+    {
+      "title": "Entertainment & Artist Booking",
+      "subtitle": "Live Sufi bands, DJs & folk troupes",
+      "priceOrMeta": "Curated",
+      "category": "Entertainment"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/wedding-planners-hero-b.webp",
+      "alt": "Wedding planners - Wedding planners (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Premium Club Luxury Bathroom\" by Sofitel Dubai Downtown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-planners-about-b.webp",
+      "alt": "Wedding planners - Wedding planners (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Plage Nature Deco\" by Plage Vinilos y Decoración is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/wedding-planners-showcase-b.webp",
+      "alt": "Wedding planners - Wedding planners (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Prestige Suite Office Detail\" by Sofitel Dubai Downtown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-planners-item-1-b.webp",
+      "alt": "Wedding planners - Wedding planners (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Premium Luxury Twin Bathroom\" by Sofitel Dubai Downtown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/wedding-planners-item-2-b.webp",
+      "alt": "Wedding planners - Wedding planners (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Interior of restaurant with no people. Bali island.\" by Artem Beliaikin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# SpinCycle Express
+
+> **Preset**: `066-B` (Laundry and dry cleaning — Modern Studio)  
+> **Category**: Laundry and dry cleaning (Beauty, Fashion & Lifestyle Services)  
+> **Design System**: Modern / Creative • `modular-cards`
+
+## Features
+- Service Overview
+- Care & Safety Standards
+- Volunteer / Enquiry Form
+- Community Impact
+- FAQs
+- Contact & Hours
+
+## Pages
+- `/` — Full Business Homepage
+- `/about` — Business Overview & Capabilities
+- `/catalog` — Interactive Laundry and dry cleaning Offerings
+- `/contact` — Enquiry & Booking Portal
+
+## Getting Started
+
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+## Production Build & Verification
+
+```bash
+npm run build
+npm run start
+```
+
+## Image Asset Licenses (`assets/images/image-manifest.json`)
+
+| File | Role | Source | Creator | License |
+|---|---|---|---|---|
+| laundry-dry-cleaning-hero-b.webp | hero | Openverse (flickr) | Muffet | CC BY |
+| laundry-dry-cleaning-about-b.webp | supporting | Openverse (flickr) | Muffet | CC BY |
+| laundry-dry-cleaning-showcase-b.webp | supporting | Openverse (flickr) | shearings | CC BY |
+| laundry-dry-cleaning-item-1-b.webp | catalog | Openverse (flickr) | Tradlands | CC BY |
+| laundry-dry-cleaning-item-2-b.webp | catalog | Openverse (flickr) | Eric Kilby | CC BY-SA |

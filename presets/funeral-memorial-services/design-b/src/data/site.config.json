@@ -1,0 +1,130 @@
+{
+  "presetId": "102-b",
+  "presetName": "Funeral and memorial services — Modern Studio",
+  "categoryId": "102",
+  "categoryName": "Funeral and memorial services",
+  "categorySlug": "funeral-memorial-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#6366F1",
+    "secondary": "#1E1B4B",
+    "accent": "#10B981",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "HavenCare Final Rites",
+  "tagline": "Modern Funeral Built for Speed, Clarity & Trust",
+  "description": "HavenCare Final Rites delivers trusted funeral and memorial services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "HavenCare Final Rites",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@funeral.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "24/7 Compassionate Care",
+      "subtitle": "Immediate hearse transport & freezer preservation",
+      "priceOrMeta": "24 Hours",
+      "category": "Emergency"
+    },
+    {
+      "title": "Traditional & Custom Rites",
+      "subtitle": "Respectful arrangements across all faiths",
+      "priceOrMeta": "Full Support",
+      "category": "Ceremonies"
+    },
+    {
+      "title": "Documentation & Repatriation",
+      "subtitle": "Death certificate, NOC & domestic/air transit",
+      "priceOrMeta": "End-to-End",
+      "category": "Formalities"
+    },
+    {
+      "title": "Memorial Tributes & Florals",
+      "subtitle": "Printed keepsakes, floral tributes & live stream",
+      "priceOrMeta": "Included",
+      "category": "Memorial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/funeral-memorial-services-hero-b.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Montevideo's oldest church\" by j.o.h.n. walker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/funeral-memorial-services-about-b.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Merry mantel with pine cuttings a Christmas tree decoration white tulps roses and lilies a miniature tree pine cone firewood votive candles in front of a fireplace and a chalkboard hanging on wall\" by ProFlowers.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/funeral-memorial-services-showca-b.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Finished red and white painted glass mason jar centerpiece vase with flower bouquet of red roses, pink and white carnations and jingle bells\" by ProFlowers.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/funeral-memorial-services-item-1-b.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Candy cane centerpiece vase with white tulips and red carnations and holly filler\" by ProFlowers.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/funeral-memorial-services-item-2-b.webp",
+      "alt": "Funeral and memorial services - Funeral and memorial services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mason jar centerpiece supplies with tape, white paint and twine and jingle bells\" by ProFlowers.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

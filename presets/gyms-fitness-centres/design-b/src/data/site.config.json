@@ -1,0 +1,130 @@
+{
+  "presetId": "092-b",
+  "presetName": "Gyms and fitness centres — Modern Studio",
+  "categoryId": "092",
+  "categoryName": "Gyms and fitness centres",
+  "categorySlug": "gyms-fitness-centres",
+  "groupName": "Fitness, Sports & Recreation",
+  "industryFamily": "fitness",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "grid-brutalist",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#E11D48",
+    "secondary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#FFF1F2",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "PulseBox Strength & HIIT",
+  "tagline": "Modern Gyms Built for Speed, Clarity & Trust",
+  "description": "PulseBox Strength & HIIT delivers trusted gyms and fitness centres backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "PulseBox Strength & HIIT",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@gyms.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Free Trial",
+  "secondaryCtaLabel": "View Plans",
+  "features": [
+    "Class Schedule",
+    "Membership Plans",
+    "Coach Profiles",
+    "Trial Pass Booking",
+    "Facility Gallery",
+    "Timings"
+  ],
+  "includedPages": [
+    "Home",
+    "Programs & Schedule",
+    "Memberships",
+    "Trainers",
+    "Free Trial",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "All-Access Strength & Cardio",
+      "subtitle": "Olympic racks, Hammer Strength & recovery sauna",
+      "priceOrMeta": "₹2,499 / mo",
+      "category": "Memberships"
+    },
+    {
+      "title": "1-on-1 Personal Transformation",
+      "subtitle": "Custom macros, InBody scans & 12 coached sessions",
+      "priceOrMeta": "₹8,500 / mo",
+      "category": "Coaching"
+    },
+    {
+      "title": "Small-Group HIIT & Mobility",
+      "subtitle": "6am–8pm high-energy coach-led metabolic classes",
+      "priceOrMeta": "Included",
+      "category": "Classes"
+    },
+    {
+      "title": "7-Day Trial Pass",
+      "subtitle": "Experience the floor & get a movement assessment",
+      "priceOrMeta": "₹499",
+      "category": "Trial"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/gyms-fitness-centres-hero-b.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Turner Gym - Crossfit / Functional Fitness Center - U.S. Army Garrison Humphreys, South Korea - Apr. 24. 2020.\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gyms-fitness-centres-about-b.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Turner Gym - Crossfit / Functional Fitness Center - U.S. Army Garrison Humphreys, South Korea - Apr. 24. 2020.\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/gyms-fitness-centres-showcase-b.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Turner Gym - Crossfit / Functional Fitness Center - U.S. Army Garrison Humphreys, South Korea - Apr. 24. 2020.\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/gyms-fitness-centres-item-1-b.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Turner Gym - Crossfit / Functional Fitness Center - U.S. Army Garrison Humphreys, South Korea - Apr. 24. 2020.\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/gyms-fitness-centres-item-2-b.webp",
+      "alt": "Gyms and fitness centres - Gyms and fitness centres (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Turner Gym - Crossfit / Functional Fitness Center - U.S. Army Garrison Humphreys, South Korea - Apr. 24. 2020.\" by USAG-Humphreys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "presetId": "013-a",
+  "repoName": "website-fashion-clothing-stores-design-a",
+  "buildPassed": true,
+  "testsPassed": true,
+  "statusLabel": "passed-build-and-playwright-qc",
+  "checkedAt": "2026-12-06T13:32:02.020Z",
+  "checks": {
+    "hasRequiredFiles": true,
+    "hasImages": true,
+    "nextBuildOk": true,
+    "desktopOverflowOk": true,
+    "mobileOverflowOk": true,
+    "imagesLoadedOk": true,
+    "seoMetadataOk": true,
+    "innerRoutesOk": true,
+    "consoleErrors": []
+  },
+  "screenshots": {
+    "desktopHome": "presets/fashion-clothing-stores/design-a/screenshots/desktop-home.png",
+    "mobileHome": "presets/fashion-clothing-stores/design-a/screenshots/mobile-home.png",
+    "innerPage": "presets/fashion-clothing-stores/design-a/screenshots/inner-page.png"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "019-a",
+  "presetName": "Computer and IT stores — Signature Editorial",
+  "categoryId": "019",
+  "categoryName": "Computer and IT stores",
+  "categorySlug": "computer-it-stores",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "SiliconVault Systems",
+  "tagline": "SiliconVault Systems — Signature Computer & Curated Craft",
+  "description": "SiliconVault Systems delivers trusted computer and it stores backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SiliconVault Systems",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@computer.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Ultrabook Pro 14\"",
+      "subtitle": "Core Ultra 7, 32GB RAM, 1TB NVMe Gen4 SSD",
+      "priceOrMeta": "₹1,18,000",
+      "category": "Laptops"
+    },
+    {
+      "title": "Custom Creator Workstation",
+      "subtitle": "Ryzen 9, RTX 4070 Ti Super, liquid cooled",
+      "priceOrMeta": "₹1,65,000",
+      "category": "Desktops"
+    },
+    {
+      "title": "27\" 4K IPS Color Monitor",
+      "subtitle": "99% DCI-P3 factory calibrated with 90W USB-C",
+      "priceOrMeta": "₹34,500",
+      "category": "Monitors"
+    },
+    {
+      "title": "Hot-Swap Mechanical Keyboard",
+      "subtitle": "Aluminum gasket mount, tactile switches",
+      "priceOrMeta": "₹6,800",
+      "category": "Peripherals"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/computer-it-stores-hero-a.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Desk\" by Anks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/computer-it-stores-about-a.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"My Workspace - 'Full Mode'\" by SixRevisions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/computer-it-stores-showcase-a.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Analog camera behind computer laptop - Credit to https://homegets.com/\" by homegets.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/computer-it-stores-item-1-a.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Silver imac on white wooden desk - Credit to https://homegets.com/\" by homegets.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/computer-it-stores-item-2-a.webp",
+      "alt": "Computer and IT stores - Computer and IT stores (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Modern workspace with a laptop and a plant in a sunlit room during a quiet morning\" by nenadstojkovicart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

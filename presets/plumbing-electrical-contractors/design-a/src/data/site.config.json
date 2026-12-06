@@ -1,0 +1,129 @@
+{
+  "presetId": "059-a",
+  "presetName": "Plumbing and electrical contractors — Signature Editorial",
+  "categoryId": "059",
+  "categoryName": "Plumbing and electrical contractors",
+  "categorySlug": "plumbing-electrical-contractors",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#292524",
+    "secondary": "#1C1917",
+    "accent": "#A16207",
+    "surface": "#FAF9F6",
+    "surfaceAlt": "#F1EFEA",
+    "ink": "#1C1917",
+    "inkMuted": "#57534E",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "VoltFlow MEP Contractors",
+  "tagline": "VoltFlow MEP Contractors — Signature Plumbing & Curated Craft",
+  "description": "VoltFlow MEP Contractors delivers trusted plumbing and electrical contractors backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "VoltFlow MEP Contractors",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@plumbing.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Complete Home MEP Wiring",
+      "subtitle": "Finolex/Havells concealed wiring, MCB & earthing",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "Electrical"
+    },
+    {
+      "title": "Concealed Plumbing & Pumps",
+      "subtitle": "CPVC/PPR pressure-tested lines & solar heaters",
+      "priceOrMeta": "Warranty Backed",
+      "category": "Plumbing"
+    },
+    {
+      "title": "3-Phase Commercial Panels",
+      "subtitle": "LT distribution boards, UPS & DG changeover",
+      "priceOrMeta": "Licensed Engineers",
+      "category": "Commercial"
+    },
+    {
+      "title": "24/7 Fault Diagnostics",
+      "subtitle": "Short-circuit tracing & emergency leak repair",
+      "priceOrMeta": "Same-Day Visit",
+      "category": "Emergency"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/plumbing-electrical-contractors--a.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Solar installation, electrician's toolbox P1000614\" by CoCreatr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/plumbing-electrical-contractors--a.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Solar installation, electrician wires secondary breaker P1000688\" by CoCreatr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/plumbing-electrical-contractors--a.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Solar installation, bringing inverter and installation stuff P1000552\" by CoCreatr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/plumbing-electrical-contractors--a.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Solar installation, electric wiring P1000650\" by CoCreatr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/plumbing-electrical-contractors--a.webp",
+      "alt": "Plumbing and electrical contractors - Plumbing and electrical contractors (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Textile Warper\" by electromechanic812291 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

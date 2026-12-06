@@ -1,0 +1,130 @@
+{
+  "presetId": "021-b",
+  "presetName": "Hardware and building materials — Modern Studio",
+  "categoryId": "021",
+  "categoryName": "Hardware and building materials",
+  "categorySlug": "hardware-building-materials",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "interactive-hub",
+  "navStyle": "sidebar-compact",
+  "heroStyle": "spotlight-dark",
+  "palette": {
+    "primary": "#4F46E5",
+    "secondary": "#1E1B4B",
+    "accent": "#EC4899",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Space Grotesk",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "SolidCore Hardware",
+  "tagline": "Modern Hardware Built for Speed, Clarity & Trust",
+  "description": "SolidCore Hardware delivers trusted hardware and building materials backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SolidCore Hardware",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@hardware.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vitrified Porcelain Tiles",
+      "subtitle": "1200x600mm matte statuario finish (Box of 2)",
+      "priceOrMeta": "₹1,650 / box",
+      "category": "Flooring"
+    },
+    {
+      "title": "Brushless Hammer Drill Kit",
+      "subtitle": "20V Li-Ion dual battery with 40-piece bit case",
+      "priceOrMeta": "₹8,900",
+      "category": "Power Tools"
+    },
+    {
+      "title": "SS304 Mortise Door Handle",
+      "subtitle": "Satin nickel architectural lever lockset",
+      "priceOrMeta": "₹2,450",
+      "category": "Hardware"
+    },
+    {
+      "title": "WeatherShield Exterior Paint",
+      "subtitle": "20L elastomeric anti-fungal emulsion bucket",
+      "priceOrMeta": "₹5,800",
+      "category": "Paints"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/hardware-building-materials-hero-b.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"toilet\" by dirtyboxface is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hardware-building-materials-abou-b.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Renovated bathroom\" by exfordy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/hardware-building-materials-show-b.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Plumbing\" by Boggin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/hardware-building-materials-item-b.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Why??\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/hardware-building-materials-item-b.webp",
+      "alt": "Hardware and building materials - Hardware and building materials (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"The stripped facade connects the two structures and the decks\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

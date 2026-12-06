@@ -1,0 +1,129 @@
+{
+  "presetId": "091-a",
+  "presetName": "News and media companies — Signature Editorial",
+  "categoryId": "091",
+  "categoryName": "News and media companies",
+  "categorySlug": "news-media-companies",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "luxury-framed",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#4C1D95",
+    "secondary": "#2E1065",
+    "accent": "#D97706",
+    "surface": "#FFFDF9",
+    "surfaceAlt": "#F5F3FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#52525B",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Lora",
+    "bodyFont": "Source Sans 3",
+    "scale": "editorial"
+  },
+  "businessName": "The Southern Chronicle",
+  "tagline": "The Southern Chronicle — Signature News & Curated Craft",
+  "description": "The Southern Chronicle delivers trusted news and media companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "The Southern Chronicle",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@news.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Daily Regional & Business Desk",
+      "subtitle": "Verified investigative journalism & market briefs",
+      "priceOrMeta": "24/7 Digital",
+      "category": "Editorial"
+    },
+    {
+      "title": "Native Branded Features",
+      "subtitle": "Sponsored editorial stories & video explainers",
+      "priceOrMeta": "Media Kit",
+      "category": "Advertising"
+    },
+    {
+      "title": "Display & Newsletter Placements",
+      "subtitle": "150K+ daily subscribers across web & newsletter",
+      "priceOrMeta": "CPM / Flat",
+      "category": "Sponsorships"
+    },
+    {
+      "title": "Press Release Wire",
+      "subtitle": "Official corporate & public announcement distribution",
+      "priceOrMeta": "Same-Day",
+      "category": "PR Desk"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/news-media-companies-hero-a.webp",
+      "alt": "News and media companies - News and media companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"smartphone\" by clasesdeperiodismo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/news-media-companies-about-a.webp",
+      "alt": "News and media companies - News and media companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Smartphone\" by clasesdeperiodismo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/news-media-companies-showcase-a.webp",
+      "alt": "News and media companies - News and media companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"smartphone\" by clasesdeperiodismo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/news-media-companies-item-1-a.webp",
+      "alt": "News and media companies - News and media companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Smartphone\" by clasesdeperiodismo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/news-media-companies-item-2-a.webp",
+      "alt": "News and media companies - News and media companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Story Lab with Twitter's Mark Luckie\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

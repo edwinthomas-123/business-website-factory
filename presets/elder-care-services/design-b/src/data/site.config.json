@@ -1,0 +1,130 @@
+{
+  "presetId": "104-b",
+  "presetName": "Elder care services — Modern Studio",
+  "categoryId": "104",
+  "categoryName": "Elder care services",
+  "categorySlug": "elder-care-services",
+  "groupName": "Personal, Community & Special Services",
+  "industryFamily": "community",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "editorial-collage",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#6366F1",
+    "secondary": "#1E1B4B",
+    "accent": "#10B981",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "KinCare Senior Support",
+  "tagline": "Modern Elder care services Built for Speed, Clarity & Trust",
+  "description": "KinCare Senior Support delivers trusted elder care services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "KinCare Senior Support",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@elder.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Get in Touch",
+  "secondaryCtaLabel": "Our Services",
+  "features": [
+    "Service Overview",
+    "Care & Safety Standards",
+    "Volunteer / Enquiry Form",
+    "Community Impact",
+    "FAQs",
+    "Contact & Hours"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Impact & Standards",
+    "Team",
+    "Enquiry",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Trained Home Attendants",
+      "subtitle": "Background-verified 12h/24h daily living support",
+      "priceOrMeta": "Monthly / Daily",
+      "category": "Home Care"
+    },
+    {
+      "title": "Post-Hospital Nursing Care",
+      "subtitle": "Vitals, wound dressing & medication management",
+      "priceOrMeta": "RN Supervised",
+      "category": "Nursing"
+    },
+    {
+      "title": "Assisted Living Residences",
+      "subtitle": "Wheelchair-friendly suites, physio & dietitian meals",
+      "priceOrMeta": "Long / Short Stay",
+      "category": "Residences"
+    },
+    {
+      "title": "NRI Parent Check-In Plan",
+      "subtitle": "Weekly doctor visits & WhatsApp family updates",
+      "priceOrMeta": "Monthly Plan",
+      "category": "NRI Care"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/elder-care-services-hero-b.webp",
+      "alt": "Elder care services - Elder care services (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"taro, big smile in the warm sun (hipstamatic)\" by _tar0_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/elder-care-services-about-b.webp",
+      "alt": "Elder care services - Elder care services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Tanner Mangum Warming Up at Rose Bowl Prior to BYU-UCLA Game, Pasadena, California\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/elder-care-services-showcase-b.webp",
+      "alt": "Elder care services - Elder care services (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"taro and kai on the balcony together, hipstamatic 5\" by _tar0_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/elder-care-services-item-1-b.webp",
+      "alt": "Elder care services - Elder care services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"161208-A-HE359-046\" by 7th Army Training Command is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/elder-care-services-item-2-b.webp",
+      "alt": "Elder care services - Elder care services (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"taro and kai on the balcony together, hipstamatic 2\" by _tar0_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "017-a",
+  "presetName": "Cosmetics and beauty products — Signature Editorial",
+  "categoryId": "017",
+  "categoryName": "Cosmetics and beauty products",
+  "categorySlug": "cosmetics-beauty-products",
+  "groupName": "Retail & Shopping",
+  "industryFamily": "retail",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#18181B",
+    "secondary": "#3F3F46",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F7F4",
+    "ink": "#09090B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Botanica Elixir Studio",
+  "tagline": "Botanica Elixir Studio — Signature Cosmetics & Curated Craft",
+  "description": "Botanica Elixir Studio delivers trusted cosmetics and beauty products backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Botanica Elixir Studio",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@cosmetics.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Browse Catalog",
+  "secondaryCtaLabel": "Enquire Now",
+  "features": [
+    "Filterable Product Catalog",
+    "Product Detail Drawer",
+    "Enquiry Cart",
+    "Stock Badges",
+    "Category Filter",
+    "Store Locator"
+  ],
+  "includedPages": [
+    "Home",
+    "Catalog",
+    "Collections",
+    "About",
+    "Store Locator",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Vitamin C + Ferulic Serum",
+      "subtitle": "15% stabilized L-ascorbic brightening drops (30ml)",
+      "priceOrMeta": "₹1,450",
+      "category": "Serums"
+    },
+    {
+      "title": "Ceramide Barrier Cream",
+      "subtitle": "Deep hydration with squalane & niacinamide",
+      "priceOrMeta": "₹980",
+      "category": "Moisturizers"
+    },
+    {
+      "title": "Velvet Matte Lip Tint",
+      "subtitle": "Weightless mineral pigment with jojoba oil",
+      "priceOrMeta": "₹690",
+      "category": "Makeup"
+    },
+    {
+      "title": "Kumkumadi Night Oil",
+      "subtitle": "Saffron & sandalwood restorative facial oil",
+      "priceOrMeta": "₹1,850",
+      "category": "Ayurvedic"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/cosmetics-beauty-products-hero-a.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Makeup Products\" by Beauty and Fashion is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/cosmetics-beauty-products-about-a.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Lush Ltd. Is a British cosmetics retailer which is headquartered in Poole, Dorset, United Kingdom. It was founded in 1995. This is their first store!\" by JOHN K THORNE is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/cosmetics-beauty-products-showca-a.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/cosmetics-beauty-products-item-1-a.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/catalog/cosmetics-beauty-products-item-2-a.webp",
+      "alt": "Cosmetics and beauty products - Cosmetics and beauty products (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

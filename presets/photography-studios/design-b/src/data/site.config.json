@@ -1,0 +1,130 @@
+{
+  "presetId": "086-b",
+  "presetName": "Photography studios — Modern Studio",
+  "categoryId": "086",
+  "categoryName": "Photography studios",
+  "categorySlug": "photography-studios",
+  "groupName": "Events, Media & Creative",
+  "industryFamily": "events",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "bento-kinetic",
+  "navStyle": "asymmetric-bar",
+  "heroStyle": "collage-split",
+  "palette": {
+    "primary": "#EA580C",
+    "secondary": "#18181B",
+    "accent": "#6366F1",
+    "surface": "#FAFAFA",
+    "surfaceAlt": "#FFF7ED",
+    "ink": "#18181B",
+    "inkMuted": "#52525B",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Syne",
+    "bodyFont": "DM Sans",
+    "monoFont": "JetBrains Mono",
+    "scale": "bold"
+  },
+  "businessName": "FrameCraft Visuals",
+  "tagline": "Modern Photography studios Built for Speed, Clarity & Trust",
+  "description": "FrameCraft Visuals delivers trusted photography studios backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FrameCraft Visuals",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@photography.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Check Date Availability",
+  "secondaryCtaLabel": "View Portfolio",
+  "features": [
+    "Portfolio Gallery",
+    "Event Package Tiers",
+    "Date Availability Enquiry",
+    "Client Testimonials",
+    "Vendor Services",
+    "Contact Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Portfolio",
+    "Packages",
+    "Services",
+    "Book Event",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Candid Wedding Storytelling",
+      "subtitle": "2 lead photographers + handcrafted linen photobook",
+      "priceOrMeta": "₹55,000 / day",
+      "category": "Weddings"
+    },
+    {
+      "title": "E-Commerce & Food Shoots",
+      "subtitle": "Tethered studio lighting, styling & color grading",
+      "priceOrMeta": "From ₹12,000",
+      "category": "Commercial"
+    },
+    {
+      "title": "Executive & Family Portraits",
+      "subtitle": "Controlled studio cyclorama & same-week retouch",
+      "priceOrMeta": "₹6,500",
+      "category": "Portraits"
+    },
+    {
+      "title": "Architectural & Hotel Shoots",
+      "subtitle": "Tilt-shift interiors & twilight drone stills",
+      "priceOrMeta": "Custom Quote",
+      "category": "Architecture"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/photography-studios-hero-b.webp",
+      "alt": "Photography studios - Photography studios (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"The Girlfriend Spotted Me\" by garryknight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/photography-studios-about-b.webp",
+      "alt": "Photography studios - Photography studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Photographer, Camera and Tripod: Shadow Self Portrait, Spirit Within\" by Dominic's pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/photography-studios-showcase-b.webp",
+      "alt": "Photography studios - Photography studios (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Portrait of two women and a boy by Charles Bayliss (1878-1879)\" by pellethepoet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/photography-studios-item-1-b.webp",
+      "alt": "Photography studios - Photography studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Mirror self portrait, including camera! c.1920s Elsie de Wolfe similarities.\" by whatsthatpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/photography-studios-item-2-b.webp",
+      "alt": "Photography studios - Photography studios (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Portrait of two young boys by Alfred Bock (1879-1882)\" by pellethepoet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

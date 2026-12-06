@@ -1,0 +1,129 @@
+{
+  "presetId": "033-a",
+  "presetName": "Security and facility services — Signature Editorial",
+  "categoryId": "033",
+  "categoryName": "Security and facility services",
+  "categorySlug": "security-facility-services",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "editorial-split",
+  "navStyle": "split-minimal",
+  "heroStyle": "framed-editorial",
+  "palette": {
+    "primary": "#0F172A",
+    "secondary": "#1E293B",
+    "accent": "#0284C7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F9",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Playfair Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "editorial"
+  },
+  "businessName": "Sentinel Guard & Facility",
+  "tagline": "Sentinel Guard & Facility — Signature Security & Curated Craft",
+  "description": "Sentinel Guard & Facility delivers trusted security and facility services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Sentinel Guard & Facility",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@security.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "24/7 Trained Guarding",
+      "subtitle": "Verified uniformed personnel for offices & retail",
+      "priceOrMeta": "Monthly Contract",
+      "category": "Manned Guarding"
+    },
+    {
+      "title": "CCTV & Access Control",
+      "subtitle": "AI perimeter alerts, biometric turnstiles & monitoring",
+      "priceOrMeta": "Turnkey Setup",
+      "category": "Electronic"
+    },
+    {
+      "title": "Corporate Housekeeping",
+      "subtitle": "Hospital-grade sanitization & pantry staffing",
+      "priceOrMeta": "Monthly Contract",
+      "category": "Facility"
+    },
+    {
+      "title": "Event Crowd & VIP Security",
+      "subtitle": "Licensed bouncers & access management",
+      "priceOrMeta": "Per Event",
+      "category": "Events"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/security-facility-services-hero-a.webp",
+      "alt": "Security and facility services - Security and facility services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"building #40\" by Dean Hochman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/security-facility-services-about-a.webp",
+      "alt": "Security and facility services - Security and facility services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Bookshelf detail, Groote Schuur Hospital Innovation Hub, Interior by Haldane Martin, photo by Micky Hoyle 19\" by HALDANE MARTIN is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/security-facility-services-showc-a.webp",
+      "alt": "Security and facility services - Security and facility services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Panoramic view of Downtown Los Angeles from 9th St. showing Broadway, Spring St. and Main St. and intersecting 9th St., 1917 (CHS-5765)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/security-facility-services-item--a.webp",
+      "alt": "Security and facility services - Security and facility services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Eco-Dome Djibouti\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/security-facility-services-item--a.webp",
+      "alt": "Security and facility services - Security and facility services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"New York City, Lower Manhattan, Liberty One\" by (vincent desjardins) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

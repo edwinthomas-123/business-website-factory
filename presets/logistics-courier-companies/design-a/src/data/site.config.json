@@ -1,0 +1,129 @@
+{
+  "presetId": "034-a",
+  "presetName": "Logistics and courier companies — Signature Editorial",
+  "categoryId": "034",
+  "categoryName": "Logistics and courier companies",
+  "categorySlug": "logistics-courier-companies",
+  "groupName": "Professional & Business Services",
+  "industryFamily": "professional",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "classic-atelier",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E1B4B",
+    "secondary": "#312E81",
+    "accent": "#0D9488",
+    "surface": "#FAFAFC",
+    "surfaceAlt": "#EEF2FF",
+    "ink": "#1E1B4B",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "SwiftRoute Cargo & Express",
+  "tagline": "SwiftRoute Cargo & Express — Signature Logistics & Curated Craft",
+  "description": "SwiftRoute Cargo & Express delivers trusted logistics and courier companies backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "SwiftRoute Cargo & Express",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@logistics.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Consultation",
+  "secondaryCtaLabel": "View Services",
+  "features": [
+    "Service Matrix",
+    "Case Studies",
+    "Team Profiles",
+    "Consultation Booking",
+    "FAQ Accordion",
+    "Lead Capture Form"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Case Studies",
+    "Team",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Same-Day Hyperlocal Courier",
+      "subtitle": "Live GPS-tracked 2-wheeler & van dispatch",
+      "priceOrMeta": "From ₹65 / parcel",
+      "category": "Express"
+    },
+    {
+      "title": "FTL & PTL Surface Freight",
+      "subtitle": "Pan-India scheduled linehaul with e-POD",
+      "priceOrMeta": "Per Kg / Ton",
+      "category": "Freight"
+    },
+    {
+      "title": "Fulfillment & Warehousing",
+      "subtitle": "Barcode WMS inventory, pick-pack & COD",
+      "priceOrMeta": "Per Sq.Ft",
+      "category": "3PL"
+    },
+    {
+      "title": "Cold-Chain Pharma & Food",
+      "subtitle": "Temperature-logged reefer vehicles (-18°C to +8°C)",
+      "priceOrMeta": "Custom Route",
+      "category": "Cold Chain"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/logistics-courier-companies-hero-a.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"shipping containers\" by photohome_uk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/logistics-courier-companies-abou-a.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Cartagena, Columbia Container Dock\" by chumlee10 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/logistics-courier-companies-show-a.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Containers Depot\" by Uncalno is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/logistics-courier-companies-item-a.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Exterior, Rear, Engine Door Open\" by Bill Ward's Brickpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/logistics-courier-companies-item-a.webp",
+      "alt": "Logistics and courier companies - Logistics and courier companies (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Exterior, Side Right\" by Bill Ward's Brickpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

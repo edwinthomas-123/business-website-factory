@@ -1,0 +1,129 @@
+{
+  "presetId": "060-a",
+  "presetName": "Painting and renovation services — Signature Editorial",
+  "categoryId": "060",
+  "categoryName": "Painting and renovation services",
+  "categorySlug": "painting-renovation-services",
+  "groupName": "Property & Construction",
+  "industryFamily": "property",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1F2937",
+    "secondary": "#111827",
+    "accent": "#B45309",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F3F4F6",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "DM Serif Display",
+    "bodyFont": "Plus Jakarta Sans",
+    "scale": "refined"
+  },
+  "businessName": "FreshCoat & Remodel Co.",
+  "tagline": "FreshCoat & Remodel Co. — Signature Painting & Curated Craft",
+  "description": "FreshCoat & Remodel Co. delivers trusted painting and renovation services backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "FreshCoat & Remodel Co.",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@painting.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Schedule Site Visit",
+  "secondaryCtaLabel": "View Properties",
+  "features": [
+    "Filterable Property Listings",
+    "Project Specs & Floor Info",
+    "Photo Gallery",
+    "Site Visit Enquiry",
+    "Price & Area Filter",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Listings",
+    "Projects",
+    "Services",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Dust-Free Interior Painting",
+      "subtitle": "Laser measurement, putty, primer & washable matte",
+      "priceOrMeta": "₹22 / sq.ft",
+      "category": "Painting"
+    },
+    {
+      "title": "Terrace Waterproofing",
+      "subtitle": "PU elastomeric membrane with 5-year leak warranty",
+      "priceOrMeta": "₹58 / sq.ft",
+      "category": "Waterproofing"
+    },
+    {
+      "title": "Bathroom & Kitchen Remodel",
+      "subtitle": "Retiling, plumbing upgrade & vanity in 10 days",
+      "priceOrMeta": "Custom Quote",
+      "category": "Remodeling"
+    },
+    {
+      "title": "Exterior Texture & Weathercoat",
+      "subtitle": "Crack bridging & UV-resistant facade finish",
+      "priceOrMeta": "₹32 / sq.ft",
+      "category": "Exterior"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/painting-renovation-services-her-a.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"Complete Makeover - painted fireplace, refinished floor, Zen slate hearth, interior design, with Buddha statue, original art, simple lamp, rocking chair, ficus plant, green pillow, Seattle, Washington, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/supporting/painting-renovation-services-abo-a.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Living Room HDR\" by stockerre is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/painting-renovation-services-sho-a.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Zen style - painted stone fireplace makeover with flat black slate inlayed hearth, pillows, Buddha candleholder, original art, rocking chair, Ikea curtains, Seattle, Washington, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "src": "/images/catalog/painting-renovation-services-ite-a.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Baby Room, sanded walls\" by Qole Pejorian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/painting-renovation-services-ite-a.webp",
+      "alt": "Painting and renovation services - Painting and renovation services (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Interior Computer Rendering - Oil Effect\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

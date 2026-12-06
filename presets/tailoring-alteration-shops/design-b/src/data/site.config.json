@@ -1,0 +1,130 @@
+{
+  "presetId": "067-b",
+  "presetName": "Tailoring and alteration shops — Modern Studio",
+  "categoryId": "067",
+  "categoryName": "Tailoring and alteration shops",
+  "categorySlug": "tailoring-alteration-shops",
+  "groupName": "Beauty, Fashion & Lifestyle Services",
+  "industryFamily": "beauty",
+  "design": "B",
+  "designLabel": "Modern / Creative",
+  "layoutArchetype": "storytelling-band",
+  "navStyle": "utility-pill",
+  "heroStyle": "bento-showcase",
+  "palette": {
+    "primary": "#DB2777",
+    "secondary": "#1F2937",
+    "accent": "#8B5CF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FDF2F8",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "isDarkHero": false
+  },
+  "typography": {
+    "displayFont": "Outfit",
+    "bodyFont": "Plus Jakarta Sans",
+    "monoFont": "Fira Code",
+    "scale": "compact"
+  },
+  "businessName": "Threadline Tailors",
+  "tagline": "Modern Tailoring Built for Speed, Clarity & Trust",
+  "description": "Threadline Tailors delivers trusted tailoring and alteration shops backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Threadline Tailors",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@tailoring.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Appointment",
+  "secondaryCtaLabel": "Service Menu",
+  "features": [
+    "Treatment & Service Menu",
+    "Lookbook Gallery",
+    "Appointment Booking",
+    "Stylist Profiles",
+    "Pricing Tiers",
+    "WhatsApp Booking"
+  ],
+  "includedPages": [
+    "Home",
+    "Services",
+    "Lookbook",
+    "Team",
+    "Book Now",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "Bespoke 2-Piece Suit",
+      "subtitle": "Half-canvas Italian wool construction, 2 fittings",
+      "priceOrMeta": "₹12,500",
+      "category": "Bespoke"
+    },
+    {
+      "title": "Custom Designer Blouses",
+      "subtitle": "Precision pattern drafting, embroidery & lining",
+      "priceOrMeta": "From ₹1,200",
+      "category": "Womenswear"
+    },
+    {
+      "title": "Express Same-Day Alterations",
+      "subtitle": "Trouser hemming, waist taper & zip replacement",
+      "priceOrMeta": "From ₹180",
+      "category": "Alterations"
+    },
+    {
+      "title": "Made-to-Measure Shirts",
+      "subtitle": "100% Egyptian Giza cotton with monogramming",
+      "priceOrMeta": "₹2,400",
+      "category": "Shirts"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/tailoring-alteration-shops-hero-b.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Modern / Creative) — hero visual",
+      "role": "hero",
+      "attribution": "\"Linen & More Linen\" by kellyhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "src": "/images/supporting/tailoring-alteration-shops-about-b.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Custom Halloween Haunt Fabric!\" by jericl cat is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/supporting/tailoring-alteration-shops-showc-b.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Modern / Creative) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Duo concept, colours all in duo - just right for you ...?\" by screen printing - workshop is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "src": "/images/catalog/tailoring-alteration-shops-item--b.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Darlington Shopping\" by Darlington Borough Council is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/tailoring-alteration-shops-item--b.webp",
+      "alt": "Tailoring and alteration shops - Tailoring and alteration shops (Modern / Creative) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"Women clothes in the store\" by Artem Beliaikin is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "presetId": "070-a",
+  "presetName": "Bike and scooter dealerships — Signature Editorial",
+  "categoryId": "070",
+  "categoryName": "Bike and scooter dealerships",
+  "categorySlug": "bike-scooter-dealerships",
+  "groupName": "Automotive & Transport",
+  "industryFamily": "automotive",
+  "design": "A",
+  "designLabel": "Premium / Elegant",
+  "layoutArchetype": "architectural-grid",
+  "navStyle": "centered-serif",
+  "heroStyle": "full-bleed-serif",
+  "palette": {
+    "primary": "#1E293B",
+    "secondary": "#0F172A",
+    "accent": "#0284C7",
+    "surface": "#F8FAFC",
+    "surfaceAlt": "#E2E8F0",
+    "ink": "#0F172A",
+    "inkMuted": "#475569",
+    "isDarkHero": true
+  },
+  "typography": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Inter",
+    "scale": "refined"
+  },
+  "businessName": "Apex Two-Wheelers",
+  "tagline": "Apex Two-Wheelers — Signature Bike & Curated Craft",
+  "description": "Apex Two-Wheelers delivers trusted bike and scooter dealerships backed by modern systems, transparent pricing, and dedicated service.",
+  "logoText": "Apex Two-Wheelers",
+  "phone": "+91 98470 12345",
+  "whatsapp": "+91 98470 12345",
+  "email": "hello@bike.example.com",
+  "address": "MG Road, Commercial Plaza, Kochi, Kerala 682016",
+  "mapsUrl": "https://maps.google.com/?q=MG+Road+Kochi",
+  "openingHours": "Mon–Sun: 9:00 AM – 9:30 PM",
+  "primaryCtaLabel": "Book Service / Test Drive",
+  "secondaryCtaLabel": "Browse Inventory",
+  "features": [
+    "Vehicle / Parts Showcase",
+    "Service Packages",
+    "Workshop Booking",
+    "Spec Comparison",
+    "Test Drive / Service Enquiry",
+    "Location Map"
+  ],
+  "includedPages": [
+    "Home",
+    "Inventory & Parts",
+    "Services",
+    "Book Service",
+    "About",
+    "Contact"
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "enabledSections": {
+    "hero": true,
+    "about": true,
+    "catalog": true,
+    "gallery": true,
+    "testimonials": true,
+    "faq": true,
+    "contact": true
+  },
+  "items": [
+    {
+      "title": "350cc Classic Roadster",
+      "subtitle": "Dual-channel ABS, slipper clutch & alloy wheels",
+      "priceOrMeta": "₹2.08 Lakhs",
+      "category": "Motorcycles"
+    },
+    {
+      "title": "Smart Electric Scooter",
+      "subtitle": "145 km IDC range, TFT navigation & reverse assist",
+      "priceOrMeta": "₹1.29 Lakhs",
+      "category": "EV Scooters"
+    },
+    {
+      "title": "125cc Family Commuter",
+      "subtitle": "62 km/l mileage, silent start & USB charging",
+      "priceOrMeta": "₹94,000",
+      "category": "Commuter"
+    },
+    {
+      "title": "Riding Gear & Helmets",
+      "subtitle": "ECE 22.06 certified helmets & armored jackets",
+      "priceOrMeta": "From ₹2,400",
+      "category": "Gear"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/hero/bike-scooter-dealerships-hero-a.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Premium / Elegant) — hero visual",
+      "role": "hero",
+      "attribution": "\"AJS Motorcycle - AIA Classic Motorcycle showroom 2017\" by Tiago J. G. Fernandes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bike-scooter-dealerships-about-a.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Triumph Motorcycle - AIA Classic Motorcycle showroom 2017\" by Tiago J. G. Fernandes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/supporting/bike-scooter-dealerships-showcas-a.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Premium / Elegant) — supporting visual",
+      "role": "supporting",
+      "attribution": "\"Norton Motorcycle - AIA Classic Motorcycle showroom 2017\" by Tiago J. G. Fernandes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bike-scooter-dealerships-item-1-a.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"AJS Motorcycle - AIA Classic Motorcycle showroom 2017\" by Tiago J. G. Fernandes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "src": "/images/catalog/bike-scooter-dealerships-item-2-a.webp",
+      "alt": "Bike and scooter dealerships - Bike and scooter dealerships (Premium / Elegant) — catalog visual",
+      "role": "catalog",
+      "attribution": "\"AJS Motorcycle - AIA Classic Motorcycle showroom 2017\" by Tiago J. G. Fernandes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}
