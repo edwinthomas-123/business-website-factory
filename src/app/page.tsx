@@ -20,6 +20,7 @@ import {
   Upload,
   ExternalLink,
   MapPin,
+  LayoutGrid,
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { PresetSite } from '@/components/site/PresetSite';
@@ -303,6 +304,14 @@ export default function WebsiteFactoryDashboard() {
           </div>
 
           <div className="flex items-center gap-2">
+            <Link
+              href="/gallery"
+              data-testid="nav-gallery"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3.5 py-2 text-xs font-semibold text-indigo-700 hover:bg-indigo-100"
+            >
+              <LayoutGrid className="h-4 w-4 text-indigo-600" />
+              Visual Gallery (All 232)
+            </Link>
             <Link
               href="/index-map"
               data-testid="nav-index-map"

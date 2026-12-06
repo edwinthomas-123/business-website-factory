@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ExternalLink, FolderOpen, Search, Eye } from 'lucide-react';
+import { ArrowLeft, ExternalLink, FolderOpen, LayoutGrid, Search, Eye } from 'lucide-react';
 
 interface CatalogPresetRow {
   serial: number;
@@ -57,6 +57,12 @@ export default function IndexMappingPage() {
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-semibold hover:bg-slate-50"
             >
               <ArrowLeft className="h-3.5 w-3.5" /> Dashboard
+            </Link>
+            <Link
+              href="/gallery"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100"
+            >
+              <LayoutGrid className="h-3.5 w-3.5" /> Visual Gallery
             </Link>
             <div>
               <h1 className="text-lg font-bold text-slate-900">
